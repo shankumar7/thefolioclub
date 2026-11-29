@@ -1,0 +1,29 @@
+{
+  "name": "Elif Demirci",
+  "title": "Casefile in Graphite",
+  "slug": "preset-casefile-graphite",
+  "type": "static",
+  "category": "developer",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Graphite style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "minimal",
+    "light",
+    "blue"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "graphite",
+    "person": "elif"
+  }
+}

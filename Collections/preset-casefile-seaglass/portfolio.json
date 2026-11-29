@@ -1,0 +1,29 @@
+{
+  "name": "Saoirse Kehoe",
+  "title": "Casefile in Sea glass",
+  "slug": "preset-casefile-seaglass",
+  "type": "static",
+  "category": "designer",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "seaglass",
+    "person": "saoirse"
+  }
+}

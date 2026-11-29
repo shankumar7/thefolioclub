@@ -1,0 +1,29 @@
+{
+  "name": "Felix Brandauer",
+  "title": "Casefile in Blueprint",
+  "slug": "preset-casefile-blueprint",
+  "type": "static",
+  "category": "developer",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Blueprint style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "blueprint",
+    "technical",
+    "monospace"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "blueprint",
+    "person": "felix"
+  }
+}

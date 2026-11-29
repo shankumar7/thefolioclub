@@ -1,0 +1,29 @@
+{
+  "name": "Kwame Asante",
+  "title": "Casefile in Signal",
+  "slug": "preset-casefile-signal",
+  "type": "static",
+  "category": "developer",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Signal style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "brutalist",
+    "black",
+    "orange"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "signal",
+    "person": "kwame"
+  }
+}

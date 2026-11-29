@@ -1,0 +1,29 @@
+{
+  "name": "Ifeoluwa Bankole",
+  "title": "Casefile in Swiss",
+  "slug": "preset-casefile-swiss",
+  "type": "static",
+  "category": "designer",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Swiss style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "swiss",
+    "grid",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "swiss",
+    "person": "ifeoluwa"
+  }
+}

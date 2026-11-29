@@ -1,0 +1,29 @@
+{
+  "name": "Rafael Montoya",
+  "title": "Casefile in Forest",
+  "slug": "preset-casefile-forest",
+  "type": "static",
+  "category": "creative",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Forest style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "green",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "forest",
+    "person": "rafael"
+  }
+}

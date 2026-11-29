@@ -1,0 +1,29 @@
+{
+  "name": "Marguerite Delaunay",
+  "title": "Casefile in Citrus",
+  "slug": "preset-casefile-citrus",
+  "type": "static",
+  "category": "creative",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Citrus style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "citrus",
+    "person": "marguerite"
+  }
+}

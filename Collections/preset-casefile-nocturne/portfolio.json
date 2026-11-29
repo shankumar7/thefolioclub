@@ -1,0 +1,29 @@
+{
+  "name": "Mateus Albuquerque",
+  "title": "Casefile in Nocturne",
+  "slug": "preset-casefile-nocturne",
+  "type": "static",
+  "category": "developer",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Nocturne style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "dark-mode",
+    "mint",
+    "developer"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "nocturne",
+    "person": "mateus"
+  }
+}

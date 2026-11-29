@@ -1,0 +1,29 @@
+{
+  "name": "Nalini Rajapaksa",
+  "title": "Casefile in Terracotta",
+  "slug": "preset-casefile-terracotta",
+  "type": "static",
+  "category": "data",
+  "description": "Case-study led: a short intro, then a large card per project with generated artwork and one headline number. Terracotta style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "casefile",
+    "case-studies",
+    "cards",
+    "warm",
+    "serif",
+    "earthy"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "casefile",
+    "style": "terracotta",
+    "person": "nalini"
+  }
+}
