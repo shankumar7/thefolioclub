@@ -111,6 +111,13 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
             </a>
           )}
 
+          {p.type === "source" && !p.embeddable && (
+            <p className="mt-3 max-w-prose text-small text-ink-soft">
+              This portfolio is built from its source on every deploy. The live preview appears once the next build
+              succeeds; until then you can download the code or open the original repo.
+            </p>
+          )}
+
           <p className="mt-10 max-w-prose font-display text-[1.375rem] leading-snug text-ink">{p.description}</p>
 
           {linkOnly ? (
