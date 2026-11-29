@@ -113,7 +113,7 @@ thefolioclub/
 │   ├── demo-ana-souza-data/      ← example: data-science site with SVG charts
 │   ├── demo-mei-lin-editorial/   ← example: editorial photography grid
 │   ├── demo-priya-nataraj/       ← example: bold color-blocked designer site
-│   └── demo-sam-okafor-terminal/ ← example: interactive terminal
+│   └── demo-dapo-ige-terminal/   ← example: interactive terminal
 ├── scripts/                      ← zero-dependency Node tooling
 │   ├── validate.mjs              ← the PR checker (also `npm run validate`)
 │   ├── new-portfolio.mjs         ← `npm run new` scaffolder

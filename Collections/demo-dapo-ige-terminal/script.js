@@ -6,17 +6,19 @@ const hints = document.getElementById("hints");
 const history = [];
 let historyIndex = -1;
 
-const banner = `<span class="ascii">  ___  __ _ _ __ ___
- / __|/ _\` | '_ \` _ \\
- \\__ \\ (_| | | | | | |
- |___/\\__,_|_| |_| |_|</span>
-Sam Okafor — full-stack developer, Lagos 🇳🇬
+const banner = `<span class="ascii">     _
+  __| | __ _ _ __   ___
+ / _\` |/ _\` | '_ \\ / _ \\
+| (_| | (_| | |_) | (_) |
+ \\__,_|\\__,_| .__/ \\___/
+            |_|</span>
+Dapo Ige — full-stack developer, Lagos 🇳🇬
 Type <span class="accent">help</span> to look around, or tap a command below.
 `;
 
 const commands = {
   help: () => `available commands:
-  <span class="accent">about</span>      who is sam
+  <span class="accent">about</span>      who is dapo
   <span class="accent">projects</span>   things I've shipped
   <span class="accent">skills</span>     tools I reach for
   <span class="accent">contact</span>    say hi
@@ -37,9 +39,9 @@ fast feedback loops and teaching people to code on weekends.`,
       ["TypeScript", 9], ["Go", 8], ["Postgres", 8], ["React", 8], ["Elixir", 6], ["Kubernetes", 5],
     ].map(([s, n]) => `${s.padEnd(12)} <span class="green">${bar(n)}</span>`).join("\n");
   },
-  contact: () => `email    <a href="#">sam@okafor.dev</a>
-github   <a href="#">github.com/samokafor</a>
-mastodon <a href="#">@sam@hachyderm.io</a>`,
+  contact: () => `email    <a href="#">dapo@ige.dev</a>
+github   <a href="#">github.com/dapoige</a>
+mastodon <a href="#">@dapo@hachyderm.io</a>`,
   resume: () => `<span class="pink">2024–now</span>  Lead engineer, Swiftbox
 <span class="pink">2021–24</span>   Full-stack engineer, Paystride
 <span class="pink">2019–21</span>   Junior dev → mid, Andela
@@ -59,7 +61,7 @@ function print(html, cls) {
 
 function run(raw) {
   const cmd = raw.trim();
-  print(`<span class="user">sam@okafor</span>:<span class="path">~</span>$ ${cmd.replace(/</g, "&lt;")}`, "cmd-echo");
+  print(`<span class="user">dapo@ige</span>:<span class="path">~</span>$ ${cmd.replace(/</g, "&lt;")}`, "cmd-echo");
   if (!cmd) return;
   history.unshift(cmd);
   historyIndex = -1;
