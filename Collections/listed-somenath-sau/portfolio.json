@@ -1,0 +1,17 @@
+{
+  "name": "Somenath Sau",
+  "title": "Somenath Sau, Data Analyst | gen AI | Cloud",
+  "slug": "listed-somenath-sau",
+  "type": "external",
+  "category": "developer",
+  "description": "Data Analyst | gen AI | Cloud. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://somenathsau.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

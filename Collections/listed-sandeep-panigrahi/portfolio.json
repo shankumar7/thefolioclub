@@ -1,0 +1,17 @@
+{
+  "name": "Sandeep Panigrahi",
+  "title": "Sandeep Panigrahi's portfolio",
+  "slug": "listed-sandeep-panigrahi",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sandeepdot1.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

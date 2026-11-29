@@ -1,0 +1,17 @@
+{
+  "name": "Saiful Alam",
+  "title": "Saiful Alam's portfolio",
+  "slug": "listed-saiful-alam",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://msar.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

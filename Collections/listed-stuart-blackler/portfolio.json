@@ -1,0 +1,17 @@
+{
+  "name": "Stuart Blackler",
+  "title": "Stuart Blackler, Principal Software Engineer | AWS | .NET",
+  "slug": "listed-stuart-blackler",
+  "type": "external",
+  "category": "developer",
+  "description": "Principal Software Engineer | AWS | .NET. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://codewithstu.tv/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

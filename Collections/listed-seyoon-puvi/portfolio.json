@@ -1,0 +1,17 @@
+{
+  "name": "Seyoon Puvi",
+  "title": "Seyoon Puvi's portfolio",
+  "slug": "listed-seyoon-puvi",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://seyoonpuvi.github.io/personal-portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

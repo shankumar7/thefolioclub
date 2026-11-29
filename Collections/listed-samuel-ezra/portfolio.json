@@ -1,0 +1,17 @@
+{
+  "name": "Samuel Ezra",
+  "title": "Samuel Ezra, Full Stack & Mobile Developer | Tech Student & Enthusiast",
+  "slug": "listed-samuel-ezra",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack & Mobile Developer | Tech Student & Enthusiast. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.samuelezranas.codes/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Souilah Moncef",
+  "title": "Souilah Moncef, Full Stack Web Developer | Algeria",
+  "slug": "listed-souilah-moncef",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Web Developer | Algeria. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://moncef37i.github.io/portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

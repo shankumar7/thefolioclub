@@ -1,0 +1,17 @@
+{
+  "name": "Sarker Mohammad Riduan",
+  "title": "Sarker Mohammad Riduan, Software Engineer",
+  "slug": "listed-sarker-mohammad-riduan",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://devfolio-riduan.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

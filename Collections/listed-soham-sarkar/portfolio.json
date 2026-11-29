@@ -1,0 +1,17 @@
+{
+  "name": "Soham Sarkar",
+  "title": "Soham Sarkar, Builder | Tech | Product",
+  "slug": "listed-soham-sarkar",
+  "type": "external",
+  "category": "developer",
+  "description": "Builder | Tech | Product. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sohamsarkar.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

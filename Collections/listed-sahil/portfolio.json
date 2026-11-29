@@ -1,0 +1,17 @@
+{
+  "name": "Sahil",
+  "title": "Sahil's portfolio",
+  "slug": "listed-sahil",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sahil500-portfolio.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

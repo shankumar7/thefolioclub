@@ -1,0 +1,17 @@
+{
+  "name": "Safal Narshing Shrestha",
+  "title": "Safal Narshing Shrestha, ML/AI Engineer",
+  "slug": "listed-safal-narshing-shrestha",
+  "type": "external",
+  "category": "developer",
+  "description": "ML/AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://safalnarshing.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

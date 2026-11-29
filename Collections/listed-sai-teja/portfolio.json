@@ -1,0 +1,17 @@
+{
+  "name": "Sai Teja",
+  "title": "Sai Teja's portfolio",
+  "slug": "listed-sai-teja",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://saiteja13427.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

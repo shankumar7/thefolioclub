@@ -1,0 +1,17 @@
+{
+  "name": "Sixtus Miracle Agbo",
+  "title": "Sixtus Miracle Agbo's portfolio",
+  "slug": "listed-sixtus-miracle-agbo",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.sixtusagbo.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

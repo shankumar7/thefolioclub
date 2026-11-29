@@ -1,0 +1,17 @@
+{
+  "name": "Sujal Bedre",
+  "title": "Sujal Bedre, Ai/Ml Dev && Mern-Stack Dev",
+  "slug": "listed-sujal-bedre",
+  "type": "external",
+  "category": "developer",
+  "description": "Ai/Ml Dev && Mern-Stack Dev. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sujal-bedre.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

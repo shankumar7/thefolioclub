@@ -1,0 +1,17 @@
+{
+  "name": "Sharif",
+  "title": "Sharif, Full Stack Engineer",
+  "slug": "listed-sharif",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://developersharif.github.io/me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

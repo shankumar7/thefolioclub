@@ -1,0 +1,17 @@
+{
+  "name": "Sergio Sanchez",
+  "title": "Sergio Sanchez, .Net And Java Dev",
+  "slug": "listed-sergio-sanchez",
+  "type": "external",
+  "category": "developer",
+  "description": ".Net And Java Dev. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sdsanchezm.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

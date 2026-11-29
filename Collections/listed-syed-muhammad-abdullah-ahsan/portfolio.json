@@ -1,0 +1,17 @@
+{
+  "name": "Syed Muhammad Abdullah Ahsan",
+  "title": "Syed Muhammad Abdullah Ahsan's portfolio",
+  "slug": "listed-syed-muhammad-abdullah-ahsan",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://linktr.ee/abdullahahsan",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

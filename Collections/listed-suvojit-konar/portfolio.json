@@ -1,0 +1,17 @@
+{
+  "name": "Suvojit Konar",
+  "title": "Suvojit Konar, Senior Software Engineer | Backend Developer | AI Enthusiast",
+  "slug": "listed-suvojit-konar",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Software Engineer | Backend Developer | AI Enthusiast. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-ten-olive-gldao60wxb.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

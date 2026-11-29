@@ -1,0 +1,17 @@
+{
+  "name": "Sunil Mahato",
+  "title": "Sunil Mahato, Android Developer | Kotlin",
+  "slug": "listed-sunil-mahato",
+  "type": "external",
+  "category": "developer",
+  "description": "Android Developer | Kotlin. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mahatosunil.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

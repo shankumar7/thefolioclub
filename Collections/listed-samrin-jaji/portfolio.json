@@ -1,0 +1,17 @@
+{
+  "name": "Samrin Jaji",
+  "title": "Samrin Jaji, Frontend Developer | Web Applications",
+  "slug": "listed-samrin-jaji",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer | Web Applications. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://samrinjaji.github.io/my-portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

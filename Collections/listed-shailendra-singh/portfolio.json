@@ -1,0 +1,17 @@
+{
+  "name": "Shailendra Singh",
+  "title": "Shailendra Singh's portfolio",
+  "slug": "listed-shailendra-singh",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://singhshailendra.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Shaun Furtado",
+  "title": "Shaun Furtado's portfolio",
+  "slug": "listed-shaun-furtado",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shaunfurtado.is-a.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

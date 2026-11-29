@@ -1,0 +1,17 @@
+{
+  "name": "Shivam Garg",
+  "title": "Shivam Garg's portfolio",
+  "slug": "listed-shivam-garg",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shivamgarg82.github.io/Portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

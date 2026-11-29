@@ -1,0 +1,17 @@
+{
+  "name": "Sohanuzzaman Soad",
+  "title": "Sohanuzzaman Soad, Software Engineer | Mobile App Developer | AI Engineer",
+  "slug": "listed-sohanuzzaman-soad",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Mobile App Developer | AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ssoad.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

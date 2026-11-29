@@ -1,0 +1,17 @@
+{
+  "name": "Sumonta Saha Mridul",
+  "title": "Sumonta Saha Mridul's portfolio",
+  "slug": "listed-sumonta-saha-mridul",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sumonta056.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

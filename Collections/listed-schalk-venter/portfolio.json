@@ -1,0 +1,17 @@
+{
+  "name": "Schalk Venter",
+  "title": "Schalk Venter's portfolio",
+  "slug": "listed-schalk-venter",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://schalkventer.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

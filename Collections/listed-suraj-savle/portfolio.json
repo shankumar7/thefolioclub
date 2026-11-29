@@ -1,0 +1,17 @@
+{
+  "name": "Suraj Savle",
+  "title": "Suraj Savle, Full Stack Developer",
+  "slug": "listed-suraj-savle",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://surajsavle.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Syed Syab Ahmad Portfolio",
+  "title": "Syed Syab Ahmad Portfolio's portfolio",
+  "slug": "listed-syed-syab-ahmad-portfolio",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://syab.tech/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Saurabh Singh",
+  "title": "Saurabh Singh's portfolio",
+  "slug": "listed-saurabh-singh",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://saurabh-works.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

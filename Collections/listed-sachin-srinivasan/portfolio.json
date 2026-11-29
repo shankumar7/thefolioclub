@@ -1,0 +1,17 @@
+{
+  "name": "Sachin Srinivasan",
+  "title": "Sachin Srinivasan's portfolio",
+  "slug": "listed-sachin-srinivasan",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://s8sachin.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

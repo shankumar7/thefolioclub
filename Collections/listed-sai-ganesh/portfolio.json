@@ -1,0 +1,17 @@
+{
+  "name": "Sai Ganesh",
+  "title": "Sai Ganesh, Full Stack Developer, Ui/Ux Designer And Adobe Tools",
+  "slug": "listed-sai-ganesh",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer, Ui/Ux Designer And Adobe Tools. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://my-portfolio-iota-mauve-22.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

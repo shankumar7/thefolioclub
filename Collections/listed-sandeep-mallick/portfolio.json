@@ -1,0 +1,17 @@
+{
+  "name": "Sandeep Mallick",
+  "title": "Sandeep Mallick's portfolio",
+  "slug": "listed-sandeep-mallick",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sandeepmallick.github.io/sandeepportfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

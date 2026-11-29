@@ -1,0 +1,17 @@
+{
+  "name": "Sourav Dey",
+  "title": "Sourav Dey's portfolio",
+  "slug": "listed-sourav-dey",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://souravdey.space/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

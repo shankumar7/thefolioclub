@@ -1,0 +1,17 @@
+{
+  "name": "Sakshi Jaiswal",
+  "title": "Sakshi Jaiswal, Full Stack Developer | Next.Js | Ui/Ux",
+  "slug": "listed-sakshi-jaiswal",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Next.Js | Ui/Ux. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sakshi.is-cool.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

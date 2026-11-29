@@ -1,0 +1,17 @@
+{
+  "name": "Shubham Dey",
+  "title": "Shubham Dey, Student | AI/ML | Data Science",
+  "slug": "listed-shubham-dey",
+  "type": "external",
+  "category": "developer",
+  "description": "Student | AI/ML | Data Science. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shubhamdey01.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

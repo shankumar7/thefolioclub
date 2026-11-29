@@ -1,0 +1,17 @@
+{
+  "name": "Shivam Kashyap",
+  "title": "Shivam Kashyap's portfolio",
+  "slug": "listed-shivam-kashyap",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shivampro.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Siem Van Bree",
+  "title": "Siem Van Bree, Siem Van Bree - Software Developer",
+  "slug": "listed-siem-van-bree",
+  "type": "external",
+  "category": "developer",
+  "description": "Siem Van Bree - Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://siemvanbree.nl/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

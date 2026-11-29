@@ -1,0 +1,17 @@
+{
+  "name": "Saptarshi Mandal",
+  "title": "Saptarshi Mandal's portfolio",
+  "slug": "listed-saptarshi-mandal",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://saptarshimandal1618.framer.ai/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Syed Abdul Aman",
+  "title": "Syed Abdul Aman, Generative AI Developer | LLMs | Python",
+  "slug": "listed-syed-abdul-aman",
+  "type": "external",
+  "category": "developer",
+  "description": "Generative AI Developer | LLMs | Python. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://p-r-e-m-i-u-m.github.io/AmanGenAI/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

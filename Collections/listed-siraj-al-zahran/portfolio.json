@@ -1,0 +1,17 @@
+{
+  "name": "Siraj AL Zahran",
+  "title": "Siraj AL Zahran, Software Engineer | Tech Artisan",
+  "slug": "listed-siraj-al-zahran",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Tech Artisan. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sirajalzahran.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

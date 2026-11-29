@@ -1,0 +1,17 @@
+{
+  "name": "Syed Muhammad Saad Bukhari",
+  "title": "Syed Muhammad Saad Bukhari, Software Developer | Polygot Programmer",
+  "slug": "listed-syed-muhammad-saad-bukhari",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Polygot Programmer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://saadbukhari.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

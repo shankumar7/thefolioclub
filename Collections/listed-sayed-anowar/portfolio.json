@@ -1,0 +1,17 @@
+{
+  "name": "Sayed Anowar",
+  "title": "Sayed Anowar, Freelance Web Developer",
+  "slug": "listed-sayed-anowar",
+  "type": "external",
+  "category": "developer",
+  "description": "Freelance Web Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sayedanowar.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

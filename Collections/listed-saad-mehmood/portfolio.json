@@ -1,0 +1,17 @@
+{
+  "name": "Saad Mehmood",
+  "title": "Saad Mehmood, Full Stack Software Developer",
+  "slug": "listed-saad-mehmood",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://iamsaadmehmood.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

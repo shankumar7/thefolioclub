@@ -1,0 +1,17 @@
+{
+  "name": "Seyhun Akyurek",
+  "title": "Seyhun Akyurek's portfolio",
+  "slug": "listed-seyhun-akyurek",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.seyhunakyurek.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

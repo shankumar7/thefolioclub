@@ -1,0 +1,17 @@
+{
+  "name": "Shafiuzzaman",
+  "title": "Shafiuzzaman, Full Stack Developer | UI/UX",
+  "slug": "listed-shafiuzzaman",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | UI/UX. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shafisma.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

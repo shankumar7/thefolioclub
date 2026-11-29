@@ -1,0 +1,17 @@
+{
+  "name": "Syed Aashiq Ahamed",
+  "title": "Syed Aashiq Ahamed, Software Development Engineer | Frontend Engineer",
+  "slug": "listed-syed-aashiq-ahamed",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Development Engineer | Frontend Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.syedahamed.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

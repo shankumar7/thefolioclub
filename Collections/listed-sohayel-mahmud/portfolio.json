@@ -1,0 +1,17 @@
+{
+  "name": "Sohayel Mahmud",
+  "title": "Sohayel Mahmud, Computer Science Student| Competitive Programmer",
+  "slug": "listed-sohayel-mahmud",
+  "type": "external",
+  "category": "developer",
+  "description": "Computer Science Student| Competitive Programmer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sohayelmahmud.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

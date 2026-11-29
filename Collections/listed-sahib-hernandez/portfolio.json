@@ -1,0 +1,17 @@
+{
+  "name": "Sahib Hernández",
+  "title": "Sahib Hernández, Software Engineer & Music Producer",
+  "slug": "listed-sahib-hernandez",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer & Music Producer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.presoftcore.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

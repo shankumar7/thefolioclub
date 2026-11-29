@@ -1,0 +1,17 @@
+{
+  "name": "Supratik Bhowal",
+  "title": "Supratik Bhowal, Ai/Ml Student | Junior Researcher",
+  "slug": "listed-supratik-bhowal",
+  "type": "external",
+  "category": "developer",
+  "description": "Ai/Ml Student | Junior Researcher. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://supratikb23.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

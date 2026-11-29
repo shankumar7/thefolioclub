@@ -1,0 +1,17 @@
+{
+  "name": "Shihablabs",
+  "title": "Shihablabs, Full Stack Developer / Software Engineer",
+  "slug": "listed-shihablabs",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer / Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shihablabs.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

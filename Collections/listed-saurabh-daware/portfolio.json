@@ -1,0 +1,17 @@
+{
+  "name": "Saurabh Daware",
+  "title": "Saurabh Daware's portfolio",
+  "slug": "listed-saurabh-daware",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.saurabhdaware.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

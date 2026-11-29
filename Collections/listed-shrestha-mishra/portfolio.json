@@ -1,0 +1,17 @@
+{
+  "name": "Shrestha Mishra",
+  "title": "Shrestha Mishra, Software Engineer | CS @ University Of Texas At Austin",
+  "slug": "listed-shrestha-mishra",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | CS @ University Of Texas At Austin. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shresthamishra.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

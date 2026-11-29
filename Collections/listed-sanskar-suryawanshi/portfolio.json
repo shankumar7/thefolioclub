@@ -1,0 +1,17 @@
+{
+  "name": "Sanskar Suryawanshi",
+  "title": "Sanskar Suryawanshi, Full Stack Architect",
+  "slug": "listed-sanskar-suryawanshi",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Architect. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://010101-sans.is-a.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

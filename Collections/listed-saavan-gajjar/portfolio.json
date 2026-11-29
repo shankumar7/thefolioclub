@@ -1,0 +1,17 @@
+{
+  "name": "Saavan Gajjar",
+  "title": "Saavan Gajjar, Software Engineer | Full Stack",
+  "slug": "listed-saavan-gajjar",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Full Stack. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.saavangajjardev.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Samarth Kadam",
+  "title": "Samarth Kadam's portfolio",
+  "slug": "listed-samarth-kadam",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://samarthkadam.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Saurabh Patil",
+  "title": "Saurabh Patil, Code Craftsman",
+  "slug": "listed-saurabh-patil",
+  "type": "external",
+  "category": "developer",
+  "description": "Code Craftsman. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://saurabhpatil.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Sai Terukula",
+  "title": "Sai Terukula, DevOps Engineer",
+  "slug": "listed-sai-terukula",
+  "type": "external",
+  "category": "developer",
+  "description": "DevOps Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://saiterukula.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

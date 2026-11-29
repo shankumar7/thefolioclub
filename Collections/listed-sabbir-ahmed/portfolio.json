@@ -1,0 +1,17 @@
+{
+  "name": "Sabbir Ahmed",
+  "title": "Sabbir Ahmed, Full Stack Developer",
+  "slug": "listed-sabbir-ahmed",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sabbirahmed.net/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

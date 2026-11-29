@@ -1,0 +1,17 @@
+{
+  "name": "Shannon Crabill",
+  "title": "Shannon Crabill's portfolio",
+  "slug": "listed-shannon-crabill",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shannoncrabill.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

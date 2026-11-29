@@ -1,0 +1,17 @@
+{
+  "name": "Sagar Bhusal",
+  "title": "Sagar Bhusal, Expert System Admin And DevOps Engineer.",
+  "slug": "listed-sagar-bhusal",
+  "type": "external",
+  "category": "developer",
+  "description": "Expert System Admin And DevOps Engineer.. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.sagarb.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

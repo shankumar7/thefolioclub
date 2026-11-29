@@ -1,0 +1,17 @@
+{
+  "name": "Siddharth Chattoraj",
+  "title": "Siddharth Chattoraj, Full Stack Developer | Production Designer",
+  "slug": "listed-siddharth-chattoraj",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Production Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://siddharthchattoraj.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

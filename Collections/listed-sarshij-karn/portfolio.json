@@ -1,0 +1,17 @@
+{
+  "name": "Sarshij Karn",
+  "title": "Sarshij Karn, Electronics,Communication & Information Engineer",
+  "slug": "listed-sarshij-karn",
+  "type": "external",
+  "category": "developer",
+  "description": "Electronics,Communication & Information Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sarshijkarn.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

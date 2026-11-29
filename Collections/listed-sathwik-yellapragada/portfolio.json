@@ -1,0 +1,17 @@
+{
+  "name": "Sathwik Yellapragada",
+  "title": "Sathwik Yellapragada, Full Stack Developer",
+  "slug": "listed-sathwik-yellapragada",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.sathwiky.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

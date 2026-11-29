@@ -1,0 +1,17 @@
+{
+  "name": "Sanjiv Thapa",
+  "title": "Sanjiv Thapa, Backend Developer",
+  "slug": "listed-sanjiv-thapa",
+  "type": "external",
+  "category": "developer",
+  "description": "Backend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio.sanjivthapa.com.np/home",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

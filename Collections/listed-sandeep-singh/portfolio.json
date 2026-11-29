@@ -1,0 +1,17 @@
+{
+  "name": "Sandeep Singh",
+  "title": "Sandeep Singh, Full Stack Developer",
+  "slug": "listed-sandeep-singh",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-seven-bice-pdn04n7l52.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

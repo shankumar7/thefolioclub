@@ -1,0 +1,17 @@
+{
+  "name": "Soumyajit Basak",
+  "title": "Soumyajit Basak, Software Developer",
+  "slug": "listed-soumyajit-basak",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://soumyajitbasak.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

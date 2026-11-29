@@ -1,0 +1,17 @@
+{
+  "name": "Sabin Ranabhat",
+  "title": "Sabin Ranabhat, Senior Mobile Developer",
+  "slug": "listed-sabin-ranabhat",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Mobile Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sawin.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Serhii Nazarov",
+  "title": "Serhii Nazarov, Senior Front-End | Full Stack Engineer",
+  "slug": "listed-serhii-nazarov",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Front-End | Full Stack Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.serhii-nazarov.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
