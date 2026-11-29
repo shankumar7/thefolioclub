@@ -20,8 +20,8 @@
     "developer"
   ],
   "github": "https://github.com/shankumar7",
-  "screenshot": "preview.png",
   "license": "MIT",
+  "screenshot": "preview.png",
   "build": {
     "script": "build",
     "output": "dist"

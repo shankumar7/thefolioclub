@@ -1,5 +1,5 @@
 {
-  "name": "Teodor Ili\u0107",
+  "name": "Teodor Ilić",
   "title": "Spotlight (React) in Graphite",
   "slug": "preset-react-vite-graphite",
   "type": "source",
@@ -20,8 +20,8 @@
     "blue"
   ],
   "github": "https://github.com/shankumar7",
-  "screenshot": "preview.png",
   "license": "MIT",
+  "screenshot": "preview.png",
   "build": {
     "script": "build",
     "output": "dist"
