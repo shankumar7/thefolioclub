@@ -66,7 +66,7 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
             {p.avatarUrl && <img src={p.avatarUrl} alt="" width={24} height={24} className="h-6 w-6 rounded-full border border-line bg-sunk" />}
             <span className="font-medium text-ink">{p.name}</span>
             {p.author && (
-              <a href={p.github} target="_blank" rel="noopener noreferrer" className="link">
+              <a href={p.github} target="_blank" rel="noopener noreferrer" className="text-link">
                 @{p.author}
               </a>
             )}
@@ -164,7 +164,7 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
               <span className="font-mono">No. {p.accession}</span>
             </Row>
             <Row label="Category">
-              <Link href={`/gallery/?q=${encodeURIComponent(p.category)}`} className="link capitalize">
+              <Link href={`/gallery/?q=${encodeURIComponent(p.category)}`} className="text-link capitalize">
                 {p.category}
               </Link>
             </Row>
@@ -202,7 +202,7 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
               <span className="font-mono text-micro">{formatDate(p.addedAt)}</span>
             </Row>
             <Row label="Source">
-              <a href={sourceUrl(p.sourcePath)} target="_blank" rel="noopener noreferrer" className="link break-all font-mono text-micro">
+              <a href={sourceUrl(p.sourcePath)} target="_blank" rel="noopener noreferrer" className="text-link break-all font-mono text-micro">
                 {p.sourcePath}/
               </a>
             </Row>

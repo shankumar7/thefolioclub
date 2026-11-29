@@ -83,7 +83,7 @@ export default function SubmitPage() {
         </div>
         <p className="mt-8 max-w-prose text-small text-ink-soft">
           Rather not use GitHub&apos;s editor?{" "}
-          <a href={linkIssueUrl} target="_blank" rel="noopener noreferrer" className="link text-ink">
+          <a href={linkIssueUrl} target="_blank" rel="noopener noreferrer" className="text-link text-ink">
             Send the link through an issue form
           </a>
           . Once a maintainer approves it, a bot takes a screenshot of your site and opens the pull request.
@@ -100,7 +100,7 @@ export default function SubmitPage() {
           <ol className="space-y-5">
             {[
               <>
-                <a href={`${REPO_URL}/fork`} target="_blank" rel="noopener noreferrer" className="link text-ink">Fork the repository</a>{" "}
+                <a href={`${REPO_URL}/fork`} target="_blank" rel="noopener noreferrer" className="text-link text-ink">Fork the repository</a>{" "}
                 and clone your fork.
               </>,
               <>
@@ -165,7 +165,7 @@ export default function SubmitPage() {
                 </li>
               ))}
             </ul>
-            <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer" className="link mt-8 inline-flex items-center gap-1 text-small text-ink">
+            <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer" className="text-link mt-8 inline-flex items-center gap-1 text-small text-ink">
               Read the full contributing guide
               <Icon name="arrow-up-right" size={14} />
             </a>
