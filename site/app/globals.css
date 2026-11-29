@@ -3,30 +3,33 @@
 @tailwind utilities;
 
 /* Tokens: see docs/DESIGN.md. Space-separated RGB so Tailwind can add alpha. */
+/* Dealt by tasteskill: palette "white-link-blue" (Sheet and biro), radius "sharp".
+   White card stock and biro-blue ink: the index card the site is named for. */
 :root {
-  --c-paper: 243 239 230;
-  --c-card: 250 248 242;
-  --c-sunk: 235 230 219;
-  --c-ink: 27 25 21;
-  --c-ink-soft: 97 91 81;
-  --c-ink-faint: 138 131 119;
-  --c-line: 219 211 196;
-  --c-accent: 184 58 27;
-  --c-accent-soft: 246 222 210;
+  --c-paper: 255 255 255;
+  --c-card: 255 255 255;
+  --c-sunk: 244 244 244;
+  --c-ink: 17 17 17;
+  --c-ink-soft: 107 107 107;
+  --c-ink-faint: 163 163 163;
+  --c-line: 226 226 226;
+  --c-accent: 26 75 224;
+  --c-accent-soft: 230 236 252;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   color-scheme: light;
 }
 
+/* Dark: the palette's inverse (#111 / #1e1e1e), biro blue lifted for contrast. */
 .dark {
-  --c-paper: 21 19 15;
-  --c-card: 30 27 23;
-  --c-sunk: 38 35 30;
-  --c-ink: 239 233 222;
-  --c-ink-soft: 172 164 150;
-  --c-ink-faint: 110 104 94;
-  --c-line: 56 52 45;
-  --c-accent: 238 111 75;
-  --c-accent-soft: 70 36 26;
+  --c-paper: 17 17 17;
+  --c-card: 30 30 30;
+  --c-sunk: 38 38 38;
+  --c-ink: 255 255 255;
+  --c-ink-soft: 154 154 154;
+  --c-ink-faint: 96 96 96;
+  --c-line: 51 51 51;
+  --c-accent: 138 164 255;
+  --c-accent-soft: 30 40 82;
   color-scheme: dark;
 }
 

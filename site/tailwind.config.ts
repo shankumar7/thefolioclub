@@ -19,9 +19,9 @@ const config: Config = {
         line: token("line"),
         accent: token("accent"),
         "accent-soft": token("accent-soft"),
-        terminal: "#1B1915",
-        "terminal-text": "#EFE9DE",
-        "terminal-dim": "#9C9487",
+        terminal: "#111111",
+        "terminal-text": "#F4F4F4",
+        "terminal-dim": "#9A9A9A",
       },
       fontFamily: {
         display: ["Newsreader", "Iowan Old Style", "Georgia", "serif"],
@@ -38,9 +38,10 @@ const config: Config = {
         micro: ["0.75rem", { lineHeight: "1.4" }],
       },
       borderRadius: {
+        // "sharp" radius scale from the dealt system (developer tools)
         sm: "4px",
-        md: "8px",
-        lg: "12px",
+        md: "4px",
+        lg: "8px",
       },
       maxWidth: {
         content: "1200px",

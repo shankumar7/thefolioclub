@@ -42,7 +42,7 @@ function render(node: Node, prefix: string, lines: React.ReactNode[], depth: num
             {prefix}
             {last ? "└── " : "├── "}
           </span>
-          <span className={child.children ? "text-[#E9A27F]" : ""}>
+          <span className={child.children ? "text-[#B9C9FF]" : ""}>
             {child.name}
             {child.children ? "/" : ""}
           </span>

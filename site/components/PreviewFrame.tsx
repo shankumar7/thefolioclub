@@ -44,7 +44,7 @@ export default function PreviewFrame({ src, title }: { src: string; title: strin
               aria-pressed={device === d.id}
               aria-label={d.label}
               title={d.label}
-              className={`inline-flex h-8 w-9 items-center justify-center rounded-[6px] transition-[background-color,color,box-shadow] duration-state ease-out ${
+              className={`inline-flex h-8 w-9 items-center justify-center rounded-[2px] transition-[background-color,color,box-shadow] duration-state ease-out ${
                 device === d.id ? "bg-card text-ink shadow-[0_1px_2px_rgb(var(--c-ink)/0.12)]" : "text-ink-soft hover:text-ink"
               }`}
             >

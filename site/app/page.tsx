@@ -126,10 +126,10 @@ export default function HomePage() {
               {portfolios.length > 5 && <div className="text-terminal-dim">├── … {portfolios.length - 5} more</div>}
               <div>
                 <span className="text-terminal-dim">└── </span>
-                <span className="rounded-sm bg-[#EE6F4B]/20 px-1 text-[#F4A487]">your-username-portfolio/</span>
+                <span className="rounded-sm bg-[#1A4BE0]/40 px-1 text-[#B9C9FF]">your-username-portfolio/</span>
               </div>
               <div className="text-terminal-dim">
-                {"    "}└── portfolio.json <span className="text-[#F4A487]">← all a link needs</span>
+                {"    "}└── portfolio.json <span className="text-[#B9C9FF]">← all a link needs</span>
               </div>
             </div>
           </figure>

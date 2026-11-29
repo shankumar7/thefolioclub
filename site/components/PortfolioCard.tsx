@@ -9,7 +9,7 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
   const href = `/portfolio/${p.slug}/`;
   return (
     <article className="folder-tab group relative flex flex-col rounded-lg border border-line bg-card transition-[transform,box-shadow,border-color] duration-hover ease-out motion-safe:hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-lift">
-      <div className="relative aspect-[16/10] overflow-hidden rounded-t-[11px] border-b border-line bg-sunk">
+      <div className="relative aspect-[16/10] overflow-hidden rounded-t-[7px] border-b border-line bg-sunk">
         <PortfolioVisual portfolio={p} eager={eager} zoomOnHover />
       </div>
 

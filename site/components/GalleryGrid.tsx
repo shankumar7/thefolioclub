@@ -130,7 +130,7 @@ export default function GalleryGrid({
                 type="button"
                 onClick={() => update({ kind: k.value })}
                 aria-pressed={f.kind === k.value}
-                className={`h-9 rounded-[6px] px-3 text-small font-medium transition-[background-color,color,box-shadow] duration-state ease-out ${
+                className={`h-9 rounded-[2px] px-3 text-small font-medium transition-[background-color,color,box-shadow] duration-state ease-out ${
                   f.kind === k.value ? "bg-card text-ink shadow-[0_1px_2px_rgb(var(--c-ink)/0.12)]" : "text-ink-soft hover:text-ink"
                 }`}
               >
