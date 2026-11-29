@@ -33,7 +33,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
 }
 
 const KIND: Record<string, string> = {
-  static: "Live: HTML, CSS and JavaScript",
+  static: "Live: static HTML",
   prebuilt: "Live: framework build",
   source: "Live: built from source by CI",
   external: "Link only",
