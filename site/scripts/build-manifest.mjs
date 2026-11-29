@@ -199,6 +199,10 @@ function main() {
       avatarUrl: author ? `https://github.com/${author}.png?size=96` : null,
       demoUrl: m.demo_url || "",
       repository: typeof m.repository === "string" ? m.repository : "",
+      preset:
+        m.preset && typeof m.preset === "object"
+          ? { layout: String(m.preset.layout || ""), style: String(m.preset.style || ""), person: String(m.preset.person || "") }
+          : null,
       host,
       license: typeof m.license === "string" && m.license ? m.license : null,
       screenshotUrl,

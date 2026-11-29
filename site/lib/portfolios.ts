@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { Portfolio } from "./types";
+import type { Portfolio, PortfolioSummary } from "./types";
 
 const DATA_FILE = path.join(process.cwd(), "data", "portfolios.json");
 
@@ -35,7 +35,7 @@ export function getNeighbours(slug: string) {
 
 export function getRelated(p: Portfolio, limit = 3): Portfolio[] {
   return getAllPortfolios()
-    .filter((o) => o.slug !== p.slug)
+    .filter((o) => o.slug !== p.slug && Boolean(o.preset) === Boolean(p.preset))
     .map((o) => ({
       o,
       score:
@@ -65,9 +65,32 @@ export interface Contributor {
   portfolios: Portfolio[];
 }
 
+/** Card data only: drops the per-file listing the gallery never shows. */
+export function toSummary({ files: _files, ...rest }: Portfolio): PortfolioSummary {
+  return rest;
+}
+
+export const isPreset = (p: Pick<Portfolio, "preset">) => Boolean(p.preset);
+
+/** Portfolios made by people (presets left out). */
+export function getPeoplePortfolios(): Portfolio[] {
+  return getAllPortfolios().filter((p) => !p.preset);
+}
+
+/** The same layout in other styles, and the same style in other layouts. */
+export function getPresetSiblings(p: Portfolio) {
+  if (!p.preset) return { sameLayout: [], sameStyle: [] };
+  const all = getAllPortfolios().filter((o) => o.preset);
+  const byName = (a: Portfolio, b: Portfolio) => a.slug.localeCompare(b.slug);
+  return {
+    sameLayout: all.filter((o) => o.preset!.layout === p.preset!.layout).sort(byName),
+    sameStyle: all.filter((o) => o.preset!.style === p.preset!.style).sort(byName),
+  };
+}
+
 export function getContributors(): Contributor[] {
   const map = new Map<string, Contributor>();
-  for (const p of getAllPortfolios()) {
+  for (const p of getPeoplePortfolios()) {
     const key = p.author || p.name;
     const c = map.get(key) || { author: p.author, name: p.name, github: p.github, avatarUrl: p.avatarUrl, portfolios: [] };
     c.portfolios.push(p);
@@ -77,8 +100,9 @@ export function getContributors(): Contributor[] {
 }
 
 export function getStats() {
-  const all = getAllPortfolios();
+  const all = getPeoplePortfolios();
   return {
+    presets: getAllPortfolios().length - all.length,
     portfolios: all.length,
     contributors: new Set(all.map((p) => p.author || p.name)).size,
     technologies: new Set(all.flatMap((p) => p.tech.map((t) => t.toLowerCase()))).size,
