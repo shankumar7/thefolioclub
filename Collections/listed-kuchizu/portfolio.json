@@ -1,0 +1,17 @@
+{
+  "name": "Kuchizu",
+  "title": "Kuchizu, DevOps Engineer",
+  "slug": "listed-kuchizu",
+  "type": "external",
+  "category": "developer",
+  "description": "DevOps Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kuchizu.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

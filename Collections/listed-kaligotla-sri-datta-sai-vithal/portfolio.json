@@ -1,0 +1,17 @@
+{
+  "name": "Kaligotla Sri Datta Sai Vithal",
+  "title": "Kaligotla Sri Datta Sai Vithal, Full Stack Developer / Gen AI Engineer",
+  "slug": "listed-kaligotla-sri-datta-sai-vithal",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer / Gen AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sridattasai18.github.io/Neo-folio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

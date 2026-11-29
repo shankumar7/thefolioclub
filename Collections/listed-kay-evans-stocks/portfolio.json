@@ -1,0 +1,17 @@
+{
+  "name": "Kay Evans-Stocks",
+  "title": "Kay Evans-Stocks, Design Engineer",
+  "slug": "listed-kay-evans-stocks",
+  "type": "external",
+  "category": "developer",
+  "description": "Design Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.kaystocks.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

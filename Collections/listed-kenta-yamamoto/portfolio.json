@@ -1,0 +1,17 @@
+{
+  "name": "Kenta Yamamoto",
+  "title": "Kenta Yamamoto's portfolio",
+  "slug": "listed-kenta-yamamoto",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ychof.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

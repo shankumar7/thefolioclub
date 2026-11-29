@@ -1,0 +1,17 @@
+{
+  "name": "Keita Yamada",
+  "title": "Keita Yamada, Designer & Web Developer",
+  "slug": "listed-keita-yamada",
+  "type": "external",
+  "category": "developer",
+  "description": "Designer & Web Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://p5aholic.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

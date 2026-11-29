@@ -1,0 +1,17 @@
+{
+  "name": "Kidus Bewket",
+  "title": "Kidus Bewket's portfolio",
+  "slug": "listed-kidus-bewket",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kidus.ca/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

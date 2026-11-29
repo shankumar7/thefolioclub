@@ -1,0 +1,17 @@
+{
+  "name": "Kalp Senghani",
+  "title": "Kalp Senghani, ‍ Full Stack Developer || Ai Engineer",
+  "slug": "listed-kalp-senghani",
+  "type": "external",
+  "category": "developer",
+  "description": "‍ Full Stack Developer || Ai Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kalpsenghani.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

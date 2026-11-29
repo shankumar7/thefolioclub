@@ -1,0 +1,17 @@
+{
+  "name": "Keith Lau",
+  "title": "Keith Lau's portfolio",
+  "slug": "listed-keith-lau",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://keithlau2015.github.io/portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

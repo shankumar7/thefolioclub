@@ -1,0 +1,17 @@
+{
+  "name": "Kajendran Alagaratnam",
+  "title": "Kajendran Alagaratnam, Senior Engineer | Developer Experience & Tooling",
+  "slug": "listed-kajendran-alagaratnam",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Engineer | Developer Experience & Tooling. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kajendran.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

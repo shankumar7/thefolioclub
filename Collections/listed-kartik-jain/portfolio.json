@@ -1,0 +1,17 @@
+{
+  "name": "Kartik Jain",
+  "title": "Kartik Jain, ‍ Backend Developer | Cybersecurity Enthusiast",
+  "slug": "listed-kartik-jain",
+  "type": "external",
+  "category": "developer",
+  "description": "‍ Backend Developer | Cybersecurity Enthusiast. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jkartik.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

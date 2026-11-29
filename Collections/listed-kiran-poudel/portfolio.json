@@ -1,0 +1,17 @@
+{
+  "name": "Kiran Poudel",
+  "title": "Kiran Poudel's portfolio",
+  "slug": "listed-kiran-poudel",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pkiran.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

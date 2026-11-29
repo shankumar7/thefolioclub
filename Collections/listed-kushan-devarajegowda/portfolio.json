@@ -1,0 +1,17 @@
+{
+  "name": "Kushan Devarajegowda",
+  "title": "Kushan Devarajegowda, Software Developer | Software Engineer | Sde | Swe",
+  "slug": "listed-kushan-devarajegowda",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Software Engineer | Sde | Swe. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ikushdev.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

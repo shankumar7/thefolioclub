@@ -1,0 +1,17 @@
+{
+  "name": "Kaushal Raj Gupta",
+  "title": "Kaushal Raj Gupta, Full Stack Developer | Cybersecurity Expert",
+  "slug": "listed-kaushal-raj-gupta",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Cybersecurity Expert. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kaushalrajgupta.is-a.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Konan Serge",
+  "title": "Konan Serge, Web Developer | PERN",
+  "slug": "listed-konan-serge",
+  "type": "external",
+  "category": "developer",
+  "description": "Web Developer | PERN. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://serge07cloud.github.io/portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

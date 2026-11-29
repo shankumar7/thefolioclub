@@ -1,0 +1,17 @@
+{
+  "name": "Kenzy Codex",
+  "title": "Kenzy Codex, Software Developer | Backend Engineer",
+  "slug": "listed-kenzy-codex",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Backend Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kenzycodex.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

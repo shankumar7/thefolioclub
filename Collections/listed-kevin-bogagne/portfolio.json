@@ -1,0 +1,17 @@
+{
+  "name": "Kevin Bogagne",
+  "title": "Kevin Bogagne, Software Engineer",
+  "slug": "listed-kevin-bogagne",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kevinbg.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

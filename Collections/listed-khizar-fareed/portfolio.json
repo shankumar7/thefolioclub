@@ -1,0 +1,17 @@
+{
+  "name": "Khizar Fareed",
+  "title": "Khizar Fareed, Engineer",
+  "slug": "listed-khizar-fareed",
+  "type": "external",
+  "category": "developer",
+  "description": "Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://khizarfareed.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

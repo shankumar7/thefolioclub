@@ -1,0 +1,17 @@
+{
+  "name": "Kuppili Nikhilesh Raju",
+  "title": "Kuppili Nikhilesh Raju, AI/ML Engineer",
+  "slug": "listed-kuppili-nikhilesh-raju",
+  "type": "external",
+  "category": "developer",
+  "description": "AI/ML Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nikhileshraju.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Kaveen Kumarasinghe",
+  "title": "Kaveen Kumarasinghe, Software Engineer | Money Movement & AI",
+  "slug": "listed-kaveen-kumarasinghe",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Money Movement & AI. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kaveenk.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

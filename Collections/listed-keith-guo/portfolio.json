@@ -1,0 +1,17 @@
+{
+  "name": "Keith Guo",
+  "title": "Keith Guo, AI Engineer",
+  "slug": "listed-keith-guo",
+  "type": "external",
+  "category": "developer",
+  "description": "AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dinq.me/keith",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
