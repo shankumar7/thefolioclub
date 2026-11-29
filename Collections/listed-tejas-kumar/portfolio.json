@@ -1,0 +1,17 @@
+{
+  "name": "Tejas Kumar",
+  "title": "Tejas Kumar's portfolio",
+  "slug": "listed-tejas-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://tej.as/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

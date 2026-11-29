@@ -1,0 +1,17 @@
+{
+  "name": "Tiago Leite",
+  "title": "Tiago Leite's portfolio",
+  "slug": "listed-tiago-leite",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.tiagocreator.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

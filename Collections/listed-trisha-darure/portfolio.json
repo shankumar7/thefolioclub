@@ -1,0 +1,17 @@
+{
+  "name": "Trisha Darure",
+  "title": "Trisha Darure, Full Stack Engineer",
+  "slug": "listed-trisha-darure",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://trishadar.github.io/Portfolio/#about",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

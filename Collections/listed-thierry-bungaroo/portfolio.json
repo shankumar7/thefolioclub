@@ -1,0 +1,17 @@
+{
+  "name": "Thierry Bungaroo",
+  "title": "Thierry Bungaroo, Software Developer & Software Engineer",
+  "slug": "listed-thierry-bungaroo",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer & Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://crackedontiti.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

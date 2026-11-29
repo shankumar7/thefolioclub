@@ -1,0 +1,17 @@
+{
+  "name": "Tushar Kanjariya",
+  "title": "Tushar Kanjariya, Full Stack Developer",
+  "slug": "listed-tushar-kanjariya",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://tusharkanjariya.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

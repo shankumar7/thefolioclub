@@ -1,0 +1,17 @@
+{
+  "name": "Tushar Singh Bisht",
+  "title": "Tushar Singh Bisht's portfolio",
+  "slug": "listed-tushar-singh-bisht",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://tusharsinghbisht.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

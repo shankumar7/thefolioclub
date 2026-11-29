@@ -1,0 +1,17 @@
+{
+  "name": "Thiago Sousa",
+  "title": "Thiago Sousa, Cryptographer - Full Stack Developer",
+  "slug": "listed-thiago-sousa",
+  "type": "external",
+  "category": "developer",
+  "description": "Cryptographer - Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://github.com/ThiagoSousa81",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

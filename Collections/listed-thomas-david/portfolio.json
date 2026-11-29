@@ -1,0 +1,17 @@
+{
+  "name": "Thomas David",
+  "title": "Thomas David's portfolio",
+  "slug": "listed-thomas-david",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://thomas-david-portfolio.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

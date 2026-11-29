@@ -1,0 +1,17 @@
+{
+  "name": "Truong Thanh Long",
+  "title": "Truong Thanh Long, Frontend Developer",
+  "slug": "listed-truong-thanh-long",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-thanhlong.vercel.app/en",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

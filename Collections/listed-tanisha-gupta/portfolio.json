@@ -1,0 +1,17 @@
+{
+  "name": "Tanisha Gupta",
+  "title": "Tanisha Gupta's portfolio",
+  "slug": "listed-tanisha-gupta",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://tanishagupta1.github.io/Tanisha-Gupta-portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

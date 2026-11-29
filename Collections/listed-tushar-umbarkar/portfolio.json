@@ -1,0 +1,17 @@
+{
+  "name": "Tushar Umbarkar",
+  "title": "Tushar Umbarkar, Software Engineer | GenAI & Agentic Systems",
+  "slug": "listed-tushar-umbarkar",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | GenAI & Agentic Systems. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://tusharumbarkar.space/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Tinotenda Mhedziso",
+  "title": "Tinotenda Mhedziso, Software Developer",
+  "slug": "listed-tinotenda-mhedziso",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://tinotenda-mhedziso.pages.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Tejas Gupta",
+  "title": "Tejas Gupta's portfolio",
+  "slug": "listed-tejas-gupta",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.tejas-gupta.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

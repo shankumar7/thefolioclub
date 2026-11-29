@@ -1,0 +1,17 @@
+{
+  "name": "Tvoosai",
+  "title": "Tvoosai, Freelance Mobile, Web & Backend Developer",
+  "slug": "listed-tvoosai",
+  "type": "external",
+  "category": "developer",
+  "description": "Freelance Mobile, Web & Backend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.tvoosai.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

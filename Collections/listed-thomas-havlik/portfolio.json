@@ -1,0 +1,17 @@
+{
+  "name": "Thomas Havlik",
+  "title": "Thomas Havlik, Software Architect | Medical Student",
+  "slug": "listed-thomas-havlik",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Architect | Medical Student. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://thavlik.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

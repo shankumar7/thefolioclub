@@ -1,0 +1,17 @@
+{
+  "name": "Taiizor",
+  "title": "Taiizor, .Net Developer",
+  "slug": "listed-taiizor",
+  "type": "external",
+  "category": "developer",
+  "description": ".Net Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://github.com/Taiizor",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
