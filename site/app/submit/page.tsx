@@ -39,7 +39,8 @@ const CHECKS = [
 const TYPES = [
   { type: "external", label: "Just a link", body: "Only portfolio.json with your demo_url. A screenshot is optional." },
   { type: "static", label: "Your code", body: "HTML, CSS and JavaScript with no build step. Runs live in the gallery." },
-  { type: "prebuilt", label: "Your build", body: "Your framework's build output in dist/, plus your source in source/ if you like." },
+  { type: "source", label: "Your framework project", body: "React, Next, Vue, Svelte or Astro in source/. CI installs and builds it for you." },
+  { type: "prebuilt", label: "Your build", body: "Your own build output in dist/, plus your source in source/ if you like." },
 ];
 
 function SectionHead({ id, title, children }: { id: string; title: React.ReactNode; children: React.ReactNode }) {

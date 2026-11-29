@@ -66,7 +66,7 @@ if (fs.existsSync(dest)) {
 
 const name = flag("display-name") || (await ask("Your display name", user));
 const title = flag("title") || (await ask("Portfolio title", "Developer portfolio"));
-let type = flag("type") || (await ask(`Type [static = your HTML/CSS/JS, prebuilt = framework build output, external = just a link]`, "static"));
+let type = flag("type") || (await ask(`Type [static = HTML/CSS/JS, source = framework project CI builds, prebuilt = your own build output, external = just a link]`, "static"));
 if (!VALID_TYPES.includes(type)) type = "static";
 let category = flag("category") || (await ask(`Category [${VALID_CATEGORIES.join("/")}]`, "developer"));
 if (!VALID_CATEGORIES.includes(category)) category = "other";
@@ -87,6 +87,15 @@ if (type === "prebuilt") {
     "Optional: put your framework source here (no node_modules). It is shown and zipped, never built.\n"
   );
 }
+if (type === "source") {
+  for (const f of ["index.html", "style.css", "script.js"]) fs.rmSync(path.join(dest, f), { force: true });
+  fs.mkdirSync(path.join(dest, "source"), { recursive: true });
+  fs.writeFileSync(
+    path.join(dest, "source", "README.md"),
+    "Put your framework project here: package.json, its lockfile, config and src/.\n" +
+      "CI runs `npm run build` with FOLIO_BASE_PATH set; see CONTRIBUTING.md, Framework portfolios.\n"
+  );
+}
 if (type === "external") {
   // Link only: the folder is just portfolio.json. A screenshot is optional.
   for (const f of ["index.html", "style.css", "script.js", "preview.png"]) fs.rmSync(path.join(dest, f), { force: true });
@@ -99,11 +108,12 @@ const manifest = {
   type,
   category,
   description: "One or two sentences about your portfolio (max 200 characters).",
-  tech: type === "external" ? [] : ["HTML", "CSS", "JavaScript"],
+  tech: type === "external" ? [] : type === "source" ? ["React", "Vite"] : ["HTML", "CSS", "JavaScript"],
   tags: ["minimalist"],
   github: `https://github.com/${user}`,
   demo_url: demoUrl,
-  screenshot: type === "external" ? undefined : "preview.png",
+  screenshot: type === "external" || type === "source" ? undefined : "preview.png",
+  build: type === "source" ? { script: "build", output: "dist" } : undefined,
   license: type === "external" ? undefined : "MIT",
 };
 fs.writeFileSync(path.join(dest, "portfolio.json"), JSON.stringify(manifest, null, 2) + "\n");
@@ -114,7 +124,7 @@ console.log(`
 
   next:
     1. edit ${rel}/portfolio.json (description, tech, tags)
-    2. ${type === "static" ? `replace ${rel}/index.html, style.css, script.js with your site` : type === "prebuilt" ? `copy your build output into ${rel}/dist/` : "nothing else to add — your folder is just portfolio.json"}
+    2. ${type === "static" ? `replace ${rel}/index.html, style.css, script.js with your site` : type === "prebuilt" ? `copy your build output into ${rel}/dist/` : type === "source" ? `copy your project (package.json, lockfile, src/) into ${rel}/source/ and set its base path (CONTRIBUTING.md)` : "nothing else to add — your folder is just portfolio.json"}
     3. ${type === "external" ? `optional: add a screenshot (npm run screenshot -- --url ${demoUrl || "<url>"} --out ${rel}/preview.png) and set "screenshot": "preview.png"` : `replace ${rel}/preview.png  (npm run screenshot -- ${rel})`}
     4. npm run validate -- ${rel}
     5. npm run dev  → http://localhost:3000/portfolio/${slug}/
