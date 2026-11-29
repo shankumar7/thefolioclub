@@ -38,39 +38,41 @@ export default function Footer() {
   const nextNo = String(getAllPortfolios().length + 1).padStart(3, "0");
 
   return (
-    <footer className="closing flex flex-col border-t border-line">
-      <div className="wrap grid flex-1 items-start gap-12 py-20 lg:grid-cols-12 lg:gap-8 lg:py-24">
-        <div className="lg:col-span-6 lg:pt-6">
-          <h2 className="font-display text-h1 text-ink">
-            No. {nextNo} <span className="text-ink-soft">is open.</span>
-          </h2>
-          <p className="mt-4 max-w-md text-ink-soft">
-            Add your code, your build, or just your link. It takes about two minutes, and the bot will help.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/submit/" className="btn-primary !h-11 !px-5">
-              Add your portfolio
-            </Link>
-            <Link href="/submit/#link" className="btn-secondary !h-11 !px-5">
-              <Icon name="link" size={16} />
-              Add just a link
-            </Link>
-          </div>
-        </div>
-        <Link
-          href="/submit/"
-          className="group block overflow-hidden rounded-lg border border-line shadow-frame transition-[border-color,transform] duration-hover ease-out hover:border-ink/25 motion-safe:hover:-translate-y-0.5 lg:col-span-6"
-          aria-label={`Claim number ${nextNo}: add your portfolio`}
-        >
-          <div className="aspect-[16/10]">
-            <LinkPoster host="your-site.dev" name="Your name" accession={nextNo} />
-          </div>
-        </Link>
-      </div>
-
-      <div className="border-t border-line">
-        <div className="wrap grid gap-10 py-12 lg:grid-cols-12 lg:gap-8">
+    <footer className="closing">
+      <div className="wrap grid h-full content-between gap-16 py-20">
+        {/* Row 1: the close */}
+        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-x-6">
           <div className="lg:col-span-6">
+            <h2 className="font-display text-h1 text-ink">
+              No. {nextNo} <span className="text-ink-soft">is open.</span>
+            </h2>
+            <p className="mt-4 max-w-md text-ink-soft">
+              Add your code, your build, or just your link. It takes about two minutes, and the bot will help.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link href="/submit/" className="btn-primary !h-11 !px-5">
+                Add your portfolio
+              </Link>
+              <Link href="/submit/#link" className="btn-secondary !h-11 !px-5">
+                <Icon name="link" size={16} />
+                Add just a link
+              </Link>
+            </div>
+          </div>
+          <Link
+            href="/submit/"
+            className="group hidden overflow-hidden rounded-lg border border-line shadow-frame transition-[border-color,transform] duration-hover ease-out hover:border-ink/25 motion-safe:hover:-translate-y-0.5 sm:block lg:col-span-6"
+            aria-label={`Claim number ${nextNo}: add your portfolio`}
+          >
+            <div className="aspect-[16/10]">
+              <LinkPoster host="your-site.dev" name="Your name" accession={nextNo} />
+            </div>
+          </Link>
+        </div>
+
+        {/* Row 2: the links and the legal line */}
+        <div className="grid grid-cols-3 gap-x-6 gap-y-8 lg:grid-cols-12">
+          <div className="col-span-3 lg:col-span-6">
             <Wordmark />
             <p className="mt-3 max-w-xs text-small text-ink-soft">
               The site and tooling are MIT licensed. Every portfolio belongs to the person who made it.
