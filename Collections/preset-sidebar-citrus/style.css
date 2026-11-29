@@ -1,12 +1,12 @@
 /* Preset style: Citrus. Change these variables to restyle the whole page. */
 :root {
-  --bg: #fbf7e8;
-  --surface: #f2ec8f;
+  --bg: #ffffff;
+  --surface: #f4ee8a;
   --ink: #1b1a14;
   --muted: #55513f;
-  --line: #e2dcb4;
+  --line: #e6e1a8;
   --accent: #1b1a14;
-  --on-accent: #f2ec8f;
+  --on-accent: #f4ee8a;
   --radius: 18px;
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
   --font-text: "Manrope", system-ui, sans-serif;

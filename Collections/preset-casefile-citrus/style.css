@@ -1,12 +1,12 @@
 /* Preset style: Citrus. Change these variables to restyle the whole page. */
 :root {
-  --bg: #fbf7e8;
-  --surface: #f2ec8f;
+  --bg: #ffffff;
+  --surface: #f4ee8a;
   --ink: #1b1a14;
   --muted: #55513f;
-  --line: #e2dcb4;
+  --line: #e6e1a8;
   --accent: #1b1a14;
-  --on-accent: #f2ec8f;
+  --on-accent: #f4ee8a;
   --radius: 18px;
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
   --font-text: "Manrope", system-ui, sans-serif;
@@ -41,6 +41,7 @@ body { padding: 0 clamp(16px, 4vw, 48px); }
 .btn:active { transform: scale(0.97); }
 .hero { max-width: 1200px; margin: 0 auto; padding: 10vh 0 8vh; }
 .hero h1 { font-size: clamp(2.4rem, 6.5vw, 5.4rem); letter-spacing: -0.035em; max-width: 16ch; margin-top: 20px; }
+.hero h1.long { font-size: clamp(2rem, 4.6vw, 3.8rem); max-width: 22ch; }
 .cases { max-width: 1200px; margin: 0 auto; display: grid; gap: 24px; }
 .case { display: grid; grid-template-columns: 1.2fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .case.flip .art { order: 2; }
