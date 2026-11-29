@@ -199,6 +199,10 @@ function main() {
       avatarUrl: author ? `https://github.com/${author}.png?size=96` : null,
       demoUrl: m.demo_url || "",
       repository: typeof m.repository === "string" ? m.repository : "",
+      listed:
+        m.listed && typeof m.listed === "object"
+          ? { from: String(m.listed.from || ""), source: String(m.listed.source || "") }
+          : null,
       preset:
         m.preset && typeof m.preset === "object"
           ? { layout: String(m.preset.layout || ""), style: String(m.preset.style || ""), person: String(m.preset.person || "") }
@@ -223,7 +227,9 @@ function main() {
 
   // Accession number = order of first commit (ties broken by slug).
   entries.sort((a, b) => a.addedAt.localeCompare(b.addedAt) || a.slug.localeCompare(b.slug));
-  entries.forEach((e, i) => (e.accession = String(i + 1).padStart(3, "0")));
+  // Zero-padded so the numbers also sort as text, however many there are.
+  const width = Math.max(3, String(entries.length).length);
+  entries.forEach((e, i) => (e.accession = String(i + 1).padStart(width, "0")));
 
   fs.writeFileSync(OUT.data, JSON.stringify(entries, null, 2) + "\n");
 
@@ -233,6 +239,14 @@ function main() {
     portfolios: entries.map(({ files, ...rest }) => rest),
   };
   fs.writeFileSync(path.join(OUT.api, "portfolios.json"), JSON.stringify(publicApi, null, 2) + "\n");
+
+  // What the gallery's client needs, newest first and compact: it fetches this
+  // once instead of every card being embedded in the page.
+  const CARD_FIELDS = ["slug", "title", "name", "author", "host", "description", "type", "category", "tech", "tags", "screenshotUrl", "zipUrl", "zipBytes", "demoUrl", "accession", "updatedAt", "embeddable", "repository", "preset", "listed"];
+  const cards = [...entries]
+    .sort((a, b) => b.accession.localeCompare(a.accession))
+    .map((e) => Object.fromEntries(CARD_FIELDS.map((k) => [k, e[k]])));
+  fs.writeFileSync(path.join(OUT.api, "gallery.json"), JSON.stringify(cards));
 
   console.log(`Built ${entries.length} portfolio(s): manifest, previews, live copies and ZIP downloads.`);
 }
