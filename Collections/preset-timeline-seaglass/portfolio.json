@@ -1,0 +1,28 @@
+{
+  "name": "Nalini Rajapaksa",
+  "title": "Timeline in Sea glass",
+  "slug": "preset-timeline-seaglass",
+  "type": "static",
+  "category": "data",
+  "description": "A career told on one vertical line: roles and projects merged by year, with an intro and contact at the ends. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "timeline",
+    "career",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "timeline",
+    "style": "seaglass",
+    "person": "nalini"
+  }
+}

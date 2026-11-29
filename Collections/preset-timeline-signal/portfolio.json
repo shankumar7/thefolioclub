@@ -1,0 +1,28 @@
+{
+  "name": "Rafael Montoya",
+  "title": "Timeline in Signal",
+  "slug": "preset-timeline-signal",
+  "type": "static",
+  "category": "creative",
+  "description": "A career told on one vertical line: roles and projects merged by year, with an intro and contact at the ends. Signal style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "timeline",
+    "career",
+    "brutalist",
+    "black",
+    "orange"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "timeline",
+    "style": "signal",
+    "person": "rafael"
+  }
+}
