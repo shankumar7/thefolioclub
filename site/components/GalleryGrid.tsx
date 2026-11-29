@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Icon from "@/components/Icon";
 import PortfolioCard from "@/components/PortfolioCard";
 import type { PortfolioSummary as Portfolio } from "@/lib/types";
+import { BASE_PATH } from "@/lib/config";
 
 type Sort = "newest" | "updated" | "oldest" | "az";
 type Kind = "all" | "live" | "link";
@@ -22,10 +23,11 @@ const KINDS: { value: Kind; label: string }[] = [
 ];
 const TAG_LIMIT = 10;
 const PAGE = 24;
-type Made = "all" | "people" | "presets";
+type Made = "all" | "people" | "listed" | "presets";
 const MADE: { value: Made; label: string }[] = [
-  { value: "all", label: "Everyone" },
-  { value: "people", label: "People" },
+  { value: "all", label: "All" },
+  { value: "people", label: "Submitted" },
+  { value: "listed", label: "Listed" },
   { value: "presets", label: "Presets" },
 ];
 
@@ -67,11 +69,14 @@ function writeUrl(f: Filters) {
 }
 
 export default function GalleryGrid({
-  portfolios,
+  initial,
+  total,
   allTags,
   allTech,
 }: {
-  portfolios: Portfolio[];
+  /** The newest page of cards, in the HTML so the gallery shows at once and without script. */
+  initial: Portfolio[];
+  total: number;
   allTags: { value: string; count: number }[];
   allTech: { value: string; count: number }[];
 }) {
@@ -80,6 +85,20 @@ export default function GalleryGrid({
   const [ready, setReady] = useState(false);
   const [allTagsOpen, setAllTagsOpen] = useState(false);
   const [shown, setShown] = useState(PAGE);
+  const [portfolios, setPortfolios] = useState<Portfolio[]>(initial);
+  const loaded = portfolios.length >= total;
+
+  // The full list lives in api/gallery.json (built with the site); fetch it once.
+  useEffect(() => {
+    let alive = true;
+    fetch(`${BASE_PATH}/api/gallery.json`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((all: Portfolio[]) => alive && setPortfolios(all))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   useEffect(() => {
     setF(readUrl());
@@ -103,7 +122,8 @@ export default function GalleryGrid({
         (!f.tag || p.tags.includes(f.tag)) &&
         (!f.tech || p.tech.some((t) => t.toLowerCase() === f.tech!.toLowerCase())) &&
         (f.kind === "all" || (f.kind === "link" ? p.type === "external" : p.type !== "external")) &&
-        (f.made === "all" || (f.made === "presets" ? Boolean(p.preset) : !p.preset))
+        (f.made === "all" ||
+          (f.made === "presets" ? Boolean(p.preset) : f.made === "listed" ? Boolean(p.listed) : !p.preset && !p.listed))
       );
     });
     const by = {
@@ -127,7 +147,7 @@ export default function GalleryGrid({
   return (
     <div>
       {/* Toolbar */}
-      <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
+      <div className="grid gap-3">
         <label className="relative block">
           <span className="sr-only">Search portfolios</span>
           <Icon name="search" size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-soft" />
@@ -232,7 +252,8 @@ export default function GalleryGrid({
 
       <div className="mt-8 flex h-8 items-center justify-between border-b border-line pb-3 text-small text-ink-soft">
         <p aria-live="polite">
-          <span className="font-mono text-ink">{filtered.length}</span> of {portfolios.length} portfolios
+          <span className="font-mono text-ink">{loaded ? filtered.length : "…"}</span> of {total} portfolios
+          {!loaded && <span className="ml-2">Loading the full list…</span>}
         </p>
         {filtersOn && (
           <button type="button" onClick={() => { setF({ ...DEFAULTS, sort: f.sort }); setShown(PAGE); }} className="inline-flex items-center gap-1 font-medium text-ink transition-colors duration-hover hover:text-accent">
