@@ -16,17 +16,17 @@ const WAYS = [
   {
     icon: "code" as const,
     title: "Static site",
-    body: "Plain HTML, CSS and JavaScript. It runs live in the gallery, and anyone can download it.",
+    body: "HTML, CSS and JavaScript. It runs live here, and anyone can download it.",
   },
   {
     icon: "folder" as const,
     title: "Framework build",
-    body: "Built with React, Vue or Svelte? Commit the build output, and your source too if you like.",
+    body: "Commit your React, Vue or Svelte build output, and the source if you like.",
   },
   {
     icon: "link" as const,
     title: "Link only",
-    body: "Keep your code private. One file with your URL gets you a card in the gallery.",
+    body: "Keep your code private. One file with your URL earns a card.",
   },
 ];
 
@@ -76,7 +76,7 @@ export default function HomePage() {
         <section className="sec" style={{ "--hm": 2 } as React.CSSProperties}>
           <div className="wrap">
             <div className="flex flex-wrap items-end justify-between gap-4">
-              <h2 className="font-display text-h1 text-ink">Latest additions</h2>
+              <h2 className="font-display text-h1 text-ink">The newest portfolios</h2>
               <Link href="/gallery/" className="group inline-flex h-11 items-center gap-1.5 text-small font-medium text-ink transition-colors duration-hover hover:text-accent">
                 All {portfolios.length} portfolios
                 <Icon name="arrow-right" size={16} className="transition-transform duration-hover ease-out motion-safe:group-hover:translate-x-0.5" />
@@ -104,9 +104,8 @@ export default function HomePage() {
           <div className="lg:col-span-6">
             <h2 className="font-display text-h1 text-ink">One folder per contributor</h2>
             <p className="mt-5 max-w-prose text-ink-soft">
-              Your portfolio lives in a folder named after your GitHub username, and your pull request touches only
-              that folder. There&apos;s no shared list to edit, so it can&apos;t conflict with anyone else&apos;s. A bot
-              checks every submission within a minute, and the site rebuilds itself when it&apos;s merged.
+              Your portfolio lives in a folder named after your GitHub username. Your pull request touches only that
+              folder, so it never conflicts with anyone else&apos;s.
             </p>
             <ul className="mt-10 divide-y divide-line border-y border-line">
               {WAYS.map((w) => (
@@ -121,6 +120,10 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
+            <Link href="/submit/" className="group mt-6 inline-flex min-h-[44px] items-center gap-1.5 text-small font-medium text-ink transition-colors duration-hover hover:text-accent">
+              How submissions work
+              <Icon name="arrow-right" size={16} className="transition-transform duration-hover ease-out motion-safe:group-hover:translate-x-0.5" />
+            </Link>
           </div>
 
           {/* The repository as it really is, with the reader's folder added. */}

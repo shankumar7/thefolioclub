@@ -53,9 +53,9 @@ export default function Footer() {
               <Link href="/submit/" className="btn-primary !h-11 !px-5">
                 Add your portfolio
               </Link>
-              <Link href="/submit/#link" className="btn-secondary !h-11 !px-5">
-                <Icon name="link" size={16} />
-                Add just a link
+              <Link href="/gallery/" className="btn-secondary !h-11 !px-5">
+                Browse the gallery
+                <Icon name="arrow-right" size={16} />
               </Link>
             </div>
           </div>

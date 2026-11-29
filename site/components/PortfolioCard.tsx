@@ -24,7 +24,7 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
           {p.name}
           {p.type === "external" && p.host && <span> · {p.host}</span>}
         </p>
-        <p className="mt-2 line-clamp-2 text-small text-ink-soft">{p.description}</p>
+        <p className="mt-2 line-clamp-2 text-body text-ink-soft">{p.description}</p>
 
         <div className="mt-auto flex items-center gap-2 pt-4">
           <span className="font-mono text-micro text-ink-soft">No. {p.accession}</span>
