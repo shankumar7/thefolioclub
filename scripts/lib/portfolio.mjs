@@ -22,7 +22,7 @@ export const REQUIRED_FIELDS = ["name", "title", "slug", "type", "description", 
 export const REQUIRED_UNLESS_EXTERNAL = ["tech", "screenshot"];
 /** Files that describe a folder rather than being part of the portfolio's code. */
 export const META_FILES = new Set(["portfolio.json", "README.md", "NEEDS_FILES.md"]);
-export const VALID_TYPES = ["static", "prebuilt", "external"];
+export const VALID_TYPES = ["static", "prebuilt", "source", "external"];
 export const VALID_CATEGORIES = ["developer", "designer", "student", "creative", "data", "other"];
 export const SLUG_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 export const MAX_SLUG_CHARS = 60;
@@ -153,5 +153,57 @@ export function imageSize(filePath) {
 export function embedRootFor(type) {
   if (type === "static") return "";
   if (type === "prebuilt") return "dist";
-  return null;
+  return null; // "source" is built by CI into BUILD_CACHE_DIR; "external" is a link
+}
+
+// ---------- type "source": framework projects built by CI ----------
+
+/** Where scripts/build-sources.mjs puts each source portfolio's built site. */
+export const BUILD_CACHE_DIR = path.join(REPO_ROOT, ".folio-build");
+export const SOURCE_DIRNAME = "source";
+/** Lockfile → package manager. A source portfolio must commit exactly one. */
+export const LOCKFILES = {
+  "package-lock.json": "npm",
+  "pnpm-lock.yaml": "pnpm",
+  "yarn.lock": "yarn",
+};
+export const BUILD_SCRIPT_PATTERN = /^[a-z0-9][a-z0-9:_-]{0,39}$/;
+export const BUILD_OUTPUT_PATTERN = /^[A-Za-z0-9_-][A-Za-z0-9._-]*(\/[A-Za-z0-9_-][A-Za-z0-9._-]*)*$/;
+
+/** The build spec of a source portfolio, with defaults filled in. */
+export function buildSpec(manifest) {
+  const b = manifest && typeof manifest.build === "object" && manifest.build ? manifest.build : {};
+  return {
+    script: typeof b.script === "string" ? b.script : "build",
+    output: typeof b.output === "string" ? b.output.replace(/^\.\//, "").replace(/\/+$/, "") : "dist",
+  };
+}
+
+/** The sub-path a portfolio is served from on the gallery, e.g. "/thefolioclub/collections/janedoe-site". */
+export function servedBase(slug, siteBase = process.env.NEXT_PUBLIC_BASE_PATH || "") {
+  return `${siteBase.replace(/\/+$/, "")}/collections/${slug}`;
+}
+
+/**
+ * Point root-absolute asset paths at the folder a portfolio is served from.
+ * A quoted or url() path like "/img/me.png" is rewritten to "<base>/img/me.png"
+ * only when its first segment exists in the output folder, so routes, external
+ * URLs and paths that already include the base are left alone.
+ */
+export function rebaseAbsolutePaths(dir, base) {
+  if (!base) return 0;
+  const top = new Set(fs.readdirSync(dir));
+  const re = /(["'`(=]\s*)\/(?!\/)([A-Za-z0-9_@][A-Za-z0-9._@-]*)(?=[/"'`)?#\s]|$)/g;
+  let changed = 0;
+  const { files } = walkFolder(dir);
+  for (const f of files) {
+    if (!/\.(html?|css|m?js|json|webmanifest|svg)$/i.test(f.rel)) continue;
+    const text = fs.readFileSync(f.abs, "utf8");
+    const out = text.replace(re, (m, lead, seg) => (top.has(seg) ? `${lead}${base}/${seg}` : m));
+    if (out !== text) {
+      fs.writeFileSync(f.abs, out);
+      changed++;
+    }
+  }
+  return changed;
 }
