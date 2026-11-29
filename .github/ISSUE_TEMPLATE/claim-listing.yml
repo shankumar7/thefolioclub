@@ -1,0 +1,43 @@
+name: 🏷️ Claim or remove a listed portfolio
+description: A portfolio imported from a public list is yours, and you want to own it here or take it down.
+title: "[Listing] "
+labels: ["listing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Listed portfolios were imported from public collections of portfolio links (only the name and the link).
+        Claiming one moves it to your GitHub account, so you can edit it like any other entry. Removal takes it down.
+
+  - type: input
+    id: slug
+    attributes:
+      label: Listing
+      description: The folder name from the page, e.g. listed-jane-doe.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: action
+    attributes:
+      label: What should happen?
+      options:
+        - Claim it (make me the owner)
+        - Remove it
+        - Update the link or name
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a claim, link something on the site that shows it's yours (your GitHub profile linked from it works). For an update, the new link or name.
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is my portfolio.
+          required: true
