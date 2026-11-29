@@ -53,8 +53,8 @@ body { font-family: var(--font-mono); font-size: 15px; padding: clamp(12px, 4vw,
 .ls a { color: var(--accent); }
 .log li { padding: 2px 0; }
 .ok { color: var(--accent); }
-.caret { display: inline-block; width: 9px; height: 18px; vertical-align: -3px; background: var(--accent); animation: blink 1.1s steps(1) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
+/* A steady block caret: the prompt is ready, no endless blinking. */
+.caret { display: inline-block; width: 9px; height: 18px; vertical-align: -3px; background: var(--accent); }
 footer { max-width: 980px; margin: 20px auto 0; }
 @media (max-width: 640px) { .hide-sm { display: none; } body { font-size: 14px; } }`,
 };
