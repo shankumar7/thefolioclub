@@ -1,0 +1,17 @@
+{
+  "name": "Vivek Raval",
+  "title": "Vivek Raval, App | Ios | Web | Ai & Ml Engineer",
+  "slug": "listed-vivek-raval",
+  "type": "external",
+  "category": "developer",
+  "description": "App | Ios | Web | Ai & Ml Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mrthree.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

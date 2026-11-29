@@ -1,0 +1,17 @@
+{
+  "name": "Vaibhav Baranwal",
+  "title": "Vaibhav Baranwal, Backend/ML Developer",
+  "slug": "listed-vaibhav-baranwal",
+  "type": "external",
+  "category": "developer",
+  "description": "Backend/ML Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vaibhavbaranwal.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

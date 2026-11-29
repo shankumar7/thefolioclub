@@ -1,0 +1,17 @@
+{
+  "name": "Victor Vento",
+  "title": "Victor Vento, Software Developer | .NET and JavaScript",
+  "slug": "listed-victor-vento",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | .NET and JavaScript. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://victorvento.net/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

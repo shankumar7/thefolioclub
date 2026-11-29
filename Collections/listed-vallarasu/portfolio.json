@@ -1,0 +1,17 @@
+{
+  "name": "Vallarasu",
+  "title": "Vallarasu, React, Next.Js Full Stack Developer",
+  "slug": "listed-vallarasu",
+  "type": "external",
+  "category": "developer",
+  "description": "React, Next.Js Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vallarasuk.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Vauzher",
+  "title": "Vauzher, Full Stack Developer | AI",
+  "slug": "listed-vauzher",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | AI. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vauzher.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

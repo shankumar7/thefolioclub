@@ -1,0 +1,17 @@
+{
+  "name": "Viren Hirpara",
+  "title": "Viren Hirpara, Python Developer | Digital Forensic Expert",
+  "slug": "listed-viren-hirpara",
+  "type": "external",
+  "category": "developer",
+  "description": "Python Developer | Digital Forensic Expert. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.virenhirpara.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

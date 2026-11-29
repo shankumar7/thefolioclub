@@ -1,0 +1,17 @@
+{
+  "name": "Vatsal Patel",
+  "title": "Vatsal Patel, Software Developer | Ai/Ml Engineer",
+  "slug": "listed-vatsal-patel",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Ai/Ml Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vatsalpatel.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Venkat Nurukurthi",
+  "title": "Venkat Nurukurthi, Microsoft Endpoint Administrator | Full Stack Developer",
+  "slug": "listed-venkat-nurukurthi",
+  "type": "external",
+  "category": "developer",
+  "description": "Microsoft Endpoint Administrator | Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://venkatnurukurthi.info/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

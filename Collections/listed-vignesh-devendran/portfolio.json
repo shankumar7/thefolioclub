@@ -1,0 +1,17 @@
+{
+  "name": "Vignesh Devendran",
+  "title": "Vignesh Devendran, Software Developer | Python, Full Stack JavaScript/TypeSript",
+  "slug": "listed-vignesh-devendran",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Python, Full Stack JavaScript/TypeSript. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vigneshdevendran.pages.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

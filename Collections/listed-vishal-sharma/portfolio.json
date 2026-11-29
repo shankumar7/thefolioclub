@@ -1,0 +1,17 @@
+{
+  "name": "Vishal Sharma",
+  "title": "Vishal Sharma, Vishal",
+  "slug": "listed-vishal-sharma",
+  "type": "external",
+  "category": "developer",
+  "description": "Vishal. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://snick0128.github.io/snick0128/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

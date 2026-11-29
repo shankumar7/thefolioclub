@@ -1,0 +1,17 @@
+{
+  "name": "Viraj Mavani",
+  "title": "Viraj Mavani, Full Stack Engineer | AI Engineer",
+  "slug": "listed-viraj-mavani",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Engineer | AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://virajmavani.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

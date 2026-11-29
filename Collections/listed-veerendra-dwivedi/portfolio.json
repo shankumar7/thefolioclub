@@ -1,0 +1,17 @@
+{
+  "name": "Veerendra Dwivedi",
+  "title": "Veerendra Dwivedi, DevOps Engineer",
+  "slug": "listed-veerendra-dwivedi",
+  "type": "external",
+  "category": "developer",
+  "description": "DevOps Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://veerendra-portfolio-seven.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

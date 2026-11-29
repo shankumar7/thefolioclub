@@ -1,0 +1,17 @@
+{
+  "name": "Vivek Choudhary",
+  "title": "Vivek Choudhary, Full Stack Engineer | AI Engineer",
+  "slug": "listed-vivek-choudhary",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Engineer | AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vivekportfoliopersonal.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

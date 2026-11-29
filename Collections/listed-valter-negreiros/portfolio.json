@@ -1,0 +1,17 @@
+{
+  "name": "Valter Negreiros",
+  "title": "Valter Negreiros, Senior Mobile Software Engineer",
+  "slug": "listed-valter-negreiros",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Mobile Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://valternegreiros.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

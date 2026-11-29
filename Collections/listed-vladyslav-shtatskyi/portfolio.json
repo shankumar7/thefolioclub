@@ -1,0 +1,17 @@
+{
+  "name": "Vladyslav Shtatskyi",
+  "title": "Vladyslav Shtatskyi, Full Stack Developer",
+  "slug": "listed-vladyslav-shtatskyi",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.techinz.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

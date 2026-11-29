@@ -1,0 +1,17 @@
+{
+  "name": "Vyom Dubey",
+  "title": "Vyom Dubey, Vmoy",
+  "slug": "listed-vyom-dubey",
+  "type": "external",
+  "category": "developer",
+  "description": "Vmoy. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vmoyd.github.io/portfolio-app",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

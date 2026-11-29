@@ -1,0 +1,17 @@
+{
+  "name": "Vivek Patel Ubuntu",
+  "title": "Vivek Patel Ubuntu's portfolio",
+  "slug": "listed-vivek-patel-ubuntu",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vivek9patel.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

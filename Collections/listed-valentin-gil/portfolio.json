@@ -1,0 +1,17 @@
+{
+  "name": "Valentin Gil",
+  "title": "Valentin Gil, Student",
+  "slug": "listed-valentin-gil",
+  "type": "external",
+  "category": "developer",
+  "description": "Student. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vgil.fr/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

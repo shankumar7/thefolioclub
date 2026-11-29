@@ -1,0 +1,17 @@
+{
+  "name": "Vibhor Arya",
+  "title": "Vibhor Arya's portfolio",
+  "slug": "listed-vibhor-arya",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vibhorarya12.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

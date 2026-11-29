@@ -1,0 +1,17 @@
+{
+  "name": "Vishal Singh",
+  "title": "Vishal Singh, Full Stack Developer (Mern)",
+  "slug": "listed-vishal-singh",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer (Mern). A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vi5hal.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

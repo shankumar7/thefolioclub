@@ -1,0 +1,17 @@
+{
+  "name": "Vishal Bhangare",
+  "title": "Vishal Bhangare's portfolio",
+  "slug": "listed-vishal-bhangare",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vishalbhangare.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

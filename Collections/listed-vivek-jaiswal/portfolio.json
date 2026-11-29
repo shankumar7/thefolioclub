@@ -1,0 +1,17 @@
+{
+  "name": "Vivek Jaiswal",
+  "title": "Vivek Jaiswal, Software Archutect | Ai/Ml Expert",
+  "slug": "listed-vivek-jaiswal",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Archutect | Ai/Ml Expert. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.vivekjaiswal.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

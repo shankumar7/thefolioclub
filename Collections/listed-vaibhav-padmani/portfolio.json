@@ -1,0 +1,17 @@
+{
+  "name": "Vaibhav Padmani",
+  "title": "Vaibhav Padmani's portfolio",
+  "slug": "listed-vaibhav-padmani",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vi0650.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

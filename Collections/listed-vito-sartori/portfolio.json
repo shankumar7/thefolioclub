@@ -1,0 +1,17 @@
+{
+  "name": "Vito Sartori",
+  "title": "Vito Sartori's portfolio",
+  "slug": "listed-vito-sartori",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vito.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

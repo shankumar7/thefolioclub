@@ -1,0 +1,17 @@
+{
+  "name": "Vauth",
+  "title": "Vauth's portfolio",
+  "slug": "listed-vauth",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vauth.github.io/hueco",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

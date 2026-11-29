@@ -1,0 +1,17 @@
+{
+  "name": "Vivek Patel",
+  "title": "Vivek Patel's portfolio",
+  "slug": "listed-vivek-patel",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://vivek9patel.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
