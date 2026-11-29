@@ -47,7 +47,14 @@ No gradients, no violet. One accent use per view, at most two.
 
 - Content sits on one `.wrap`: `min(100% − 4rem, 1200px)` (2rem on phones), with
   no padding, so its edges are the content edges. Splits use a 12-column grid, 6/6.
-- 4px grid; component padding in 8px steps. Home sections are one screen each.
+- 4px grid; component padding in 8px steps. Grids use a 24px gutter.
+- **Home page section box** (tasteskill layout-v4): the header is fixed over the
+  page; `main > section.sec` and `footer.closing` are exactly `--h` screens with
+  120px above and 72px below the content (96/48 on phones, `--hm` screens). A
+  `.g2m` section is two phone screens as two rows. Under 375px and on tablets
+  the box grows with its content rather than overlap. Sections are separated by
+  a ground change or space, never a rule. The hero is the kit's split hero
+  (`.hero-text` → `.hero__text` cols 1–5, `.hero__media` cols 7–12).
 - Radii, dealt `sharp`: `sm` 4px (chips), `md` 4px (buttons, inputs), `lg` 8px (cards, frames).
 - Depth: `shadow-lift` on hover, `shadow-frame` on framed visuals. Borders do the rest.
 
@@ -62,15 +69,16 @@ No gradients, no violet. One accent use per view, at most two.
 | `state` | 220ms | toggles, segmented controls |
 | `reveal` | 320ms | screenshot zoom (1.025) |
 
-- **Hero entrance:** the two smaller folios are dealt out from under the lead
-  card once (640ms, 70ms apart). At rest nothing tilts or overlaps.
+- **Hero entrance:** the kit's own (`site/public/assets/motion`, MIT): a head
+  line sets `html.m-enter`, then the h1 rises line by line, the lead and buttons
+  fade up and the folio spread settles, about 1.1s, once. There is no second entrance.
 - **The dealt moment:** `iris-opens` on the home page's folder section
   (tasteskill kit, `site/public/assets/moments`, MIT). It is scroll-scrubbed and
   opens a disc onto the section's new ground.
 - **State changes:** gallery results settle in (180ms, 4px) when the filters
   change; copy and theme icons scale in (200ms).
-- **Reduced motion:** hover and press transforms use `motion-safe:`, the deal
-  and the iris are skipped, and state changes become a plain fade. Colour
+- **Reduced motion:** hover and press transforms use `motion-safe:`, the hero
+  entrance and the iris are skipped, and state changes become a plain fade. Colour
   feedback stays.
 - Only `transform` and `opacity` animate. There are no scroll fades and no loops.
 
