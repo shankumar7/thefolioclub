@@ -72,8 +72,16 @@ through the form. Three ways to do it:
 
 Have code but no git? **[Use the ZIP submission form →](https://github.com/shankumar7/thefolioclub/issues/new?template=portfolio-submission.yml)**
 
-Full rules, the `portfolio.json` schema, and the three submission types
-(`static`, `prebuilt`, `external`) are in **[CONTRIBUTING.md](CONTRIBUTING.md)**.
+Full rules, the `portfolio.json` schema, and the four submission types
+(`static`, `source`, `prebuilt`, `external`) are in **[CONTRIBUTING.md](CONTRIBUTING.md)**.
+
+### Built with a framework? Commit the project, CI builds it.
+
+Put your React / Next.js / Vue / Svelte / Astro project in `source/` with its
+lockfile and set `"type": "source"`. The gallery's CI installs it (install
+scripts off, no secrets), runs your `build` script with `FOLIO_BASE_PATH` set,
+hosts the output and screenshots it for your card. Per-framework config:
+[CONTRIBUTING.md → Framework portfolios](CONTRIBUTING.md#framework-portfolios-type-source-how-the-build-works).
 
 ## 🗺️ How it works
 

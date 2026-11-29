@@ -60,23 +60,104 @@ a hundred PRs are open at once. The bot enforces this:
 
 ---
 
-## The three submission types
-
-Contributors use many stacks, but **this repo never runs `npm install` or a
-build on submitted code.** That's a deliberate security boundary: nobody wants
-a stranger's `postinstall` script running in CI. So `portfolio.json` declares
-one of three types:
+## The four submission types
 
 | `type` | What you commit | How it's shown |
 |---|---|---|
-| **`static`** *(recommended)* | Plain HTML/CSS/JS with `index.html` at the folder root. No `package.json`. | Runs live in the gallery (sandboxed iframe). |
-| **`prebuilt`** | Your framework's **build output** in `dist/` (with `dist/index.html`). Optional `source/` folder with your source for people to read (no `node_modules`). | Runs live from `dist/`. Whole folder, `source/` included, is in the ZIP. |
-| **`external`** | Just `portfolio.json`: a link only. Screenshot and `source/` optional. | Card (screenshot or generated index card) linking to your `demo_url`. No ZIP unless you add source. |
+| **`static`** *(easiest)* | Plain HTML/CSS/JS with `index.html` at the folder root. No `package.json`. | Runs live in the gallery (sandboxed iframe). |
+| **`source`** *(any framework)* | Your React / Next.js / Vue / Svelte / Astro project in `source/`, with its lockfile. **CI builds it for you.** | Runs live from the build CI makes on every deploy. The ZIP holds your source. |
+| **`prebuilt`** | Your own build output in `dist/` (with `dist/index.html`), source optional in `source/`. | Runs live from `dist/`. |
+| **`external`** | Just `portfolio.json`: a link only. | A card that links to your `demo_url`. |
 
-> **Prebuilt tip:** most bundlers emit absolute paths (`/assets/…`) by default.
-> The gallery serves your folder from a sub-path, so set a relative base:
-> Vite `base: "./"`, CRA `"homepage": "."`, Next.js `output: "export"` +
-> `assetPrefix: "./"`, Astro `base: "./"`.
+Not sure? Plain HTML → `static`. A framework project → `source`. Already
+hosted and don't want to share code → `external`.
+
+---
+
+## Framework portfolios (`type: "source"`): how the build works
+
+You commit your project; the gallery builds it. No `dist/` to commit, no
+deploy to set up.
+
+```
+Collections/janedoe-portfolio/
+├── portfolio.json        ← "type": "source", "build": { "script": "build", "output": "dist" }
+├── preview.png           ← optional: CI screenshots the built site if you leave it out
+└── source/               ← your project, exactly as in your own repo
+    ├── package.json      ← must have the script named in build.script
+    ├── package-lock.json ← or pnpm-lock.yaml / yarn.lock (exactly one)
+    ├── vite.config.ts    ← (or next.config.ts, astro.config.mjs …)
+    └── src/ …
+```
+
+**What CI does** (`scripts/build-sources.mjs`, in its own GitHub Actions job):
+
+1. Copies `source/` to a throwaway folder (never `node_modules`, `.git` or symlinks).
+2. Installs **exactly your lockfile** with the package manager it belongs to,
+   with install scripts turned off (`npm ci --ignore-scripts`).
+3. Runs **one** script: `npm run <build.script>` (default `build`), with a
+   10-minute limit, `CI=true`, no tokens or secrets in the environment, and
+   **`FOLIO_BASE_PATH`** set to the sub-path your site is served from, such as
+   `/thefolioclub/collections/janedoe-portfolio`.
+4. Keeps only `build.output` (default `dist`), which must contain `index.html`.
+5. Screenshots it for your card if you didn't commit a `preview.png`.
+
+On a pull request, the **CI → Build changed framework portfolios** check runs
+the same build and fails if yours doesn't build, so you'll know before it's
+merged. On deploy, a portfolio that fails to build is skipped (its card shows
+the source) instead of stopping everyone else's.
+
+### Config for your framework
+
+The gallery serves your site from a sub-folder, so tell your framework where
+it lives. Root-absolute paths to files in your output (`/images/me.png`) are
+also rewritten for you, but a base setting is more reliable.
+
+**Next.js** (static export; `output: "out"`):
+
+```ts
+// next.config.ts
+const nextConfig = {
+  output: "export",
+  basePath: process.env.FOLIO_BASE_PATH || "",
+  trailingSlash: true,
+  images: { unoptimized: true },
+};
+export default nextConfig;
+```
+
+**Vite** — React, Vue, Svelte, Solid, Preact (`output: "dist"`):
+
+```ts
+// vite.config.ts
+export default defineConfig({
+  base: process.env.FOLIO_BASE_PATH ? `${process.env.FOLIO_BASE_PATH}/` : "/",
+  plugins: [/* react(), vue(), svelte() … */],
+});
+```
+
+**Astro** (`output: "dist"`):
+
+```js
+// astro.config.mjs
+export default defineConfig({ base: process.env.FOLIO_BASE_PATH || "/" });
+```
+
+**SvelteKit** (with `@sveltejs/adapter-static`; `output: "build"`):
+
+```js
+// svelte.config.js
+kit: { adapter: adapter(), paths: { base: process.env.FOLIO_BASE_PATH || "" } }
+```
+
+**Create React App** (`output: "build"`): nothing to add. CI sets `PUBLIC_URL`.
+
+**Gatsby** (`output: "public"`): `pathPrefix: process.env.FOLIO_BASE_PATH`, and
+`"build": "gatsby build --prefix-paths"` in package.json.
+
+Things that won't work in a static gallery: server routes, API endpoints,
+server-side rendering at request time, and builds that need secret keys. Client
+apps, static generation and calls to public APIs are all fine.
 
 ---
 
@@ -153,7 +234,7 @@ npm run screenshot -- Collections/<you>-<name>
 | `name` | ✅ | Your display name. |
 | `title` | ✅ | Card headline, ≤ 80 characters. |
 | `slug` | ✅ | Must **exactly** equal the folder name. Lowercase, hyphen-separated, ≤ 60 chars. |
-| `type` | ✅ | `static`, `prebuilt` or `external`. |
+| `type` | ✅ | `static`, `source`, `prebuilt` or `external`. |
 | `description` | ✅ | 1–2 sentences, ≤ 200 characters. |
 | `tech` | ✅ (optional for `external`) | Array of strings, e.g. `["React", "Tailwind"]`. |
 | `github` | ✅ | Your profile URL `https://github.com/<username>`. **This decides who owns the folder.** |
@@ -161,6 +242,7 @@ npm run screenshot -- Collections/<you>-<name>
 | `demo_url` | for `external` | `https://` URL of your live site. Optional otherwise. |
 | `category` | – | `developer`, `designer`, `student`, `creative`, `data` or `other`. |
 | `tags` | – | Up to 8 lowercase style tags for filtering (`dark-mode`, `minimalist`, …). |
+| `build` | `source` only | `{ "script": "build", "output": "dist" }`: the package.json script CI runs and the folder it writes. Defaults shown. |
 | `repository` | – | Your own GitHub repo for this portfolio, if it has one. Shown as "Original repo". |
 | `license` | – | SPDX id like `MIT`. Tells people whether they may reuse your code. Leave out for "ask me first". |
 
