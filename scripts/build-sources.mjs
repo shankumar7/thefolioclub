@@ -81,7 +81,9 @@ function cleanEnv(home, base) {
     ...env,
     HOME: home,
     CI: "true",
-    NODE_ENV: "production",
+    // No NODE_ENV here: with NODE_ENV=production, `npm ci` skips devDependencies,
+    // which is where build tools (vite, next's TypeScript, astro…) usually live.
+    // Frameworks switch to production mode themselves when they build.
     FOLIO_BASE_PATH: base,
     PUBLIC_URL: base, // Create React App
     NEXT_TELEMETRY_DISABLED: "1",
