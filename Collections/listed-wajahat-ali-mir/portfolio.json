@@ -1,0 +1,17 @@
+{
+  "name": "Wajahat Ali Mir",
+  "title": "Wajahat Ali Mir, Native App Developer",
+  "slug": "listed-wajahat-ali-mir",
+  "type": "external",
+  "category": "developer",
+  "description": "Native App Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://wajahat-ali-mir-dev.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

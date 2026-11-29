@@ -1,0 +1,17 @@
+{
+  "name": "Wadi3 El-Wardy",
+  "title": "Wadi3 El-Wardy, Full Stack Developer | Typescript, React.js, Python",
+  "slug": "listed-wadi3-el-wardy",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Typescript, React.js, Python. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://wadi3.codes/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

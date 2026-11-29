@@ -1,0 +1,17 @@
+{
+  "name": "Walker Smith",
+  "title": "Walker Smith's portfolio",
+  "slug": "listed-walker-smith",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://walkersmith.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

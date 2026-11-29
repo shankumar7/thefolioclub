@@ -1,0 +1,17 @@
+{
+  "name": "Wajahat Ali Mir",
+  "title": "Wajahat Ali Mir, React Native Developer",
+  "slug": "listed-wajahat-ali-mir-2",
+  "type": "external",
+  "category": "developer",
+  "description": "React Native Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://wajahat-ali-mir-dev.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
