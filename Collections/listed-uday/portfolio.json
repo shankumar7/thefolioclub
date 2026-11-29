@@ -1,0 +1,17 @@
+{
+  "name": "Uday",
+  "title": "Uday, React, Typescript, Tailwindcss, Node.Js",
+  "slug": "listed-uday",
+  "type": "external",
+  "category": "developer",
+  "description": "React, Typescript, Tailwindcss, Node.Js. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfoliov3-puce.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Uday Ahire",
+  "title": "Uday Ahire, Design Engineer | Frontend Developer",
+  "slug": "listed-uday-ahire",
+  "type": "external",
+  "category": "developer",
+  "description": "Design Engineer | Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://udayahireexe.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
