@@ -7,6 +7,8 @@
 //   npm run presets                         # all layouts × all styles
 //   npm run presets -- --layouts bento,console --styles swiss
 //   npm run presets -- --no-screenshots     # skip preview images
+//   npm run presets -- --stacks             # framework presets (presets/stacks/*) as
+//                                           # `source` portfolios that CI builds
 //
 // Add a layout: presets/layouts/<id>.mjs (see any existing one).
 // Add a style:  an entry in presets/styles.mjs.
@@ -56,6 +58,68 @@ for (const s of chosenStyles) {
       process.exit(1);
     }
   }
+}
+
+// ---------- framework stacks ----------
+// Each presets/stacks/<id>/ is a real project (with its lockfile) plus preset.json.
+// A stack preset copies the project into source/, then writes the person's
+// data to src/data.json and the style to src/tokens.css.
+function tokensCss(st) {
+  const t = st.tokens;
+  return `/* ${st.name} style: change these to restyle the page. */
+@import url("https://fonts.googleapis.com/css2?${st.google}&display=swap");
+:root {
+  --bg: ${t.bg}; --surface: ${t.surface}; --ink: ${t.ink}; --muted: ${t.muted}; --line: ${t.line};
+  --accent: ${t.accent}; --on-accent: ${t.onAccent}; --radius: ${st.radius};
+  --font-display: "${st.fonts.display}", system-ui, sans-serif;
+  --font-text: "${st.fonts.text}", system-ui, sans-serif;
+  --font-mono: "${st.fonts.mono}", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: ${st.mode};
+}
+`;
+}
+
+if (args.includes("--stacks")) {
+  const stackRoot = path.join(here, "stacks");
+  const made = [];
+  for (const id of fs.readdirSync(stackRoot).sort()) {
+    const tpl = path.join(stackRoot, id);
+    const meta = JSON.parse(fs.readFileSync(path.join(tpl, "preset.json"), "utf8"));
+    meta.styles.forEach((styleId, k) => {
+      const style = styles.find((s) => s.id === styleId);
+      const person = people[(id.length * 5 + k * 7) % people.length];
+      const slug = `preset-${id}-${style.id}`;
+      const dir = path.join(COLLECTIONS, slug);
+      fs.rmSync(path.join(dir, "source"), { recursive: true, force: true });
+      fs.mkdirSync(dir, { recursive: true });
+      fs.cpSync(tpl, path.join(dir, "source"), {
+        recursive: true,
+        filter: (src) => !/(node_modules|[\\/]dist)(\/|$)/.test(src) && !src.endsWith("preset.json"),
+      });
+      fs.writeFileSync(path.join(dir, "source", "src", "data.json"), JSON.stringify({ person }, null, 2) + "\n");
+      fs.writeFileSync(path.join(dir, "source", "src", "tokens.css"), tokensCss(style));
+      const manifest = {
+        name: person.name,
+        title: `${meta.name} (${meta.stack}) in ${style.name}`,
+        slug,
+        type: "source",
+        category: person.category,
+        description: `${meta.description} ${style.name} style.`.slice(0, 200),
+        tech: meta.tech,
+        tags: [...new Set(["preset", ...meta.tags, ...style.tags])].slice(0, 8),
+        github: "https://github.com/shankumar7",
+        license: "MIT",
+        build: { script: "build", output: "dist" },
+        preset: { layout: id, style: style.id, person: person.id },
+      };
+      fs.writeFileSync(path.join(dir, "portfolio.json"), JSON.stringify(manifest, null, 2) + "\n");
+      made.push(slug);
+    });
+  }
+  console.log(`Generated ${made.length} framework preset(s): ${made.join(", ")}`);
+  console.log("Build and screenshot them with: node scripts/build-sources.mjs --previews " + made.map((m) => `Collections/${m}`).join(" "));
+  process.exit(0);
 }
 
 // ---------- generate ----------
