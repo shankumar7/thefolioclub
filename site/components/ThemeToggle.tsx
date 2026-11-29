@@ -8,6 +8,7 @@ export const themeInitScript = `(function(){try{var t=localStorage.getItem('foli
 
 export default function ThemeToggle() {
   const [dark, setDark] = useState<boolean | null>(null);
+  const [toggled, setToggled] = useState(false);
 
   useEffect(() => {
     setDark(document.documentElement.classList.contains("dark"));
@@ -22,6 +23,7 @@ export default function ThemeToggle() {
       /* storage blocked: the theme still applies for this visit */
     }
     setDark(next);
+    setToggled(true);
   }
 
   return (
@@ -32,7 +34,7 @@ export default function ThemeToggle() {
       aria-label={dark ? "Use light theme" : "Use dark theme"}
       title={dark ? "Light theme" : "Dark theme"}
     >
-      <span key={dark ? "sun" : "moon"} className={dark === null ? "inline-flex" : "icon-in inline-flex"}>
+      <span key={dark ? "sun" : "moon"} className={toggled ? "icon-in inline-flex" : "inline-flex"}>
         <Icon name={dark ? "sun" : "moon"} size={18} />
       </span>
     </button>
