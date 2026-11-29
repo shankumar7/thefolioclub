@@ -13,7 +13,7 @@ export default {
 </header>
 <section class="hero">
   <p class="mono muted">${esc(p.role)}, ${esc(p.location)}</p>
-  <h1>${esc(p.tagline)}</h1>
+  <h1 class="${p.tagline.length > 45 ? "long" : ""}">${esc(p.tagline)}</h1>
 </section>
 <main class="cases">
   ${p.projects.map((x, i) => `<article class="case ${i % 2 ? "flip" : ""}">
@@ -42,6 +42,7 @@ body { padding: 0 clamp(16px, 4vw, 48px); }
 .btn:active { transform: scale(0.97); }
 .hero { max-width: 1200px; margin: 0 auto; padding: 10vh 0 8vh; }
 .hero h1 { font-size: clamp(2.4rem, 6.5vw, 5.4rem); letter-spacing: -0.035em; max-width: 16ch; margin-top: 20px; }
+.hero h1.long { font-size: clamp(2rem, 4.6vw, 3.8rem); max-width: 22ch; }
 .cases { max-width: 1200px; margin: 0 auto; display: grid; gap: 24px; }
 .case { display: grid; grid-template-columns: 1.2fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .case.flip .art { order: 2; }
