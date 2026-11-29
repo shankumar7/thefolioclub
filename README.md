@@ -83,6 +83,32 @@ scripts off, no secrets), runs your `build` script with `FOLIO_BASE_PATH` set,
 hosts the output and screenshots it for your card. Per-framework config:
 [CONTRIBUTING.md → Framework portfolios](CONTRIBUTING.md#framework-portfolios-type-source-how-the-build-works).
 
+## 🎨 Presets: 109 starting points
+
+`presets/` is a small design engine: **10 layouts × 10 styles**, filled from raw
+sample data for 20 fictional people, plus **framework presets** (React, Vue and
+Svelte on Vite) that CI builds from source. Every preset is an ordinary folder
+in `Collections/`, so it previews live and downloads as a ZIP like anything
+else, and it's clearly labelled as sample content.
+
+```bash
+npm run presets               # regenerate all layout × style presets (+ previews)
+npm run presets -- --stacks   # regenerate the framework presets
+```
+
+Add a layout in `presets/layouts/`, a style in `presets/styles.mjs`, or a
+framework template in `presets/stacks/`, then run the generator.
+
+## 🔗 Listed portfolios
+
+1,547 portfolios are **listed** from the public
+[developer-portfolios](https://github.com/emmabostian/developer-portfolios)
+collection as link-only cards (name and link only; nothing copied from the
+sites). Every link was checked live when imported. Anyone listed can claim
+their entry or have it removed with the
+[claim form](https://github.com/shankumar7/thefolioclub/issues/new?template=claim-listing.yml).
+`scripts/import-list.mjs` imports any list in the same `feed.json` shape.
+
 ## 🗺️ How it works
 
 ```mermaid
