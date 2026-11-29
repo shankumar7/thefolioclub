@@ -161,6 +161,7 @@ npm run screenshot -- Collections/<you>-<name>
 | `demo_url` | for `external` | `https://` URL of your live site. Optional otherwise. |
 | `category` | – | `developer`, `designer`, `student`, `creative`, `data` or `other`. |
 | `tags` | – | Up to 8 lowercase style tags for filtering (`dark-mode`, `minimalist`, …). |
+| `repository` | – | Your own GitHub repo for this portfolio, if it has one. Shown as "Original repo". |
 | `license` | – | SPDX id like `MIT`. Tells people whether they may reuse your code. Leave out for "ask me first". |
 
 ---

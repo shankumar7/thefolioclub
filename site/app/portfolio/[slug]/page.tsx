@@ -201,6 +201,13 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
             <Row label="Added">
               <span className="font-mono text-micro">{formatDate(p.addedAt)}</span>
             </Row>
+            {p.repository && (
+              <Row label="Original repo">
+                <a href={p.repository} target="_blank" rel="noopener noreferrer" className="text-link break-all font-mono text-micro">
+                  {p.repository.replace("https://github.com/", "")}
+                </a>
+              </Row>
+            )}
             <Row label="Source">
               <a href={sourceUrl(p.sourcePath)} target="_blank" rel="noopener noreferrer" className="text-link break-all font-mono text-micro">
                 {p.sourcePath}/

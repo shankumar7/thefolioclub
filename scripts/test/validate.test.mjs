@@ -238,6 +238,13 @@ test("ownership: only the owner can delete a folder", () => {
   assert.match(r.out, /Only @janedoe or a maintainer can remove/);
 });
 
+test("repository must be a GitHub repo URL", () => {
+  const bad = makeRepo({ "janedoe-r": goodStatic("janedoe-r", { repository: "https://gitlab.com/janedoe/site" }) });
+  assert.match(run(bad, ["--all"]).out, /`repository` must be a GitHub repo URL/);
+  const ok = makeRepo({ "janedoe-r": goodStatic("janedoe-r", { repository: "https://github.com/janedoe/portfolio" }) });
+  assert.equal(run(ok, ["--all"]).code, 0);
+});
+
 test("usernameFromGithub", () => {
   assert.equal(usernameFromGithub("https://github.com/JaneDoe"), "janedoe");
   assert.equal(usernameFromGithub("https://github.com/janedoe/"), "janedoe");

@@ -277,6 +277,10 @@ function validateFolder(folderName) {
   if (m.github && !usernameFromGithub(m.github)) {
     s.error("`github` must be your profile URL, like `https://github.com/your-username`.");
   }
+  if (m.repository !== undefined &&
+      !/^https:\/\/github\.com\/[A-Za-z0-9-]+\/[A-Za-z0-9._-]+\/?$/.test(String(m.repository))) {
+    s.error("`repository` must be a GitHub repo URL, like `https://github.com/your-username/portfolio`.");
+  }
   if (m.demo_url && !isHttpsUrl(m.demo_url)) {
     s.error("`demo_url` must be an `https://` URL.");
   }

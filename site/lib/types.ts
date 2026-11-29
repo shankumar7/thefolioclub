@@ -21,6 +21,8 @@ export interface Portfolio {
   author: string;
   avatarUrl: string | null;
   demoUrl: string;
+  /** The author's own repository for this portfolio, when it was imported from one. */
+  repository: string;
   /** Hostname of demoUrl without "www.", e.g. "janedoe.dev". */
   host: string;
   license: string | null;
