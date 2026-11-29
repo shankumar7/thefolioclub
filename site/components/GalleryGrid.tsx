@@ -277,7 +277,8 @@ export default function GalleryGrid({
         {/* Keyed by the filters so the whole result set settles in once per change. */}
         <ul key={`${f.q}|${f.tag}|${f.tech}|${f.kind}|${f.made}|${f.sort}`} className={`mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 ${ready ? "results-in" : ""}`}>
           {visible.map((p, i) => (
-            <li key={p.slug}>
+            // Cards added by "Show more" settle in as one batch, the same motion as a filter change.
+            <li key={p.slug} className={shown > PAGE && i >= shown - PAGE ? "results-in" : undefined}>
               <PortfolioCard portfolio={p} eager={i < 3} />
             </li>
           ))}
