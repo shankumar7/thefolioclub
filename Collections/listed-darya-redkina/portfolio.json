@@ -1,0 +1,17 @@
+{
+  "name": "Darya Redkina",
+  "title": "Darya Redkina's portfolio",
+  "slug": "listed-darya-redkina",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://reddev.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

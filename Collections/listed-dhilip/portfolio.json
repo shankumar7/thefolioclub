@@ -1,0 +1,17 @@
+{
+  "name": "Dhilip",
+  "title": "Dhilip, Software Engineer | Foss Activist",
+  "slug": "listed-dhilip",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Foss Activist. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dhilipmpms.github.io/pf/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "David Dolph",
+  "title": "David Dolph's portfolio",
+  "slug": "listed-david-dolph",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://git.id.au/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

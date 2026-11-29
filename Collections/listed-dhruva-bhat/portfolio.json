@@ -1,0 +1,17 @@
+{
+  "name": "Dhruva Bhat",
+  "title": "Dhruva Bhat's portfolio",
+  "slug": "listed-dhruva-bhat",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dhruvabhat.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

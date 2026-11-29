@@ -1,0 +1,17 @@
+{
+  "name": "Dzmitry Drepin",
+  "title": "Dzmitry Drepin's portfolio",
+  "slug": "listed-dzmitry-drepin",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://linktr.ee/drepin",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

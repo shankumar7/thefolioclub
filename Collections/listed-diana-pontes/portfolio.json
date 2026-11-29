@@ -1,0 +1,17 @@
+{
+  "name": "Diana Pontes",
+  "title": "Diana Pontes, Software Engineering Analyst | Full Stack Developer",
+  "slug": "listed-diana-pontes",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineering Analyst | Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://martineoficial-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

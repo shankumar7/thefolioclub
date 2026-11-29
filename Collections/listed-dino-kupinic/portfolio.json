@@ -1,0 +1,17 @@
+{
+  "name": "Dino Kupinic",
+  "title": "Dino Kupinic, Software Engineer",
+  "slug": "listed-dino-kupinic",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dino-kupinic.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

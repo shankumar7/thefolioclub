@@ -1,0 +1,17 @@
+{
+  "name": "Drew Bredvick",
+  "title": "Drew Bredvick's portfolio",
+  "slug": "listed-drew-bredvick",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://drew.tech/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

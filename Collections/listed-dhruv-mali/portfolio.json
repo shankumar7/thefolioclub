@@ -1,0 +1,17 @@
+{
+  "name": "Dhruv Mali",
+  "title": "Dhruv Mali, React And Node Devloper",
+  "slug": "listed-dhruv-mali",
+  "type": "external",
+  "category": "developer",
+  "description": "React And Node Devloper. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dhruvmali.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

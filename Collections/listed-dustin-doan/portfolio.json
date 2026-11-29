@@ -1,0 +1,17 @@
+{
+  "name": "Dustin Doan",
+  "title": "Dustin Doan's portfolio",
+  "slug": "listed-dustin-doan",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dustindoan-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Dhanush Nehru",
+  "title": "Dhanush Nehru, Unique Whatsapp Portfolio",
+  "slug": "listed-dhanush-nehru",
+  "type": "external",
+  "category": "developer",
+  "description": "Unique Whatsapp Portfolio. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chat-portfolio-dhanushnehru.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Deepak Singh",
+  "title": "Deepak Singh's portfolio",
+  "slug": "listed-deepak-singh",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://deepaksingh.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

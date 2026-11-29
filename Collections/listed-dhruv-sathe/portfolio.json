@@ -1,0 +1,17 @@
+{
+  "name": "Dhruv Sathe",
+  "title": "Dhruv Sathe, Software Engineer & Freelancer",
+  "slug": "listed-dhruv-sathe",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer & Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dhruv-alpha.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

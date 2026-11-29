@@ -1,0 +1,17 @@
+{
+  "name": "Delvin Khor",
+  "title": "Delvin Khor's portfolio",
+  "slug": "listed-delvin-khor",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://delvin.portfolio-me.bio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

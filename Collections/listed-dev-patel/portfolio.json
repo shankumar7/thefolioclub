@@ -1,0 +1,17 @@
+{
+  "name": "Dev Patel",
+  "title": "Dev Patel, .Net Devloper & Freelancer",
+  "slug": "listed-dev-patel",
+  "type": "external",
+  "category": "developer",
+  "description": ".Net Devloper & Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://devpatel-freelancer.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

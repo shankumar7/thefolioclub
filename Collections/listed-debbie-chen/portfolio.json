@@ -1,0 +1,17 @@
+{
+  "name": "Debbie Chen",
+  "title": "Debbie Chen, Designer at UT Austin",
+  "slug": "listed-debbie-chen",
+  "type": "external",
+  "category": "developer",
+  "description": "Designer at UT Austin. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://debbiechen.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

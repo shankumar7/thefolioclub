@@ -1,0 +1,17 @@
+{
+  "name": "Dinesh Barri",
+  "title": "Dinesh Barri, Data Sceintist | Ai Automation Engineer",
+  "slug": "listed-dinesh-barri",
+  "type": "external",
+  "category": "developer",
+  "description": "Data Sceintist | Ai Automation Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dineshbarri-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

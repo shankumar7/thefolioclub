@@ -1,0 +1,17 @@
+{
+  "name": "Dewald Els",
+  "title": "Dewald Els's portfolio",
+  "slug": "listed-dewald-els",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dewaldels.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

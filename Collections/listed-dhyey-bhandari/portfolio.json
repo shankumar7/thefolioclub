@@ -1,0 +1,17 @@
+{
+  "name": "Dhyey Bhandari",
+  "title": "Dhyey Bhandari, Full Stack Developer & Ui/Ux Designer",
+  "slug": "listed-dhyey-bhandari",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer & Ui/Ux Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dhyeybhandari.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

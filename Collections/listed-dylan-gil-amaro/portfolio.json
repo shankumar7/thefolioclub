@@ -1,0 +1,17 @@
+{
+  "name": "Dylan Gil Amaro",
+  "title": "Dylan Gil Amaro's portfolio",
+  "slug": "listed-dylan-gil-amaro",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dga-dev.fr/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

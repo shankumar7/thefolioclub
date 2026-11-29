@@ -1,0 +1,17 @@
+{
+  "name": "Danny Montoya",
+  "title": "Danny Montoya, Full Stack AI Engineer",
+  "slug": "listed-danny-montoya",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://danny-portfolio-zeta.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

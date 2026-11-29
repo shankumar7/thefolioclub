@@ -1,0 +1,17 @@
+{
+  "name": "Daryl Cletus Fernandes",
+  "title": "Daryl Cletus Fernandes's portfolio",
+  "slug": "listed-daryl-cletus-fernandes",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://daryl-fernandes.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

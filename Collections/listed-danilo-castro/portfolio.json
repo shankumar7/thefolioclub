@@ -1,0 +1,17 @@
+{
+  "name": "Danilo Castro",
+  "title": "Danilo Castro's portfolio",
+  "slug": "listed-danilo-castro",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.welcomedeveloper.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

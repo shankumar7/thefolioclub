@@ -1,0 +1,17 @@
+{
+  "name": "Decoopman Nicolas",
+  "title": "Decoopman Nicolas, Data & DevOps",
+  "slug": "listed-decoopman-nicolas",
+  "type": "external",
+  "category": "developer",
+  "description": "Data & DevOps. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ncsdecoopman.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

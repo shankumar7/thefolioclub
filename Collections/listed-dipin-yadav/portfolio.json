@@ -1,0 +1,17 @@
+{
+  "name": "Dipin Yadav",
+  "title": "Dipin Yadav, Software Engineer | Backend Engineering & Cloud",
+  "slug": "listed-dipin-yadav",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Backend Engineering & Cloud. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dipin-yadav.github.io/dipin/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Dev Saini",
+  "title": "Dev Saini, Full Stack Developer & AI/ML Engineer",
+  "slug": "listed-dev-saini",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer & AI/ML Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://devportfolio001.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

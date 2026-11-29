@@ -1,0 +1,17 @@
+{
+  "name": "Daven Alajid",
+  "title": "Daven Alajid, Web & Mobile Developer | Laravel | React | TypeScript | Flut",
+  "slug": "listed-daven-alajid",
+  "type": "external",
+  "category": "developer",
+  "description": "Web & Mobile Developer | Laravel | React | TypeScript | Flut. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.garlicbread.space/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

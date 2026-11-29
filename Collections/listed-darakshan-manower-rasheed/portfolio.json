@@ -1,0 +1,17 @@
+{
+  "name": "Darakshan Manower Rasheed",
+  "title": "Darakshan Manower Rasheed's portfolio",
+  "slug": "listed-darakshan-manower-rasheed",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://darakshanrasheed.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
