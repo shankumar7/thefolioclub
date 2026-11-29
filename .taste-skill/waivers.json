@@ -1,4 +1,7 @@
 [
-  {"check": "collide", "target": "li:nth-of-type(3) > article.folder-tab.group > div.flex.flex-1 > p.mt-2.line-clamp-2", "reason": "line-clamp-2 hides lines 3+ with overflow:hidden; the hidden text is measured but nothing renders over the card footer (verified in a 320px screenshot)."},
-  {"check": "container-edges", "target": "main#main > section.sec.g2m > div.mo-io__stage", "reason": "This layer is the kit's own iris-opens stage, created by its moment.js exactly as moments.md mounts it; it is reported rather than edited, as the skill requires for kit files."}
+  {
+    "check": "container-edges",
+    "target": "main#main > section.sec.g2m > div.mo-io__stage",
+    "reason": "This layer is the kit's own iris-opens stage, created by its moment.js exactly as moments.md mounts it; it is reported rather than edited, as the skill requires for kit files."
+  }
 ]

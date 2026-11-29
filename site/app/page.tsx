@@ -82,7 +82,7 @@ export default function HomePage() {
                 <Icon name="arrow-right" size={16} className="transition-transform duration-hover ease-out motion-safe:group-hover:translate-x-0.5" />
               </Link>
             </div>
-            <ul className="mt-12 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-12 grid gap-x-6 gap-y-8 sm:grid-cols-2 sm:gap-y-12 lg:grid-cols-3">
               {latest.map((p) => (
                 <li key={p.slug}>
                   <PortfolioCard portfolio={p} />
@@ -120,49 +120,51 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
+          </div>
+
+          {/* The repository as it really is, with the reader's folder added. */}
+          <div className="lg:col-span-6">
+            <figure className="app-frame overflow-hidden rounded-lg bg-terminal shadow-frame" aria-label="The Collections folder with your new folder in it">
+              <div className="flex h-10 items-center border-b border-white/10 px-4 font-mono text-micro text-terminal-dim">
+                thefolioclub / {COLLECTIONS_DIR}
+              </div>
+              <div className="px-5 py-4 font-mono text-[13px] leading-[1.9] text-terminal-text">
+                <div className="text-terminal-dim">{COLLECTIONS_DIR}/</div>
+                <div className="text-terminal-dim">├── _template/</div>
+                {portfolios.slice(0, 5).map((p) => (
+                  <div key={p.slug}>
+                    <span className="text-terminal-dim">├── </span>
+                    {p.slug}/
+                  </div>
+                ))}
+                {portfolios.length > 5 && <div className="text-terminal-dim">├── … {portfolios.length - 5} more</div>}
+                <div>
+                  <span className="text-terminal-dim">└── </span>
+                  <span className="rounded-sm bg-[#1A4BE0]/40 px-1 text-[#B9C9FF]">your-username-portfolio/</span>
+                </div>
+                <div className="text-terminal-dim">
+                  {"    "}└── portfolio.json <span className="text-[#B9C9FF]">← all a link needs</span>
+                </div>
+                <div className="mt-3 border-t border-white/10 pt-3 text-terminal-dim">
+                  <div>{"{"}</div>
+                  <div>
+                    {"  "}&quot;name&quot;: <span className="text-terminal-text">&quot;Your Name&quot;</span>,
+                  </div>
+                  <div>
+                    {"  "}&quot;type&quot;: <span className="text-terminal-text">&quot;external&quot;</span>,
+                  </div>
+                  <div>
+                    {"  "}&quot;demo_url&quot;: <span className="text-terminal-text">&quot;https://your-site.dev&quot;</span>
+                  </div>
+                  <div>{"}"}</div>
+                </div>
+              </div>
+            </figure>
             <Link href="/submit/" className="group mt-6 inline-flex min-h-[44px] items-center gap-1.5 text-small font-medium text-ink transition-colors duration-hover hover:text-accent">
               How submissions work
               <Icon name="arrow-right" size={16} className="transition-transform duration-hover ease-out motion-safe:group-hover:translate-x-0.5" />
             </Link>
           </div>
-
-          {/* The repository as it really is, with the reader's folder added. */}
-          <figure className="app-frame overflow-hidden rounded-lg bg-terminal shadow-frame lg:col-span-6" aria-label="The Collections folder with your new folder in it">
-            <div className="flex h-10 items-center border-b border-white/10 px-4 font-mono text-micro text-terminal-dim">
-              thefolioclub / {COLLECTIONS_DIR}
-            </div>
-            <div className="px-5 py-4 font-mono text-[13px] leading-[1.9] text-terminal-text">
-              <div className="text-terminal-dim">{COLLECTIONS_DIR}/</div>
-              <div className="text-terminal-dim">├── _template/</div>
-              {portfolios.slice(0, 5).map((p) => (
-                <div key={p.slug}>
-                  <span className="text-terminal-dim">├── </span>
-                  {p.slug}/
-                </div>
-              ))}
-              {portfolios.length > 5 && <div className="text-terminal-dim">├── … {portfolios.length - 5} more</div>}
-              <div>
-                <span className="text-terminal-dim">└── </span>
-                <span className="rounded-sm bg-[#1A4BE0]/40 px-1 text-[#B9C9FF]">your-username-portfolio/</span>
-              </div>
-              <div className="text-terminal-dim">
-                {"    "}└── portfolio.json <span className="text-[#B9C9FF]">← all a link needs</span>
-              </div>
-              <div className="mt-3 border-t border-white/10 pt-3 text-terminal-dim">
-                <div>{"{"}</div>
-                <div>
-                  {"  "}&quot;name&quot;: <span className="text-terminal-text">&quot;Your Name&quot;</span>,
-                </div>
-                <div>
-                  {"  "}&quot;type&quot;: <span className="text-terminal-text">&quot;external&quot;</span>,
-                </div>
-                <div>
-                  {"  "}&quot;demo_url&quot;: <span className="text-terminal-text">&quot;https://your-site.dev&quot;</span>
-                </div>
-                <div>{"}"}</div>
-              </div>
-            </div>
-          </figure>
         </div>
       </section>
 
