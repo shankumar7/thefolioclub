@@ -1,0 +1,14 @@
+{
+  "name": "Suhan Jangiti",
+  "title": "AI & ML student portfolio",
+  "slug": "suhan272-portfolio",
+  "type": "static",
+  "category": "student",
+  "description": "A single-page portfolio for a B.Tech CSE (AI & ML) student: projects, experience, hackathon moments and a working contact form.",
+  "tech": ["HTML", "CSS", "JavaScript"],
+  "tags": ["student", "single-page", "contact-form"],
+  "github": "https://github.com/suhan272",
+  "repository": "https://github.com/suhan272/Suhanportfolio",
+  "demo_url": "",
+  "screenshot": "preview.png"
+}
