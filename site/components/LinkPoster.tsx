@@ -8,11 +8,14 @@ export default function LinkPoster({
   name,
   accession,
   size = "card",
+  badge = "link",
 }: {
   host: string;
   name: string;
   accession: string;
   size?: "card" | "large";
+  /** The stamp in the corner: "link" for link-only, "source" for a build still to come. */
+  badge?: string;
 }) {
   const large = size === "large";
   const text = host || "website";
@@ -24,7 +27,7 @@ export default function LinkPoster({
     <div className="relative flex h-full w-full flex-col bg-card text-ink [container-type:inline-size]" aria-hidden="true">
       <div className={`flex items-center justify-between px-[7%] font-mono text-micro text-ink-soft ${large ? "h-14" : "h-10"}`}>
         <span>No. {accession}</span>
-        <span className="rounded-sm border border-accent/50 px-1.5 py-px uppercase tracking-[0.08em] text-accent">link</span>
+        <span className="rounded-sm border border-accent/50 px-1.5 py-px uppercase tracking-[0.08em] text-accent">{badge}</span>
       </div>
       <div className="h-px bg-accent/70" />
       <div className="mt-auto px-[7%] pb-[9%]">

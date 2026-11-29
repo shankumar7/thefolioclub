@@ -16,7 +16,11 @@ export default function PortfolioVisual({
   zoomOnHover?: boolean;
 }) {
   if (!portfolio.screenshotUrl) {
-    return <LinkPoster host={portfolio.host} name={portfolio.name} accession={portfolio.accession} size={size} />;
+    const isSource = portfolio.type === "source";
+    const label = isSource ? portfolio.repository.split("/").pop() || portfolio.slug : portfolio.host;
+    return (
+      <LinkPoster host={label} name={portfolio.name} accession={portfolio.accession} size={size} badge={isSource ? "source" : "link"} />
+    );
   }
   return (
     <img
