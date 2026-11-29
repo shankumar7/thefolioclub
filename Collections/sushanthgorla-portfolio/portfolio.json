@@ -1,0 +1,13 @@
+{
+  "name": "Sushanth Gorla",
+  "title": "Computer science student portfolio",
+  "slug": "sushanthgorla-portfolio",
+  "type": "source",
+  "category": "student",
+  "description": "A CSE student's portfolio with animated sections for skills, projects, education and certifications, built for internship applications.",
+  "tech": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
+  "tags": ["student", "animated", "certifications"],
+  "github": "https://github.com/sushanthgorla",
+  "repository": "https://github.com/sushanthgorla/sportfolio",
+  "build": { "script": "build", "output": "out" }
+}
