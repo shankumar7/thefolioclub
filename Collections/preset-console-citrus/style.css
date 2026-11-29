@@ -1,12 +1,12 @@
 /* Preset style: Citrus. Change these variables to restyle the whole page. */
 :root {
-  --bg: #fbf7e8;
-  --surface: #f2ec8f;
+  --bg: #ffffff;
+  --surface: #f4ee8a;
   --ink: #1b1a14;
   --muted: #55513f;
-  --line: #e2dcb4;
+  --line: #e6e1a8;
   --accent: #1b1a14;
-  --on-accent: #f2ec8f;
+  --on-accent: #f4ee8a;
   --radius: 18px;
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
   --font-text: "Manrope", system-ui, sans-serif;
@@ -49,7 +49,7 @@ body { font-family: var(--font-mono); font-size: 15px; padding: clamp(12px, 4vw,
 .ls a { color: var(--accent); }
 .log li { padding: 2px 0; }
 .ok { color: var(--accent); }
-.caret { display: inline-block; width: 9px; height: 18px; vertical-align: -3px; background: var(--accent); animation: blink 1.1s steps(1) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
+/* A steady block caret: the prompt is ready, no endless blinking. */
+.caret { display: inline-block; width: 9px; height: 18px; vertical-align: -3px; background: var(--accent); }
 footer { max-width: 980px; margin: 20px auto 0; }
 @media (max-width: 640px) { .hide-sm { display: none; } body { font-size: 14px; } }
