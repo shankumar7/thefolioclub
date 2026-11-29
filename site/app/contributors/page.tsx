@@ -12,7 +12,7 @@ export default function ContributorsPage() {
   const contributors = getContributors();
   return (
     <div className="wrap pb-24 pt-10">
-      <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "contributors" }]} />
+      <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "Contributors" }]} />
       <div className="mt-6 grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
         <h1 className="font-display text-display font-normal text-ink">Contributors</h1>
         <p className="max-w-sm text-ink-soft lg:pb-2 lg:text-right">

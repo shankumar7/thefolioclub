@@ -3,6 +3,8 @@ import Link from "next/link";
 interface Crumb {
   label: string;
   href?: string;
+  /** Set for data (a folder slug); page names stay in the text face. */
+  mono?: boolean;
 }
 
 export default function Breadcrumb({ trail }: { trail: Crumb[] }) {
@@ -16,7 +18,7 @@ export default function Breadcrumb({ trail }: { trail: Crumb[] }) {
                 {crumb.label}
               </Link>
             ) : (
-              <span aria-current="page" className="font-mono text-micro text-ink">
+              <span aria-current="page" className={crumb.mono ? "font-mono text-micro text-ink" : "text-ink"}>
                 {crumb.label}
               </span>
             )}

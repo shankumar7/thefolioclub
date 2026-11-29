@@ -56,7 +56,7 @@ export default function SubmitPage() {
 
   return (
     <div className="wrap pb-24 pt-10">
-      <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "submit" }]} />
+      <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "Submit" }]} />
       <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
         <h1 className="font-display text-display font-normal text-ink">
           Add your portfolio

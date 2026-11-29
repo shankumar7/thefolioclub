@@ -56,7 +56,7 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
 
   return (
     <div className="wrap pb-24 pt-10">
-      <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "Gallery", href: "/gallery/" }, { label: p.slug }]} />
+      <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "Gallery", href: "/gallery/" }, { label: p.slug, mono: true }]} />
 
       {/* Header */}
       <header className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
