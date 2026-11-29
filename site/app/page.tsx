@@ -38,9 +38,9 @@ export default function HomePage() {
   return (
     <>
       {/* Hero: the first screen, alone */}
-      <section id="home" className="flex min-h-[calc(100svh-4rem)] items-center py-14">
-        <div className="wrap grid items-start gap-12 lg:grid-cols-12 lg:gap-8">
-          <div className="lg:col-span-6 lg:pt-6">
+      <section id="home" className="sec hero">
+        <div className="wrap grid items-start gap-12 lg:grid-cols-12 lg:gap-x-6">
+          <div className="hero-text lg:col-span-6">
             <h1 className="font-display text-display font-normal text-ink">Portfolios worth stealing.</h1>
             <p className="mt-6 max-w-[34rem] text-[1.125rem] leading-relaxed text-ink-soft">
               An open collection of personal sites built by developers and designers. Try any of them live,
@@ -56,7 +56,7 @@ export default function HomePage() {
                 Add just a link
               </Link>
             </div>
-            <p className="mt-8 text-small text-ink-soft">
+            <p className="mt-8 hidden text-small text-ink-soft sm:block">
               {plural(stats.portfolios, "portfolio", "portfolios")} from {plural(stats.contributors, "person", "people")}.{" "}
               {stats.live} run live in your browser.
             </p>
@@ -69,7 +69,7 @@ export default function HomePage() {
 
       {/* Latest: one screen */}
       {latest.length > 0 && (
-        <section className="flex min-h-[100svh] flex-col border-t border-line py-20 lg:py-24">
+        <section className="sec" style={{ "--hm": 2 } as React.CSSProperties}>
           <div className="wrap">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <h2 className="font-display text-h1 text-ink">Latest additions</h2>
@@ -91,12 +91,13 @@ export default function HomePage() {
 
       {/* How it works: one screen on its own ground, opened by the dealt moment */}
       <section
-        className="flex min-h-[100svh] flex-col border-t border-line bg-sunk py-20 lg:py-24"
+        className="sec bg-sunk"
+        style={{ "--hm": 2 } as React.CSSProperties}
         data-moment="iris-opens"
         data-moment-opts='{"from": "base"}'
       >
-        <div className="wrap grid items-start gap-14 lg:grid-cols-12 lg:gap-8">
-          <div className="lg:col-span-6 lg:pr-8">
+        <div className="wrap grid items-start gap-14 lg:grid-cols-12 lg:gap-x-6">
+          <div className="lg:col-span-6">
             <h2 className="font-display text-h1 text-ink">One folder per contributor</h2>
             <p className="mt-5 max-w-prose text-ink-soft">
               Your portfolio lives in a folder named after your GitHub username, and your pull request touches only

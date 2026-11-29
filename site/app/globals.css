@@ -158,9 +158,57 @@
   }
 }
 
-/* On the home page the close is the last screen of the page. */
+/* --- Home page section box (tasteskill layout-v4, section 2) ---
+   Each section is exactly --h screens: 120px above the content (the fixed
+   header covers the first 64), 72px below. On a phone 96/48 and --hm screens.
+   On a tablet the box grows with its content instead of overlapping it. */
+.sec,
 body:has(#home) footer.closing {
-  min-height: 100svh;
+  position: relative;
+  box-sizing: border-box;
+  height: calc(var(--h, 1) * 100svh);
+  padding: 120px 0 72px;
+}
+.sec > .wrap,
+footer.closing > .wrap {
+  position: relative;
+  z-index: 1;
+}
+body:has(#home) footer.closing > .wrap {
+  padding-block: 0;
+}
+@media (max-width: 639px) {
+  .sec,
+  body:has(#home) footer.closing {
+    height: calc(var(--hm, var(--h, 1)) * 100lvh);
+    padding: 96px 0 48px;
+  }
+  .sec.hero {
+    height: 100svh;
+  }
+}
+/* Small phones (under 375px): grow rather than let content run into the next section. */
+@media (max-width: 374px) {
+  .sec,
+  .sec.hero,
+  body:has(#home) footer.closing {
+    height: auto;
+    min-height: calc(var(--hm, var(--h, 1)) * 100lvh);
+  }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .sec,
+  body:has(#home) footer.closing {
+    height: auto;
+    min-height: calc(var(--h, 1) * 100svh);
+  }
+}
+/* The header is fixed over the page; only the home hero starts under it. */
+main {
+  padding-top: 4rem;
+}
+body:has(#home) main {
+  padding-top: 0;
 }
 
 /* --- The hero entrance: three folios dealt out from under the lead card. ---
