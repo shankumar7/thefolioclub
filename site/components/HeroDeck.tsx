@@ -1,6 +1,6 @@
 import Link from "next/link";
 import PortfolioVisual from "@/components/PortfolioVisual";
-import type { Portfolio } from "@/lib/types";
+import type { PortfolioSummary as Portfolio } from "@/lib/types";
 
 // The hero visual: the three newest folios, the latest one large. The kit's
 // hero entrance (public/assets/motion) settles it once on load; nothing tilts or overlaps.

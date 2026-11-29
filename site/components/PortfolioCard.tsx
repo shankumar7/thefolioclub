@@ -3,7 +3,7 @@ import Icon from "@/components/Icon";
 import PortfolioVisual from "@/components/PortfolioVisual";
 import { asset } from "@/lib/config";
 import { formatBytes } from "@/lib/format";
-import type { Portfolio } from "@/lib/types";
+import type { PortfolioSummary as Portfolio } from "@/lib/types";
 
 export default function PortfolioCard({ portfolio: p, eager = false }: { portfolio: Portfolio; eager?: boolean }) {
   const href = `/portfolio/${p.slug}/`;
@@ -21,8 +21,16 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
           </Link>
         </h3>
         <p className="mt-0.5 text-small text-ink-soft">
-          {p.name}
-          {p.type === "external" && p.host && <span> · {p.host}</span>}
+          {p.preset ? (
+            <>
+              <span className="font-medium text-accent">Preset</span> · sample content
+            </>
+          ) : (
+            <>
+              {p.name}
+              {p.type === "external" && p.host && <span> · {p.host}</span>}
+            </>
+          )}
         </p>
         <p className="mt-2 text-body text-ink-soft">{p.description}</p>
 

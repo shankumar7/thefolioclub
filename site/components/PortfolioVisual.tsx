@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element -- static export: plain <img> with explicit size and lazy loading */
 import LinkPoster from "@/components/LinkPoster";
 import { asset } from "@/lib/config";
-import type { Portfolio } from "@/lib/types";
+import type { PortfolioSummary as Portfolio } from "@/lib/types";
 
 /** Screenshot if there is one, otherwise the generated index card. */
 export default function PortfolioVisual({
