@@ -1,0 +1,17 @@
+{
+  "name": "Yagyaraj Lodhi",
+  "title": "Yagyaraj Lodhi, Full Stack AI Developer",
+  "slug": "listed-yagyaraj-lodhi",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack AI Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yagyaraj.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

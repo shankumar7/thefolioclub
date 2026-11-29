@@ -1,0 +1,17 @@
+{
+  "name": "Yaroslav Lebedenko",
+  "title": "Yaroslav Lebedenko's portfolio",
+  "slug": "listed-yaroslav-lebedenko",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-nailheart.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

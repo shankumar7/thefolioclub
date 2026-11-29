@@ -1,0 +1,17 @@
+{
+  "name": "Younes Megaache",
+  "title": "Younes Megaache, Software Developer",
+  "slug": "listed-younes-megaache",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://younes-megaache.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

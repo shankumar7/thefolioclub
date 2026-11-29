@@ -1,0 +1,17 @@
+{
+  "name": "Yash Nandvana",
+  "title": "Yash Nandvana, Full Stack Developer | Software Engineer",
+  "slug": "listed-yash-nandvana",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yashnandvana.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Yaksh Devani",
+  "title": "Yaksh Devani, Full Stack Developer",
+  "slug": "listed-yaksh-devani",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yakshdevani.framer.website/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

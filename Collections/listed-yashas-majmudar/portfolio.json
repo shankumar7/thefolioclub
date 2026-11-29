@@ -1,0 +1,17 @@
+{
+  "name": "Yashas Majmudar",
+  "title": "Yashas Majmudar, Flutter | Full Stack | AI",
+  "slug": "listed-yashas-majmudar",
+  "type": "external",
+  "category": "developer",
+  "description": "Flutter | Full Stack | AI. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yashashm.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

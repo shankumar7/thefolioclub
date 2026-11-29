@@ -1,0 +1,17 @@
+{
+  "name": "Yassine Ben Zriouil",
+  "title": "Yassine Ben Zriouil, Full Stack-Dev",
+  "slug": "listed-yassine-ben-zriouil",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack-Dev. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ybz.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

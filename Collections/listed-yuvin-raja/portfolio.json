@@ -1,0 +1,17 @@
+{
+  "name": "Yuvin Raja",
+  "title": "Yuvin Raja's portfolio",
+  "slug": "listed-yuvin-raja",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yuvinraja.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

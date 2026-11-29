@@ -1,0 +1,17 @@
+{
+  "name": "Yubraj Khatri",
+  "title": "Yubraj Khatri's portfolio",
+  "slug": "listed-yubraj-khatri",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.yubrajkhatri.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

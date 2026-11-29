@@ -1,0 +1,17 @@
+{
+  "name": "Yassine Oularbi",
+  "title": "Yassine Oularbi's portfolio",
+  "slug": "listed-yassine-oularbi",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yassineoularbi.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

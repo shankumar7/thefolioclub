@@ -1,0 +1,17 @@
+{
+  "name": "Yush Bharti",
+  "title": "Yush Bharti, Full Stack Developer | Freelancer",
+  "slug": "listed-yush-bharti",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aayushbharti.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

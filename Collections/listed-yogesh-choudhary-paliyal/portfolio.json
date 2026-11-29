@@ -1,0 +1,17 @@
+{
+  "name": "Yogesh Choudhary Paliyal",
+  "title": "Yogesh Choudhary Paliyal's portfolio",
+  "slug": "listed-yogesh-choudhary-paliyal",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yogeshpaliyal.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Yeshwanth Krishna",
+  "title": "Yeshwanth Krishna, Full Stack Dev",
+  "slug": "listed-yeshwanth-krishna",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Dev. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yeshwanth-kr.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

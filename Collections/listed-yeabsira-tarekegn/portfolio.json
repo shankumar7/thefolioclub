@@ -1,0 +1,17 @@
+{
+  "name": "Yeabsira Tarekegn",
+  "title": "Yeabsira Tarekegn's portfolio",
+  "slug": "listed-yeabsira-tarekegn",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yeabsiras-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
