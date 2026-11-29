@@ -81,7 +81,7 @@ export default function SubmitPage() {
         <div className="mt-10">
           <LinkForm />
         </div>
-        <p className="mt-8 text-small text-ink-soft">
+        <p className="mt-8 max-w-prose text-small text-ink-soft">
           Rather not use GitHub&apos;s editor?{" "}
           <a href={linkIssueUrl} target="_blank" rel="noopener noreferrer" className="link text-ink">
             Send the link through an issue form
