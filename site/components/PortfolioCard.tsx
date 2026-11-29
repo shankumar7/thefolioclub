@@ -1,67 +1,59 @@
-/* eslint-disable @next/next/no-img-element -- static export: plain <img> with lazy loading is the right tool */
 import Link from "next/link";
+import Icon from "@/components/Icon";
+import PortfolioVisual from "@/components/PortfolioVisual";
 import { asset } from "@/lib/config";
 import { formatBytes } from "@/lib/format";
 import type { Portfolio } from "@/lib/types";
 
-const typeLabel: Record<Portfolio["type"], string> = {
-  static: "live",
-  prebuilt: "live · built",
-  external: "external",
-};
-
-export default function PortfolioCard({ portfolio }: { portfolio: Portfolio }) {
-  const href = `/portfolio/${portfolio.slug}/`;
+export default function PortfolioCard({ portfolio: p, eager = false }: { portfolio: Portfolio; eager?: boolean }) {
+  const href = `/portfolio/${p.slug}/`;
   return (
-    <article className="folder-tab group flex flex-col rounded-lg border border-line bg-card transition-colors hover:border-amber">
-      <Link href={href} className="block" aria-label={`${portfolio.title} by ${portfolio.name}`}>
-        <div className="relative aspect-[16/10] w-full overflow-hidden rounded-t-lg border-b border-line bg-paper">
-          {portfolio.screenshotUrl ? (
-            <img
-              src={asset(portfolio.screenshotUrl)}
-              alt=""
-              loading="lazy"
-              decoding="async"
-              className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
-            />
-          ) : (
-            <div className="flex h-full items-center justify-center font-mono text-xs text-ink-soft">no preview</div>
-          )}
-          <span className="absolute left-3 top-3 rounded bg-terminal/85 px-1.5 py-0.5 font-mono text-[11px] text-terminal-text">
-            #{portfolio.accession}
-          </span>
-          <span className="absolute right-3 top-3 rounded bg-terminal/85 px-1.5 py-0.5 font-mono text-[11px] text-terminal-text">
-            {typeLabel[portfolio.type]}
-          </span>
-        </div>
-      </Link>
+    <article className="folder-tab group relative flex flex-col rounded-lg border border-line bg-card transition-[transform,box-shadow,border-color] duration-hover ease-out hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-lift">
+      <div className="relative aspect-[16/10] overflow-hidden rounded-t-[11px] border-b border-line bg-sunk">
+        <PortfolioVisual portfolio={p} eager={eager} zoomOnHover />
+      </div>
 
-      <div className="flex flex-1 flex-col p-4">
-        <Link href={href}>
-          <h3 className="font-display text-[15px] font-medium leading-snug text-ink group-hover:text-signal">
-            {portfolio.title}
-          </h3>
-        </Link>
-        <p className="mt-1 font-mono text-xs text-ink-soft">
-          {portfolio.name}
-          {portfolio.author && <span className="opacity-70"> · @{portfolio.author}</span>}
+      <div className="flex flex-1 flex-col p-4 pb-3">
+        <h3 className="text-title font-medium text-ink">
+          {/* Stretched link: the whole card is the target; the action row sits above it. */}
+          <Link href={href} className="after:absolute after:inset-0 after:rounded-lg after:content-['']">
+            {p.title}
+          </Link>
+        </h3>
+        <p className="mt-0.5 text-small text-ink-soft">
+          {p.name}
+          {p.type === "external" && p.host && <span> · {p.host}</span>}
         </p>
-        <p className="mt-2 line-clamp-2 text-sm text-ink-soft">{portfolio.description}</p>
+        <p className="mt-2 line-clamp-2 text-small text-ink-soft">{p.description}</p>
 
-        <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-3">
-          {portfolio.tags.slice(0, 3).map((tag) => (
-            <span key={tag} className="chip">
-              {tag}
-            </span>
-          ))}
-          <a
-            href={asset(portfolio.zipUrl)}
-            download={`${portfolio.slug}.zip`}
-            className="ml-auto rounded border border-line px-1.5 py-0.5 font-mono text-[11px] text-ink-soft transition-colors hover:border-amber hover:text-ink"
-            title={`Download ${portfolio.slug}.zip`}
-          >
-            ↓ zip · {formatBytes(portfolio.zipBytes)}
-          </a>
+        <div className="mt-auto flex items-center gap-2 pt-4">
+          <span className="font-mono text-micro text-ink-soft">No. {p.accession}</span>
+          <span className="truncate text-micro text-ink-soft">
+            {p.type === "external" ? "Link only" : "Live preview"}
+          </span>
+          <span className="ml-auto" />
+          {p.zipUrl ? (
+            <a
+              href={asset(p.zipUrl)}
+              download={`${p.slug}.zip`}
+              className="relative z-10 inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink active:scale-[0.95]"
+              aria-label={`Download ${p.title} as a ZIP (${formatBytes(p.zipBytes)})`}
+            >
+              <Icon name="download" size={14} />
+              ZIP
+            </a>
+          ) : p.demoUrl ? (
+            <a
+              href={p.demoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="relative z-10 inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink active:scale-[0.95]"
+              aria-label={`Visit ${p.host || "the site"} (opens in a new tab)`}
+            >
+              Visit
+              <Icon name="arrow-up-right" size={14} />
+            </a>
+          ) : null}
         </div>
       </div>
     </article>

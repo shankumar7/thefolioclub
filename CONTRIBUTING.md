@@ -4,8 +4,38 @@ Thanks for adding your work to The Folio Club! There are two ways in:
 
 | Path | Best for | Time |
 |---|---|---|
-| **A. Pull request** | Anyone comfortable with git | ~5 min |
-| **B. Issue form** | Anyone who isn't, or just wants it fast | ~3 min + maintainer review |
+| **Just a link** | You don't want to share your code | ~1 min |
+| **A. Pull request** | Sharing your code, comfortable with git | ~5 min |
+| **B. Issue form** | Sharing your code without git | ~3 min + maintainer review |
+
+## Just a link (no code needed)
+
+Your portfolio can live anywhere (Vercel, Netlify, your own domain). You only
+add **one file**, `Collections/<username>-site/portfolio.json`:
+
+```json
+{
+  "name": "Jane Doe",
+  "title": "Product designer in Lisbon",
+  "slug": "janedoe-site",
+  "type": "external",
+  "category": "designer",
+  "description": "I design calm interfaces for developer tools.",
+  "github": "https://github.com/janedoe",
+  "demo_url": "https://janedoe.dev"
+}
+```
+
+`tech`, `tags` and `screenshot` are optional for link-only entries. Without a
+screenshot, the gallery shows a generated index card with your domain.
+
+- **Easiest:** the [form on the website](https://shankumar7.github.io/thefolioclub/submit/#link)
+  writes this file and opens GitHub's editor with it filled in. Press
+  *Commit changes* and then *Create pull request*. GitHub forks the repo for you.
+- **Or** use the [link issue form](https://github.com/shankumar7/thefolioclub/issues/new?template=add-link.yml).
+  After approval, a bot screenshots your site and opens the PR.
+- **Or** run `npm run new` and choose `external`. To add a screenshot:
+  `npm run screenshot -- --url https://janedoe.dev --out Collections/janedoe-site/preview.png`.
 
 Both end as a pull request that a bot validates and a maintainer merges.
 After the merge your portfolio goes live in the gallery with a preview and a
@@ -41,7 +71,7 @@ one of three types:
 |---|---|---|
 | **`static`** *(recommended)* | Plain HTML/CSS/JS with `index.html` at the folder root. No `package.json`. | Runs live in the gallery (sandboxed iframe). |
 | **`prebuilt`** | Your framework's **build output** in `dist/` (with `dist/index.html`). Optional `source/` folder with your source for people to read (no `node_modules`). | Runs live from `dist/`. Whole folder, `source/` included, is in the ZIP. |
-| **`external`** | Just `portfolio.json` + screenshot (and optionally `source/`). | Card + screenshot, with a link to your `demo_url`. |
+| **`external`** | Just `portfolio.json`: a link only. Screenshot and `source/` optional. | Card (screenshot or generated index card) linking to your `demo_url`. No ZIP unless you add source. |
 
 > **Prebuilt tip:** most bundlers emit absolute paths (`/assets/…`) by default.
 > The gallery serves your folder from a sub-path, so set a relative base:
@@ -125,9 +155,9 @@ npm run screenshot -- Collections/<you>-<name>
 | `slug` | ✅ | Must **exactly** equal the folder name. Lowercase, hyphen-separated, ≤ 60 chars. |
 | `type` | ✅ | `static`, `prebuilt` or `external`. |
 | `description` | ✅ | 1–2 sentences, ≤ 200 characters. |
-| `tech` | ✅ | Non-empty array of strings, e.g. `["React", "Tailwind"]`. |
+| `tech` | ✅ (optional for `external`) | Array of strings, e.g. `["React", "Tailwind"]`. |
 | `github` | ✅ | Your profile URL `https://github.com/<username>`. **This decides who owns the folder.** |
-| `screenshot` | ✅ | Image file in your folder (`.png .jpg .jpeg .webp .svg .gif`). |
+| `screenshot` | ✅ (optional for `external`) | Image file in your folder (`.png .jpg .jpeg .webp .svg .gif`). |
 | `demo_url` | for `external` | `https://` URL of your live site. Optional otherwise. |
 | `category` | – | `developer`, `designer`, `student`, `creative`, `data` or `other`. |
 | `tags` | – | Up to 8 lowercase style tags for filtering (`dark-mode`, `minimalist`, …). |
@@ -143,7 +173,8 @@ npm run screenshot -- Collections/<you>-<name>
 - New folder doesn't start with your username / you're not the owner of an existing folder
 - Folder name isn't lowercase-hyphenated, or `slug` ≠ folder name
 - `portfolio.json` missing, invalid JSON, or missing/invalid required fields
-- Screenshot missing
+- Screenshot missing (code entries only)
+- `external` without an `https://` `demo_url`
 - `static` without `index.html` at the root, or with a `package.json`
 - `prebuilt` without `dist/index.html`, or with `dist/package.json`
 - `node_modules/` anywhere, symlinks, `.env` files, executables and keys (`.exe .dll .bat .ps1 .jar .pem .key` …)

@@ -1,7 +1,7 @@
 name: Issue submission → pull request
 
 # For contributors who don't use git: they fill in the "Portfolio submission"
-# issue form and attach a ZIP. Nothing runs until a maintainer reviews the
+# issue form and attach a ZIP, or the "Add just my portfolio link" form. Nothing runs until a maintainer reviews the
 # issue and applies the `approved-submission` label — that's the human gate.
 #
 # One-time setup: Settings → Actions → General → Workflow permissions →
@@ -21,8 +21,48 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  scaffold:
+  # Visits the submitted site in a headless browser to make preview.png.
+  # Runs in its own job with a read-only token: the browser never shares a
+  # job with write credentials.
+  screenshot:
     if: github.event.label.name == 'approved-submission'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Find the URL to capture
+        id: url
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: echo "url=$(node scripts/issue-to-portfolio.mjs --print-url)" >> "$GITHUB_OUTPUT"
+      - name: Capture screenshot
+        if: steps.url.outputs.url != ''
+        continue-on-error: true
+        env:
+          URL: ${{ steps.url.outputs.url }}
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+          node scripts/screenshot.mjs --url "$URL" --out preview.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preview
+          path: preview.png
+          if-no-files-found: ignore
+          retention-days: 1
+
+  scaffold:
+    needs: screenshot
+    if: always() && github.event.label.name == 'approved-submission'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,12 +71,20 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Download screenshot (if one was captured)
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: preview
+          path: ${{ runner.temp }}/preview
+
       - name: Build folder from the issue form
         id: scaffold
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          SCREENSHOT_FILE: ${{ runner.temp }}/preview/preview.png
         run: |
           node scripts/issue-to-portfolio.mjs | tee scaffold.log
           SLUG=$(grep '^slug=' scaffold.log | tail -n1 | cut -d= -f2)

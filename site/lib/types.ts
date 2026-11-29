@@ -21,11 +21,15 @@ export interface Portfolio {
   author: string;
   avatarUrl: string | null;
   demoUrl: string;
+  /** Hostname of demoUrl without "www.", e.g. "janedoe.dev". */
+  host: string;
   license: string | null;
   screenshotUrl: string | null;
   embeddable: boolean;
   embedUrl: string | null;
-  zipUrl: string;
+  /** False for link-only entries (nothing but portfolio.json + screenshot). */
+  hasCode: boolean;
+  zipUrl: string | null;
   zipBytes: number;
   totalBytes: number;
   fileCount: number;

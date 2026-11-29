@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 import {
   COLLECTIONS_DIR,
   COLLECTIONS_DIRNAME,
+  META_FILES,
   REPO_ROOT,
   VALID_CATEGORIES,
   VALID_TYPES,
@@ -137,12 +138,29 @@ function main() {
     const addedAt = d?.added || new Date(0).toISOString();
     const updatedAt = d?.updated || addedAt;
 
-    // Download: the whole folder, nested under <slug>/
-    const mtime = new Date(updatedAt);
-    const zip = createZip(
-      files.map((f) => ({ name: `${folderName}/${f.rel}`, data: fs.readFileSync(f.abs), mtime }))
-    );
-    fs.writeFileSync(path.join(OUT.downloads, `${folderName}.zip`), zip);
+    // Download: the whole folder, nested under <slug>/ — only when there is
+    // code to download. A link-only entry (just portfolio.json + screenshot)
+    // gets no ZIP; its card links out instead.
+    const codeFiles = files.filter((f) => !META_FILES.has(f.rel) && f.rel !== m.screenshot);
+    const hasCode = codeFiles.length > 0;
+    let zipUrl = null;
+    let zipBytes = 0;
+    if (hasCode) {
+      const mtime = new Date(updatedAt);
+      const zip = createZip(
+        files.map((f) => ({ name: `${folderName}/${f.rel}`, data: fs.readFileSync(f.abs), mtime }))
+      );
+      fs.writeFileSync(path.join(OUT.downloads, `${folderName}.zip`), zip);
+      zipUrl = `/downloads/${folderName}.zip`;
+      zipBytes = zip.length;
+    }
+
+    let host = "";
+    try {
+      host = m.demo_url ? new URL(m.demo_url).hostname.replace(/^www\./, "") : "";
+    } catch {
+      /* invalid URL — validator reports it */
+    }
 
     const author = usernameFromGithub(m.github);
     const totalBytes = files.reduce((n, f) => n + f.size, 0);
@@ -160,12 +178,14 @@ function main() {
       author,
       avatarUrl: author ? `https://github.com/${author}.png?size=96` : null,
       demoUrl: m.demo_url || "",
+      host,
       license: typeof m.license === "string" && m.license ? m.license : null,
       screenshotUrl,
       embeddable: Boolean(embedUrl),
       embedUrl,
-      zipUrl: `/downloads/${folderName}.zip`,
-      zipBytes: zip.length,
+      hasCode,
+      zipUrl,
+      zipBytes,
       totalBytes,
       fileCount: files.length,
       files: files.slice(0, MAX_LISTED_FILES).map((f) => ({ path: f.rel, size: f.size })),

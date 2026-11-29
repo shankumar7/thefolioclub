@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss";
 
-// Colours are CSS variables (see app/globals.css) so light and dark themes
-// share the same class names.
+// Tokens live as CSS variables in app/globals.css (light + dark).
+// See docs/DESIGN.md for the system.
 const token = (name: string) => `rgb(var(--c-${name}) / <alpha-value>)`;
 
 const config: Config = {
@@ -12,34 +12,52 @@ const config: Config = {
       colors: {
         paper: token("paper"),
         card: token("card"),
+        sunk: token("sunk"),
         ink: token("ink"),
         "ink-soft": token("ink-soft"),
+        "ink-faint": token("ink-faint"),
         line: token("line"),
-        signal: token("signal"),
-        "signal-ink": token("signal-ink"),
-        "signal-tint": token("signal-tint"),
-        amber: token("amber"),
-        "amber-tint": token("amber-tint"),
-        terminal: "#181A15",
-        "terminal-text": "#EEF0E8",
-        "terminal-dim": "#8C8F80",
+        accent: token("accent"),
+        "accent-soft": token("accent-soft"),
+        terminal: "#1B1915",
+        "terminal-text": "#EFE9DE",
+        "terminal-dim": "#9C9487",
       },
       fontFamily: {
-        display: ["var(--font-display)", "sans-serif"],
-        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
-        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
+        display: ["Newsreader", "Iowan Old Style", "Georgia", "serif"],
+        sans: ["Schibsted Grotesk", "system-ui", "sans-serif"],
+        mono: ["IBM Plex Mono", "ui-monospace", "monospace"],
+      },
+      fontSize: {
+        display: ["clamp(2.75rem, 7vw, 5.5rem)", { lineHeight: "0.95", letterSpacing: "-0.025em" }],
+        h1: ["clamp(2.25rem, 4.6vw, 3.5rem)", { lineHeight: "1.02", letterSpacing: "-0.02em" }],
+        h2: ["1.75rem", { lineHeight: "1.1", letterSpacing: "-0.015em" }],
+        title: ["1.0625rem", { lineHeight: "1.35" }],
+        body: ["1rem", { lineHeight: "1.6" }],
+        small: ["0.875rem", { lineHeight: "1.5" }],
+        micro: ["0.75rem", { lineHeight: "1.4" }],
+      },
+      borderRadius: {
+        sm: "4px",
+        md: "8px",
+        lg: "12px",
       },
       maxWidth: {
-        content: "1180px",
+        content: "1200px",
+        prose: "68ch",
       },
-      keyframes: {
-        "fade-up": {
-          from: { opacity: "0", transform: "translateY(6px)" },
-          to: { opacity: "1", transform: "translateY(0)" },
-        },
+      boxShadow: {
+        lift: "0 12px 32px -16px rgb(var(--c-ink) / 0.28)",
+        frame: "0 1px 0 rgb(var(--c-ink) / 0.04), 0 24px 48px -32px rgb(var(--c-ink) / 0.35)",
       },
-      animation: {
-        "fade-up": "fade-up 0.35s ease-out both",
+      transitionTimingFunction: {
+        out: "cubic-bezier(0.16, 1, 0.3, 1)",
+        "in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      },
+      transitionDuration: {
+        press: "120ms",
+        hover: "200ms",
+        state: "280ms",
       },
     },
   },

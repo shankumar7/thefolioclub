@@ -4,6 +4,7 @@
 //
 //   npm run screenshot -- Collections/janedoe-minimal
 //   npm run screenshot -- --all
+//   npm run screenshot -- --url https://janedoe.dev --out Collections/janedoe-site/preview.png
 //
 // Needs Playwright: `npm i -g playwright && npx playwright install chromium`
 // (or any project where `import("playwright")` resolves).
@@ -30,6 +31,36 @@ async function loadPlaywright() {
 }
 
 const args = process.argv.slice(2);
+const argValue = (name) => {
+  const i = args.indexOf(name);
+  return i >= 0 ? args[i + 1] : undefined;
+};
+
+// Single-URL mode (used by the issue → PR workflow for link-only submissions).
+const urlArg = argValue("--url");
+if (urlArg) {
+  const out = argValue("--out") || "preview.png";
+  if (!/^https:\/\//.test(urlArg)) {
+    console.error("--url must be an https:// URL");
+    process.exit(2);
+  }
+  const { chromium } = await loadPlaywright();
+  const browser = await chromium.launch();
+  const page = await browser.newPage({ viewport: { width: 1200, height: 750 }, deviceScaleFactor: 1 });
+  try {
+    await page.goto(urlArg, { waitUntil: "load", timeout: 30000 });
+    await page.waitForTimeout(2000);
+    await page.screenshot({ path: out });
+    console.log(`✔ ${out}`);
+  } catch (err) {
+    console.error(`Could not capture ${urlArg}: ${err.message}`);
+    process.exitCode = 1;
+  } finally {
+    await browser.close();
+  }
+  process.exit();
+}
+
 const folders = args.includes("--all")
   ? listPortfolioFolders()
   : args.filter((a) => !a.startsWith("--")).map((a) => path.basename(a.replace(/\/+$/, "")));

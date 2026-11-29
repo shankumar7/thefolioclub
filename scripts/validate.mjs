@@ -31,6 +31,7 @@ import {
   MAX_TITLE_CHARS,
   REPO_ROOT,
   REQUIRED_FIELDS,
+  REQUIRED_UNLESS_EXTERNAL,
   SCREENSHOT_EXTENSIONS,
   SLUG_PATTERN,
   VALID_CATEGORIES,
@@ -232,7 +233,8 @@ function validateFolder(folderName) {
     return;
   }
 
-  for (const field of REQUIRED_FIELDS) {
+  const required = m.type === "external" ? REQUIRED_FIELDS : [...REQUIRED_FIELDS, ...REQUIRED_UNLESS_EXTERNAL];
+  for (const field of required) {
     if (m[field] === undefined || m[field] === null || m[field] === "" ||
         (Array.isArray(m[field]) && m[field].length === 0)) {
       s.error(`\`portfolio.json\` is missing required field \`${field}\`.`);
@@ -279,10 +281,13 @@ function validateFolder(folderName) {
     s.error("`demo_url` must be an `https://` URL.");
   }
   if (m.type === "external" && !m.demo_url) {
-    s.error('`type` is "external" but `demo_url` is empty.');
+    s.error('`type` is "external" (link only) but `demo_url` is empty — add the https:// link to your site.');
   }
 
   // Screenshot
+  if (m.type === "external" && !m.screenshot) {
+    s.note("Link-only portfolio without a screenshot — the gallery shows a generated title card. Add a `preview.png` any time for a real preview.");
+  }
   if (typeof m.screenshot === "string" && m.screenshot) {
     const shot = path.join(folder, m.screenshot);
     const ext = path.extname(m.screenshot).toLowerCase();

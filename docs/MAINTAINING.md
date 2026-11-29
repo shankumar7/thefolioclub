@@ -21,10 +21,13 @@ Labels added automatically: `portfolio`, `new-portfolio` / `portfolio-update`,
 
 ## Handling issue-form submissions
 
-1. A new issue arrives labelled `portfolio-submission`.
+1. A new issue arrives labelled `portfolio-submission` (plus `link-only` for
+   the link form).
 2. Check the form: is there a ZIP (static/prebuilt) or a `https://` demo URL
    (external)? Is the content appropriate?
 3. Add the **`approved-submission`** label. `issue-to-pr.yml` then:
+   - for a link (or external) submission, opens the site in headless Chromium
+     in a **separate read-only job** and saves `preview.png`;
    - downloads the attachment (GitHub-hosted attachments only, ≤ 25 MB);
    - unpacks it into `Collections/<issue-author>-<short-name>/`, removing
      symlinks, `node_modules` and `.git`;
@@ -42,6 +45,15 @@ portfolio. The structural checks still apply.
 
 To remove a portfolio (DMCA, abuse, author request), delete its folder in a
 PR. The site drops it on the next deploy.
+
+Link-only PRs opened from the website's form come from the contributor's own
+fork and are validated like any other PR. Check that the URL really is their
+site.
+
+## Changing the design
+
+The site's tokens, type, motion and icon rules are in [`DESIGN.md`](DESIGN.md).
+Change the tokens there and in `site/app/globals.css` together.
 
 ## Changing the rules
 

@@ -7,19 +7,23 @@ interface Crumb {
 
 export default function Breadcrumb({ trail }: { trail: Crumb[] }) {
   return (
-    <nav aria-label="Breadcrumb" className="overflow-x-auto whitespace-nowrap font-mono text-sm text-ink-soft">
-      {trail.map((crumb, i) => (
-        <span key={i}>
-          {crumb.href ? (
-            <Link href={crumb.href} className="hover:text-signal">
-              {crumb.label}
-            </Link>
-          ) : (
-            <span className="text-ink">{crumb.label}</span>
-          )}
-          {i < trail.length - 1 && <span className="mx-1.5 text-line">/</span>}
-        </span>
-      ))}
+    <nav aria-label="Breadcrumb" className="overflow-x-auto whitespace-nowrap text-small text-ink-soft">
+      <ol className="flex items-center gap-2">
+        {trail.map((crumb, i) => (
+          <li key={i} className="flex items-center gap-2">
+            {crumb.href ? (
+              <Link href={crumb.href} className="transition-colors duration-hover hover:text-ink">
+                {crumb.label}
+              </Link>
+            ) : (
+              <span aria-current="page" className="font-mono text-micro text-ink">
+                {crumb.label}
+              </span>
+            )}
+            {i < trail.length - 1 && <span className="text-ink-faint" aria-hidden="true">/</span>}
+          </li>
+        ))}
+      </ol>
     </nav>
   );
 }

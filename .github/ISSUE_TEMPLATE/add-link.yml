@@ -1,0 +1,71 @@
+name: 🔗 Add just my portfolio link
+description: No code to share? Add your live portfolio to the gallery with only its URL. Takes 30 seconds.
+title: "[Link] "
+labels: ["portfolio-submission", "link-only"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your portfolio gets a card in the gallery that links to your site. You don't share any code.
+        After a maintainer approves it, a bot takes a screenshot of your site and opens the pull request.
+        Your folder is named after your GitHub username, and only you can change it later.
+
+  - type: input
+    id: url
+    attributes:
+      label: Website URL
+      description: Must start with https://
+      placeholder: https://janedoe.dev
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+      placeholder: Jane Doe
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Portfolio title
+      description: Optional. Short headline for your card.
+      placeholder: Product designer in Lisbon
+
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: One sentence about you or the site (max 200 characters).
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [developer, designer, student, creative, data, other]
+    validations:
+      required: true
+
+  - type: input
+    id: tech
+    attributes:
+      label: Built with (optional)
+      placeholder: Next.js, Tailwind
+
+  - type: input
+    id: tags
+    attributes:
+      label: Style tags (optional)
+      placeholder: minimal, dark-mode
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is my own site.
+          required: true

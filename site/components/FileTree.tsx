@@ -42,7 +42,7 @@ function render(node: Node, prefix: string, lines: React.ReactNode[], depth: num
             {prefix}
             {last ? "└── " : "├── "}
           </span>
-          <span className={child.children ? "text-amber" : ""}>
+          <span className={child.children ? "text-[#E9A27F]" : ""}>
             {child.name}
             {child.children ? "/" : ""}
           </span>
@@ -59,8 +59,8 @@ export default function FileTree({ slug, files, total }: { slug: string; files: 
   const lines: React.ReactNode[] = [];
   render(tree, "", lines, 0);
   return (
-    <div className="overflow-hidden rounded-lg border border-line bg-terminal">
-      <div className="flex justify-between border-b border-white/10 px-4 py-2 font-mono text-[11px] text-terminal-dim">
+    <div className="overflow-hidden rounded-lg bg-terminal">
+      <div className="flex h-10 items-center justify-between border-b border-white/10 px-4 font-mono text-micro text-terminal-dim">
         <span>{slug}/</span>
         <span>
           {total} file{total === 1 ? "" : "s"}

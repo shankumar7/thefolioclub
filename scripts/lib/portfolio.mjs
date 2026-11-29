@@ -17,16 +17,11 @@ export const REPO_ROOT = path.resolve(__dirname, "..", "..");
 export const COLLECTIONS_DIRNAME = "Collections";
 export const COLLECTIONS_DIR = path.join(REPO_ROOT, COLLECTIONS_DIRNAME);
 
-export const REQUIRED_FIELDS = [
-  "name",
-  "title",
-  "slug",
-  "type",
-  "description",
-  "tech",
-  "github",
-  "screenshot",
-];
+export const REQUIRED_FIELDS = ["name", "title", "slug", "type", "description", "github"];
+/** Required unless `type` is "external" (a link-only submission). */
+export const REQUIRED_UNLESS_EXTERNAL = ["tech", "screenshot"];
+/** Files that describe a folder rather than being part of the portfolio's code. */
+export const META_FILES = new Set(["portfolio.json", "README.md", "NEEDS_FILES.md"]);
 export const VALID_TYPES = ["static", "prebuilt", "external"];
 export const VALID_CATEGORIES = ["developer", "designer", "student", "creative", "data", "other"];
 export const SLUG_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;

@@ -66,7 +66,7 @@ if (fs.existsSync(dest)) {
 
 const name = flag("display-name") || (await ask("Your display name", user));
 const title = flag("title") || (await ask("Portfolio title", "Developer portfolio"));
-let type = flag("type") || (await ask(`Type [${VALID_TYPES.join("/")}]`, "static"));
+let type = flag("type") || (await ask(`Type [static = your HTML/CSS/JS, prebuilt = framework build output, external = just a link]`, "static"));
 if (!VALID_TYPES.includes(type)) type = "static";
 let category = flag("category") || (await ask(`Category [${VALID_CATEGORIES.join("/")}]`, "developer"));
 if (!VALID_CATEGORIES.includes(category)) category = "other";
@@ -88,7 +88,8 @@ if (type === "prebuilt") {
   );
 }
 if (type === "external") {
-  for (const f of ["index.html", "style.css", "script.js"]) fs.rmSync(path.join(dest, f), { force: true });
+  // Link only: the folder is just portfolio.json. A screenshot is optional.
+  for (const f of ["index.html", "style.css", "script.js", "preview.png"]) fs.rmSync(path.join(dest, f), { force: true });
 }
 
 const manifest = {
@@ -98,12 +99,12 @@ const manifest = {
   type,
   category,
   description: "One or two sentences about your portfolio (max 200 characters).",
-  tech: type === "external" ? ["React"] : ["HTML", "CSS", "JavaScript"],
+  tech: type === "external" ? [] : ["HTML", "CSS", "JavaScript"],
   tags: ["minimalist"],
   github: `https://github.com/${user}`,
   demo_url: demoUrl,
-  screenshot: "preview.png",
-  license: "MIT",
+  screenshot: type === "external" ? undefined : "preview.png",
+  license: type === "external" ? undefined : "MIT",
 };
 fs.writeFileSync(path.join(dest, "portfolio.json"), JSON.stringify(manifest, null, 2) + "\n");
 
@@ -113,8 +114,8 @@ console.log(`
 
   next:
     1. edit ${rel}/portfolio.json (description, tech, tags)
-    2. ${type === "static" ? `replace ${rel}/index.html, style.css, script.js with your site` : type === "prebuilt" ? `copy your build output into ${rel}/dist/` : "nothing else to add — just the screenshot"}
-    3. replace ${rel}/preview.png  (npm run screenshot -- ${rel})
+    2. ${type === "static" ? `replace ${rel}/index.html, style.css, script.js with your site` : type === "prebuilt" ? `copy your build output into ${rel}/dist/` : "nothing else to add — your folder is just portfolio.json"}
+    3. ${type === "external" ? `optional: add a screenshot (npm run screenshot -- --url ${demoUrl || "<url>"} --out ${rel}/preview.png) and set "screenshot": "preview.png"` : `replace ${rel}/preview.png  (npm run screenshot -- ${rel})`}
     4. npm run validate -- ${rel}
     5. npm run dev  → http://localhost:3000/portfolio/${slug}/
     6. git checkout -b add-${slug} && git add ${rel} && git commit -m "Add ${slug}" && git push

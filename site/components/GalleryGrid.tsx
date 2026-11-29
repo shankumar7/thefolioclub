@@ -2,38 +2,44 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import Icon from "@/components/Icon";
 import PortfolioCard from "@/components/PortfolioCard";
 import type { Portfolio } from "@/lib/types";
 
-type Sort = "newest" | "oldest" | "az" | "updated";
+type Sort = "newest" | "updated" | "oldest" | "az";
+type Kind = "all" | "live" | "link";
+
 const SORTS: { value: Sort; label: string }[] = [
-  { value: "newest", label: "newest" },
-  { value: "updated", label: "recently updated" },
-  { value: "oldest", label: "oldest" },
-  { value: "az", label: "a → z" },
+  { value: "newest", label: "Newest" },
+  { value: "updated", label: "Recently updated" },
+  { value: "oldest", label: "Oldest" },
+  { value: "az", label: "A to Z" },
 ];
-const TYPES = ["all", "static", "prebuilt", "external"] as const;
+const KINDS: { value: Kind; label: string }[] = [
+  { value: "all", label: "All" },
+  { value: "live", label: "Live preview" },
+  { value: "link", label: "Link only" },
+];
+const TAG_LIMIT = 10;
 
 interface Filters {
   q: string;
   tag: string | null;
   tech: string | null;
-  type: (typeof TYPES)[number];
+  kind: Kind;
   sort: Sort;
 }
-
-const DEFAULTS: Filters = { q: "", tag: null, tech: null, type: "all", sort: "newest" };
+const DEFAULTS: Filters = { q: "", tag: null, tech: null, kind: "all", sort: "newest" };
 
 function readUrl(): Filters {
-  if (typeof window === "undefined") return DEFAULTS;
   const p = new URLSearchParams(window.location.search);
-  const type = p.get("type") as Filters["type"];
+  const kind = p.get("kind") as Kind;
   const sort = p.get("sort") as Sort;
   return {
     q: p.get("q") || "",
     tag: p.get("tag"),
     tech: p.get("tech"),
-    type: TYPES.includes(type) ? type : "all",
+    kind: KINDS.some((k) => k.value === kind) ? kind : "all",
     sort: SORTS.some((s) => s.value === sort) ? sort : "newest",
   };
 }
@@ -43,25 +49,10 @@ function writeUrl(f: Filters) {
   if (f.q) p.set("q", f.q);
   if (f.tag) p.set("tag", f.tag);
   if (f.tech) p.set("tech", f.tech);
-  if (f.type !== "all") p.set("type", f.type);
+  if (f.kind !== "all") p.set("kind", f.kind);
   if (f.sort !== "newest") p.set("sort", f.sort);
   const qs = p.toString();
   window.history.replaceState(null, "", `${window.location.pathname}${qs ? `?${qs}` : ""}`);
-}
-
-function Pill({ active, onClick, children }: { active: boolean; onClick: () => void; children: React.ReactNode }) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      aria-pressed={active}
-      className={`rounded border px-2 py-1 font-mono text-[11px] transition-colors ${
-        active ? "border-ink bg-ink text-paper" : "border-line bg-card text-ink-soft hover:border-amber"
-      }`}
-    >
-      {children}
-    </button>
-  );
 }
 
 export default function GalleryGrid({
@@ -76,15 +67,12 @@ export default function GalleryGrid({
   const router = useRouter();
   const [f, setF] = useState<Filters>(DEFAULTS);
   const [ready, setReady] = useState(false);
-  const [showAllTags, setShowAllTags] = useState(false);
-  const TAG_LIMIT = 10;
-  const visibleTags = showAllTags ? allTags : allTags.filter((t, i) => i < TAG_LIMIT || t.value === f.tag);
+  const [allTagsOpen, setAllTagsOpen] = useState(false);
 
   useEffect(() => {
     setF(readUrl());
     setReady(true);
   }, []);
-
   useEffect(() => {
     if (ready) writeUrl(f);
   }, [f, ready]);
@@ -92,124 +80,152 @@ export default function GalleryGrid({
   const update = (patch: Partial<Filters>) => setF((prev) => ({ ...prev, ...patch }));
 
   const filtered = useMemo(() => {
-    const q = f.q.trim().toLowerCase();
+    const words = f.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const list = portfolios.filter((p) => {
-      const haystack = [p.title, p.name, p.author, p.description, ...p.tech, ...p.tags].join(" ").toLowerCase();
+      const hay = [p.title, p.name, p.author, p.host, p.category, p.description, ...p.tech, ...p.tags].join(" ").toLowerCase();
       return (
-        (!q || q.split(/\s+/).every((word) => haystack.includes(word))) &&
+        words.every((w) => hay.includes(w)) &&
         (!f.tag || p.tags.includes(f.tag)) &&
         (!f.tech || p.tech.some((t) => t.toLowerCase() === f.tech!.toLowerCase())) &&
-        (f.type === "all" || p.type === f.type)
+        (f.kind === "all" || (f.kind === "link" ? p.type === "external" : p.type !== "external"))
       );
     });
-    const sorted = [...list];
-    if (f.sort === "newest") sorted.sort((a, b) => b.accession.localeCompare(a.accession));
-    if (f.sort === "oldest") sorted.sort((a, b) => a.accession.localeCompare(b.accession));
-    if (f.sort === "az") sorted.sort((a, b) => a.title.localeCompare(b.title));
-    if (f.sort === "updated") sorted.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
-    return sorted;
+    const by = {
+      newest: (a: Portfolio, b: Portfolio) => b.accession.localeCompare(a.accession),
+      oldest: (a: Portfolio, b: Portfolio) => a.accession.localeCompare(b.accession),
+      az: (a: Portfolio, b: Portfolio) => a.title.localeCompare(b.title),
+      updated: (a: Portfolio, b: Portfolio) => b.updatedAt.localeCompare(a.updatedAt),
+    }[f.sort];
+    return [...list].sort(by);
   }, [portfolios, f]);
 
-  const hasFilters = f.q || f.tag || f.tech || f.type !== "all";
+  const visibleTags = allTagsOpen ? allTags : allTags.filter((t, i) => i < TAG_LIMIT || t.value === f.tag);
+  const filtersOn = Boolean(f.q || f.tag || f.tech || f.kind !== "all");
 
   function surprise() {
     const pool = filtered.length ? filtered : portfolios;
-    if (!pool.length) return;
-    const pick = pool[Math.floor(Math.random() * pool.length)];
-    router.push(`/portfolio/${pick.slug}/`);
+    if (pool.length) router.push(`/portfolio/${pool[Math.floor(Math.random() * pool.length)].slug}/`);
   }
 
   return (
     <div>
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-        <label className="relative w-full sm:max-w-sm">
+      {/* Toolbar */}
+      <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
+        <label className="relative block">
           <span className="sr-only">Search portfolios</span>
+          <Icon name="search" size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-soft" />
           <input
             type="search"
             value={f.q}
             onChange={(e) => update({ q: e.target.value })}
-            placeholder="search name, tech, tag…"
-            className="w-full rounded-md border border-line bg-card px-3 py-2 font-mono text-sm text-ink placeholder:text-ink-soft focus:border-amber focus:outline-none"
+            placeholder="Search by name, site, technology or tag"
+            className="field pl-9"
           />
         </label>
         <div className="flex flex-wrap items-center gap-2">
-          <label className="flex items-center gap-2 font-mono text-xs text-ink-soft">
-            sort
-            <select
-              value={f.sort}
-              onChange={(e) => update({ sort: e.target.value as Sort })}
-              className="rounded-md border border-line bg-card px-2 py-1.5 font-mono text-xs text-ink"
-            >
-              {SORTS.map((s) => (
-                <option key={s.value} value={s.value}>
-                  {s.label}
-                </option>
-              ))}
-            </select>
-          </label>
-          {allTech.length > 0 && (
-            <label className="flex items-center gap-2 font-mono text-xs text-ink-soft">
-              tech
-              <select
-                value={f.tech || ""}
-                onChange={(e) => update({ tech: e.target.value || null })}
-                className="max-w-[9rem] rounded-md border border-line bg-card px-2 py-1.5 font-mono text-xs text-ink"
+          <div className="flex rounded-md bg-sunk p-0.5" role="group" aria-label="Kind of portfolio">
+            {KINDS.map((k) => (
+              <button
+                key={k.value}
+                type="button"
+                onClick={() => update({ kind: k.value })}
+                aria-pressed={f.kind === k.value}
+                className={`h-9 rounded-[6px] px-3 text-small font-medium transition-[background-color,color,box-shadow] duration-state ease-out ${
+                  f.kind === k.value ? "bg-card text-ink shadow-[0_1px_2px_rgb(var(--c-ink)/0.12)]" : "text-ink-soft hover:text-ink"
+                }`}
               >
-                <option value="">any</option>
+                {k.label}
+              </button>
+            ))}
+          </div>
+          <label className="sr-only" htmlFor="sort">
+            Sort
+          </label>
+          <select id="sort" value={f.sort} onChange={(e) => update({ sort: e.target.value as Sort })} className="field !w-auto pr-8">
+            {SORTS.map((s) => (
+              <option key={s.value} value={s.value}>
+                {s.label}
+              </option>
+            ))}
+          </select>
+          {allTech.length > 0 && (
+            <>
+              <label className="sr-only" htmlFor="tech">
+                Technology
+              </label>
+              <select id="tech" value={f.tech || ""} onChange={(e) => update({ tech: e.target.value || null })} className="field !w-auto max-w-[11rem] pr-8">
+                <option value="">Any technology</option>
                 {allTech.map((t) => (
                   <option key={t.value} value={t.value}>
                     {t.value} ({t.count})
                   </option>
                 ))}
               </select>
-            </label>
+            </>
           )}
-          <button type="button" onClick={surprise} className="btn-secondary !px-3 !py-1.5 !text-xs">
-            🎲 surprise me
+          <button type="button" onClick={surprise} className="btn-secondary">
+            <Icon name="shuffle" size={16} />
+            Surprise me
           </button>
         </div>
       </div>
 
-      <div className="mt-4 flex flex-wrap items-center gap-1.5">
-        {TYPES.map((t) => (
-          <Pill key={t} active={f.type === t} onClick={() => update({ type: t })}>
-            {t === "all" ? "all types" : t}
-          </Pill>
-        ))}
-        <span className="mx-1 h-4 w-px bg-line" aria-hidden="true" />
-        {visibleTags.map((tag) => (
-          <Pill key={tag.value} active={f.tag === tag.value} onClick={() => update({ tag: f.tag === tag.value ? null : tag.value })}>
-            {tag.value} <span className="opacity-60">{tag.count}</span>
-          </Pill>
-        ))}
-        {allTags.length > TAG_LIMIT && (
-          <button type="button" onClick={() => setShowAllTags((v) => !v)} className="px-1 font-mono text-[11px] text-signal hover:underline">
-            {showAllTags ? "fewer tags" : `+${allTags.length - TAG_LIMIT} more`}
-          </button>
-        )}
-      </div>
+      {/* Tags */}
+      {allTags.length > 0 && (
+        <div className="mt-4 flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by tag">
+          {visibleTags.map((t) => {
+            const on = f.tag === t.value;
+            return (
+              <button
+                key={t.value}
+                type="button"
+                onClick={() => update({ tag: on ? null : t.value })}
+                aria-pressed={on}
+                className={`inline-flex h-8 items-center gap-1.5 rounded-md border px-2.5 text-micro font-medium transition-[background-color,border-color,color,transform] duration-hover ease-out active:scale-[0.96] ${
+                  on ? "border-ink bg-ink text-paper" : "border-line text-ink-soft hover:border-ink/40 hover:text-ink"
+                }`}
+              >
+                {t.value}
+                <span className={`font-mono ${on ? "text-paper/70" : "text-ink-soft/80"}`}>{t.count}</span>
+              </button>
+            );
+          })}
+          {allTags.length > TAG_LIMIT && (
+            <button type="button" onClick={() => setAllTagsOpen((v) => !v)} className="btn-quiet btn-sm">
+              {allTagsOpen ? "Fewer tags" : `${allTags.length - TAG_LIMIT} more tags`}
+            </button>
+          )}
+        </div>
+      )}
 
-      <div className="mt-4 flex items-center justify-between font-mono text-xs text-ink-soft">
+      <div className="mt-8 flex h-8 items-center justify-between border-b border-line pb-3 text-small text-ink-soft">
         <p aria-live="polite">
-          {filtered.length} of {portfolios.length} portfolios
+          <span className="font-mono text-ink">{filtered.length}</span> of {portfolios.length} portfolios
         </p>
-        {hasFilters && (
-          <button type="button" onClick={() => setF({ ...DEFAULTS, sort: f.sort })} className="text-signal hover:underline">
-            clear filters
+        {filtersOn && (
+          <button type="button" onClick={() => setF({ ...DEFAULTS, sort: f.sort })} className="inline-flex items-center gap-1 font-medium text-ink transition-colors duration-hover hover:text-accent">
+            <Icon name="x" size={14} />
+            Clear filters
           </button>
         )}
       </div>
 
       {filtered.length === 0 ? (
-        <div className="mt-16 text-center">
-          <p className="font-mono text-sm text-ink-soft">no portfolios match — try a different search or tag.</p>
+        <div className="py-24 text-center">
+          <p className="font-display text-h2 text-ink">Nothing in the drawer.</p>
+          <p className="mt-2 text-small text-ink-soft">No portfolio matches those filters. Try another word or tag.</p>
+          <button type="button" onClick={() => setF(DEFAULTS)} className="btn-secondary mt-6">
+            Clear filters
+          </button>
         </div>
       ) : (
-        <div className="mt-8 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((p) => (
-            <PortfolioCard key={p.slug} portfolio={p} />
+        <ul className="mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          {filtered.map((p, i) => (
+            <li key={p.slug}>
+              <PortfolioCard portfolio={p} eager={i < 3} />
+            </li>
           ))}
-        </div>
+        </ul>
       )}
     </div>
   );

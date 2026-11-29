@@ -1,25 +1,26 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Icon, { type IconName } from "@/components/Icon";
 
-const DEVICES = [
-  { id: "desktop", label: "desktop", width: 1280 },
-  { id: "tablet", label: "tablet", width: 820 },
-  { id: "mobile", label: "mobile", width: 390 },
-] as const;
+const DEVICES: { id: string; label: string; icon: IconName; width: number }[] = [
+  { id: "desktop", label: "Desktop", icon: "desktop", width: 1280 },
+  { id: "tablet", label: "Tablet", icon: "tablet", width: 820 },
+  { id: "mobile", label: "Phone", icon: "phone", width: 390 },
+];
+const HEIGHT = 680;
 
 /**
- * Live, sandboxed preview of a portfolio with a device-width switcher.
- * The iframe never gets `allow-same-origin`, so contributor scripts run in an
- * opaque origin and can't touch the gallery page, its storage or cookies.
+ * Live, sandboxed preview with a device-width switcher. The iframe never
+ * gets `allow-same-origin`, so contributor scripts run in an opaque origin and
+ * can't reach the gallery page, its storage or cookies.
  */
 export default function PreviewFrame({ src, title }: { src: string; title: string }) {
-  const [device, setDevice] = useState<(typeof DEVICES)[number]["id"]>("desktop");
-  const [key, setKey] = useState(0);
+  const [device, setDevice] = useState("desktop");
+  const [reloadKey, setReloadKey] = useState(0);
   const [scale, setScale] = useState(1);
   const wrap = useRef<HTMLDivElement>(null);
   const width = DEVICES.find((d) => d.id === device)!.width;
-  const height = 640;
 
   useEffect(() => {
     const el = wrap.current;
@@ -32,56 +33,45 @@ export default function PreviewFrame({ src, title }: { src: string; title: strin
   }, [width]);
 
   return (
-    <div className="overflow-hidden rounded-lg border border-line bg-card">
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-3 py-2">
-        <div className="flex items-center gap-1.5" aria-hidden="true">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#E06C5B]" />
-          <span className="h-2.5 w-2.5 rounded-full bg-[#E3B341]" />
-          <span className="h-2.5 w-2.5 rounded-full bg-[#5FB760]" />
-        </div>
-        <div className="flex items-center gap-1" role="group" aria-label="Preview width">
+    <div className="overflow-hidden rounded-lg border border-line bg-card shadow-frame">
+      <div className="flex h-12 items-center justify-between gap-2 border-b border-line px-2">
+        <div className="flex items-center rounded-md bg-sunk p-0.5" role="group" aria-label="Preview width">
           {DEVICES.map((d) => (
             <button
               key={d.id}
               type="button"
               onClick={() => setDevice(d.id)}
               aria-pressed={device === d.id}
-              className={`rounded px-2 py-0.5 font-mono text-[11px] transition-colors ${
-                device === d.id ? "bg-ink text-paper" : "text-ink-soft hover:text-ink"
+              aria-label={d.label}
+              title={d.label}
+              className={`inline-flex h-8 w-9 items-center justify-center rounded-[6px] transition-[background-color,color,box-shadow] duration-state ease-out ${
+                device === d.id ? "bg-card text-ink shadow-[0_1px_2px_rgb(var(--c-ink)/0.12)]" : "text-ink-soft hover:text-ink"
               }`}
             >
-              {d.label}
+              <Icon name={d.icon} size={16} />
             </button>
           ))}
-          <span className="mx-1 h-4 w-px bg-line" aria-hidden="true" />
-          <button
-            type="button"
-            onClick={() => setKey((k) => k + 1)}
-            className="rounded px-2 py-0.5 font-mono text-[11px] text-ink-soft hover:text-ink"
-            title="Reload preview"
-          >
-            ↻ reload
+        </div>
+        <span className="hidden font-mono text-micro text-ink-soft sm:block">{width}px</span>
+        <div className="flex items-center">
+          <button type="button" onClick={() => setReloadKey((k) => k + 1)} className="icon-btn !h-9 !w-9" aria-label="Reload preview" title="Reload">
+            <Icon name="refresh" size={16} />
           </button>
-          <a
-            href={src}
-            target="_blank"
-            rel="noopener"
-            className="rounded px-2 py-0.5 font-mono text-[11px] text-ink-soft hover:text-ink"
-          >
-            ⤢ full page
+          <a href={src} target="_blank" rel="noopener" className="icon-btn !h-9 !w-9" aria-label="Open the full page in a new tab" title="Full page">
+            <Icon name="expand" size={16} />
           </a>
         </div>
       </div>
-      <div ref={wrap} className="flex justify-center bg-paper" style={{ height: height * scale }}>
+      <div ref={wrap} className="flex justify-center bg-sunk" style={{ height: HEIGHT * scale }}>
         <iframe
-          key={key}
+          key={reloadKey}
           src={src}
           title={title}
           sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox allow-forms"
           referrerPolicy="no-referrer"
           loading="lazy"
-          className="origin-top bg-white"
-          style={{ width, height, transform: `scale(${scale})`, flex: "none" }}
+          className="origin-top bg-white transition-[width] duration-state ease-out"
+          style={{ width, height: HEIGHT, transform: `scale(${scale})`, flex: "none" }}
         />
       </div>
     </div>

@@ -128,6 +128,41 @@ test("external requires an https demo_url", () => {
   assert.match(r.out, /https/);
 });
 
+test("link-only: external with just portfolio.json passes (no tech, no screenshot)", () => {
+  const root = makeRepo({
+    "janedoe-site": {
+      "portfolio.json": JSON.stringify({
+        name: "Jane",
+        title: "Jane's site",
+        slug: "janedoe-site",
+        type: "external",
+        description: "My site.",
+        github: "https://github.com/janedoe",
+        demo_url: "https://janedoe.dev",
+      }),
+    },
+  });
+  const r = run(root, ["--all"]);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /generated title card/);
+});
+
+test("non-external still requires tech and screenshot", () => {
+  const root = makeRepo({
+    "janedoe-x": {
+      "portfolio.json": JSON.stringify({
+        name: "J", title: "T", slug: "janedoe-x", type: "static", description: "d",
+        github: "https://github.com/janedoe",
+      }),
+      "index.html": "<meta name=viewport>",
+    },
+  });
+  const r = run(root, ["--all"]);
+  assert.equal(r.code, 1);
+  assert.match(r.out, /missing required field `tech`/);
+  assert.match(r.out, /missing required field `screenshot`/);
+});
+
 test("blocked file types and symlinks fail", () => {
   const files = goodStatic("janedoe-bad");
   files["tool.exe"] = "MZ";

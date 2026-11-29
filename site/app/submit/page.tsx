@@ -1,12 +1,15 @@
-import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import CodeBlock from "@/components/CodeBlock";
+import Icon from "@/components/Icon";
+import LinkForm from "@/components/LinkForm";
 import { COLLECTIONS_DIR, REPO_NAME, REPO_URL, newIssueUrl } from "@/lib/config";
 
 export const metadata = {
   title: "Add your portfolio",
-  description: "Two ways to contribute: a pull request, or a no-git issue form.",
+  description: "Add your portfolio to The Folio Club: just a link, your code, or a ZIP through a form.",
 };
+
+const linkIssueUrl = `${REPO_URL}/issues/new?template=add-link.yml`;
 
 const schema = `{
   "name": "Jane Doe",
@@ -23,124 +26,152 @@ const schema = `{
   "license": "MIT"
 }`;
 
-const checks = [
-  "Your PR only changes files inside one Collections/<folder>/",
-  "New folders start with your GitHub username (janedoe-…)",
-  "Only the owner can edit or delete an existing folder",
-  "portfolio.json is valid, complete, and slug = folder name",
-  "Screenshot exists; index.html exists for static / dist/ for prebuilt",
+const CHECKS = [
+  "The pull request changes only one folder in Collections/",
+  "A new folder starts with your GitHub username",
+  "Only the owner can edit or delete a folder",
+  "portfolio.json is valid, and its slug matches the folder name",
+  "Code entries include a screenshot and an index.html (or dist/)",
   "No node_modules, symlinks, executables or .env files",
-  "Each file < 5 MB, whole folder < 15 MB",
+  "Each file is under 5 MB; the folder is under 15 MB",
 ];
 
-export default function SubmitPage() {
-  const clone = `git clone ${REPO_URL}.git\ncd ${REPO_NAME}\nnpm run new          # interactive: creates ${COLLECTIONS_DIR}/<you>-<name>/\nnpm run validate     # same checks CI runs\nnpm run dev          # preview it in the gallery at localhost:3000`;
+const TYPES = [
+  { type: "external", label: "Just a link", body: "Only portfolio.json with your demo_url. A screenshot is optional." },
+  { type: "static", label: "Your code", body: "HTML, CSS and JavaScript with no build step. Runs live in the gallery." },
+  { type: "prebuilt", label: "Your build", body: "Your framework's build output in dist/, plus your source in source/ if you like." },
+];
+
+function SectionHead({ id, title, children }: { id: string; title: React.ReactNode; children: React.ReactNode }) {
   return (
-    <div className="mx-auto max-w-content px-4 py-12 sm:px-6">
-      <Breadcrumb trail={[{ label: "thefolioclub", href: "/" }, { label: "submit" }]} />
-      <h1 className="mt-3 font-display text-3xl font-medium tracking-tight text-ink">Add your portfolio</h1>
-      <p className="mt-2 max-w-lg text-sm leading-relaxed text-ink-soft">
-        Two ways in. Both end as a pull request that a bot validates and a maintainer merges. You only ever touch
-        your own folder, so your PR can&apos;t conflict with anybody else&apos;s.
+    <div id={id} className="scroll-mt-24">
+      <h2 className="font-display text-h1 text-ink">{title}</h2>
+      <p className="mt-4 max-w-prose text-ink-soft">{children}</p>
+    </div>
+  );
+}
+
+export default function SubmitPage() {
+  const terminal = `git clone ${REPO_URL}.git\ncd ${REPO_NAME}\nnpm run new        # creates ${COLLECTIONS_DIR}/<you>-<name>/\nnpm run validate   # the same checks the bot runs\nnpm run dev        # preview it at localhost:3000`;
+
+  return (
+    <div className="mx-auto max-w-content px-4 pb-24 pt-10 sm:px-8">
+      <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "submit" }]} />
+      <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
+        <h1 className="font-display text-display font-normal text-ink">
+          Add your <em className="font-normal">portfolio</em>
+        </h1>
+        <nav aria-label="On this page" className="flex flex-wrap gap-2 lg:pb-3">
+          <a href="#link" className="btn-secondary btn-sm">Just a link</a>
+          <a href="#code" className="btn-secondary btn-sm">Your code</a>
+          <a href="#form" className="btn-secondary btn-sm">No git</a>
+        </nav>
+      </div>
+      <p className="mt-6 max-w-prose text-[1.125rem] leading-relaxed text-ink-soft">
+        Each entry is one folder named after you, so your pull request never conflicts with anyone else&apos;s. Share
+        your whole code base, or just the address of your site.
       </p>
 
-      <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-6">
-        <div className="folder-tab rounded-lg border border-line bg-card p-6">
-          <p className="font-mono text-xs text-amber">path a · recommended</p>
-          <h2 className="mt-1 font-display text-lg font-medium text-ink">Pull request</h2>
-          <p className="mt-1 text-sm text-ink-soft">For anyone comfortable with git.</p>
-          <ol className="mt-5 space-y-3 text-sm text-ink">
-            <li>
-              <span className="font-mono text-amber">1.</span>{" "}
-              <a href={`${REPO_URL}/fork`} target="_blank" rel="noopener noreferrer" className="text-signal hover:underline">
-                Fork the repo
-              </a>{" "}
-              and clone your fork.
-            </li>
-            <li>
-              <span className="font-mono text-amber">2.</span> Run <code className="chip">npm run new</code> — or copy{" "}
-              <code className="chip">{COLLECTIONS_DIR}/_template/</code> to{" "}
-              <code className="chip">{COLLECTIONS_DIR}/&lt;username&gt;-&lt;name&gt;/</code>.
-            </li>
-            <li>
-              <span className="font-mono text-amber">3.</span> Add your files, a <code className="chip">preview.png</code>, and
-              fill in <code className="chip">portfolio.json</code>.
-            </li>
-            <li>
-              <span className="font-mono text-amber">4.</span> Open a PR. The validator comments within a minute.
-            </li>
-          </ol>
-          <div className="mt-5">
-            <CodeBlock label="terminal" copy={clone}>
-              {clone}
-            </CodeBlock>
-          </div>
+      {/* 1. Link only */}
+      <section className="mt-20 border-t border-line pt-14">
+        <SectionHead id="link" title={<>Just a link <em className="font-normal text-ink-soft">· 1 minute</em></>}>
+          You don&apos;t have to share your code. Fill this in and GitHub opens a one-file pull request for you, with no
+          cloning and no setup. You get an index card in the gallery that links to your site.
+        </SectionHead>
+        <div className="mt-10">
+          <LinkForm />
         </div>
-
-        <div className="folder-tab rounded-lg border border-line bg-card p-6">
-          <p className="font-mono text-xs text-amber">path b · no git</p>
-          <h2 className="mt-1 font-display text-lg font-medium text-ink">Issue form</h2>
-          <p className="mt-1 text-sm text-ink-soft">Fill in a form, attach a ZIP. We do the rest.</p>
-          <ol className="mt-5 space-y-3 text-sm text-ink">
-            <li><span className="font-mono text-amber">1.</span> Open the <span className="font-mono text-xs">Portfolio submission</span> issue form.</li>
-            <li><span className="font-mono text-amber">2.</span> Fill in name, tech, description and links.</li>
-            <li><span className="font-mono text-amber">3.</span> Drag your zipped site (and screenshot) into the form.</li>
-            <li><span className="font-mono text-amber">4.</span> A maintainer approves it and a bot opens the PR for you.</li>
-          </ol>
-          <a href={newIssueUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-6">
-            Open the issue form ↗
+        <p className="mt-8 text-small text-ink-soft">
+          Rather not use GitHub&apos;s editor?{" "}
+          <a href={linkIssueUrl} target="_blank" rel="noopener noreferrer" className="link text-ink">
+            Send the link through an issue form
           </a>
-        </div>
-      </div>
+          . Once a maintainer approves it, a bot takes a screenshot of your site and opens the pull request.
+        </p>
+      </section>
 
-      <div className="mt-14 grid gap-8 lg:grid-cols-[1.2fr_1fr]">
-        <div>
-          <h2 className="font-display text-lg font-medium text-ink">portfolio.json</h2>
-          <p className="mt-1.5 max-w-lg text-sm text-ink-soft">
-            Every folder has one. <code className="chip">type</code> decides how it&apos;s shown.
-          </p>
-          <div className="mt-4">
-            <CodeBlock label="portfolio.json" copy={schema}>
-              {schema}
-            </CodeBlock>
-          </div>
-        </div>
-        <div>
-          <h2 className="font-display text-lg font-medium text-ink">What the bot checks</h2>
-          <ul className="mt-4 space-y-2 text-sm text-ink-soft">
-            {checks.map((c) => (
-              <li key={c} className="flex gap-2">
-                <span className="text-amber">✓</span>
-                <span>{c}</span>
+      {/* 2. Code via PR */}
+      <section className="mt-20 border-t border-line pt-14">
+        <SectionHead id="code" title={<>Your code <em className="font-normal text-ink-soft">· 5 minutes</em></>}>
+          Share the source so people can try it live and download it. Fork the repo, add your folder, and open a pull
+          request. A bot comments within a minute with anything to fix.
+        </SectionHead>
+        <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+          <ol className="space-y-5">
+            {[
+              <>
+                <a href={`${REPO_URL}/fork`} target="_blank" rel="noopener noreferrer" className="link text-ink">Fork the repository</a>{" "}
+                and clone your fork.
+              </>,
+              <>
+                Run <code className="chip">npm run new</code>, or copy <code className="chip">{COLLECTIONS_DIR}/_template/</code> to{" "}
+                <code className="chip">{COLLECTIONS_DIR}/&lt;username&gt;-&lt;name&gt;/</code>.
+              </>,
+              <>Put your site in the folder, add a 1200×750 <code className="chip">preview.png</code>, and fill in <code className="chip">portfolio.json</code>.</>,
+              <>Commit only your folder and open a pull request.</>,
+            ].map((step, i) => (
+              <li key={i} className="grid grid-cols-[2rem_1fr] gap-3 text-ink">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full border border-line font-mono text-micro text-ink-soft">{i + 1}</span>
+                <span className="pt-0.5 leading-relaxed">{step}</span>
               </li>
             ))}
-          </ul>
-          <div className="mt-6 grid gap-3">
-            {[
-              { type: "static", body: "Plain HTML/CSS/JS, no build step. Runs live in the gallery. Easiest." },
-              { type: "prebuilt", body: "React/Vue/Svelte/etc. Commit your build output to dist/, source optionally to source/." },
-              { type: "external", body: "Already hosted? Submit metadata + screenshot and link out via demo_url." },
-            ].map((t) => (
-              <div key={t.type} className="rounded-lg border border-line bg-card p-3">
-                <p className="font-mono text-sm text-amber">{t.type}</p>
-                <p className="mt-1 text-xs leading-relaxed text-ink-soft">{t.body}</p>
-              </div>
-            ))}
+          </ol>
+          <CodeBlock label="Terminal" copy={terminal}>
+            {terminal}
+          </CodeBlock>
+        </div>
+      </section>
+
+      {/* 3. Issue form with ZIP */}
+      <section className="mt-20 border-t border-line pt-14">
+        <SectionHead id="form" title={<>Code, but no git</>}>
+          Fill in a form and attach a ZIP of your site. A maintainer approves it, and a bot builds your folder and opens
+          the pull request in your name.
+        </SectionHead>
+        <a href={newIssueUrl} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8 !h-11 !px-5">
+          Open the submission form
+          <Icon name="arrow-up-right" size={16} />
+        </a>
+      </section>
+
+      {/* Reference */}
+      <section className="mt-20 border-t border-line pt-14">
+        <SectionHead id="reference" title="The rules">
+          Every folder has a <code className="chip">portfolio.json</code>, and its <code className="chip">type</code> decides how
+          the folder is shown. The bot checks the rest.
+        </SectionHead>
+        <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
+          <CodeBlock label="portfolio.json" copy={schema}>
+            {schema}
+          </CodeBlock>
+          <div>
+            <dl className="divide-y divide-line border-y border-line">
+              {TYPES.map((t) => (
+                <div key={t.type} className="grid grid-cols-[6.5rem_1fr] gap-3 py-4">
+                  <dt className="font-mono text-micro text-ink">&quot;{t.type}&quot;</dt>
+                  <dd>
+                    <span className="text-small font-medium text-ink">{t.label}.</span>{" "}
+                    <span className="text-small text-ink-soft">{t.body}</span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <h3 className="mt-10 text-title font-medium text-ink">What the bot checks</h3>
+            <ul className="mt-4 space-y-2.5">
+              {CHECKS.map((c) => (
+                <li key={c} className="flex gap-2.5 text-small text-ink-soft">
+                  <Icon name="check" size={16} className="mt-0.5 text-accent" />
+                  {c}
+                </li>
+              ))}
+            </ul>
+            <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer" className="link mt-8 inline-flex items-center gap-1 text-small text-ink">
+              Read the full contributing guide
+              <Icon name="arrow-up-right" size={14} />
+            </a>
           </div>
         </div>
-      </div>
-
-      <p className="mt-10 text-sm text-ink-soft">
-        Full rules and the reasoning behind them:{" "}
-        <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer" className="text-signal hover:underline">
-          CONTRIBUTING.md
-        </a>
-        . Want to see a finished submission first?{" "}
-        <Link href="/gallery/" className="text-signal hover:underline">
-          Browse the gallery
-        </Link>
-        .
-      </p>
+      </section>
     </div>
   );
 }

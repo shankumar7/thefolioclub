@@ -31,7 +31,9 @@ jobs:
                 "",
                 "A maintainer will look over the form. Once they add the `approved-submission` label, a bot builds your folder and opens a pull request automatically — you don't need to do anything else.",
                 "",
-                "Tip: make sure you attached a **.zip** of your site (for static/prebuilt) and a **screenshot**.",
+                labels.includes("link-only")
+                  ? "Once it's approved, the bot also takes a screenshot of your site for the card."
+                  : "Tip: make sure you attached a **.zip** of your site (for static/prebuilt) and a **screenshot**.",
               ].join("\n");
             } else if (context.payload.pull_request && firstTime) {
               body = [

@@ -1,0 +1,34 @@
+/* eslint-disable @next/next/no-img-element -- static export: plain <img> with explicit size and lazy loading */
+import LinkPoster from "@/components/LinkPoster";
+import { asset } from "@/lib/config";
+import type { Portfolio } from "@/lib/types";
+
+/** Screenshot if there is one, otherwise the generated index card. */
+export default function PortfolioVisual({
+  portfolio,
+  eager = false,
+  size = "card",
+  zoomOnHover = false,
+}: {
+  portfolio: Portfolio;
+  eager?: boolean;
+  size?: "card" | "large";
+  zoomOnHover?: boolean;
+}) {
+  if (!portfolio.screenshotUrl) {
+    return <LinkPoster host={portfolio.host} name={portfolio.name} accession={portfolio.accession} size={size} />;
+  }
+  return (
+    <img
+      src={asset(portfolio.screenshotUrl)}
+      alt=""
+      width={1200}
+      height={750}
+      loading={eager ? "eager" : "lazy"}
+      decoding="async"
+      className={`h-full w-full object-cover object-top ${
+        zoomOnHover ? "transition-transform duration-500 ease-out group-hover:scale-[1.025]" : ""
+      }`}
+    />
+  );
+}

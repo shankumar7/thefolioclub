@@ -34,9 +34,10 @@ else's.**
 | 📦 **One-click ZIP downloads** | Every portfolio is packaged as a ZIP on each deploy. The detail page also gives a `degit` command and shows the file tree. |
 | 🔍 **Search & filter** | Search by name, tech or tag; filter by type and technology; sort; or hit 🎲 *surprise me*. Filters live in the URL, so they're shareable. |
 | 🤖 **Automated review** | A bot validates every PR (structure, size, scope, ownership) and posts one sticky comment with the result. |
-| 📝 **No-git submissions** | Fill in an issue form and drop in a ZIP. After a maintainer approves it, a bot opens the PR for you. |
+| 🔗 **Link-only entries** | Don't want to share your code? One `portfolio.json` with your URL gets you a card. The site has a form that opens a pre-filled pull request for you. |
+| 📝 **No-git submissions** | Fill in an issue form, with a ZIP or just a link. After a maintainer approves it, a bot (which also screenshots link-only sites) opens the PR for you. |
 | 🔐 **Safe by design** | CI never runs `npm install` or any contributor code. Symlinks, executables, `.env` files and `node_modules` are rejected. |
-| 🌗 **Dark mode, mobile-friendly, accessible** | The gallery site follows your system theme, has a toggle, and works on a phone. |
+| 🌗 **Designed, not templated** | An editorial "card catalogue" design system ([docs/DESIGN.md](docs/DESIGN.md)) with light and dark themes, restrained motion that respects reduced-motion, and accessible contrast. |
 
 ## 🚀 Add your portfolio in 2 minutes
 
@@ -55,7 +56,21 @@ npm run validate   -- Collections/<you>-<name>
 # 4. Commit only your folder and open a pull request
 ```
 
-Not a git person? **[Open the submission form →](https://github.com/shankumar7/thefolioclub/issues/new?template=portfolio-submission.yml)**
+### Don't want to share your code? Just add your link.
+
+A portfolio can be **link only**: a folder with a single `portfolio.json`
+that points at your live site. No code and no screenshot are needed. You get an
+index card in the gallery, and a real screenshot if you add one or submit
+through the form. Three ways to do it:
+
+1. **[The form on the website](https://shankumar7.github.io/thefolioclub/submit/#link)**
+   builds the file and opens GitHub's editor with it filled in. GitHub forks
+   the repo for you, so it takes about a minute.
+2. **[The "Add just my portfolio link" issue form](https://github.com/shankumar7/thefolioclub/issues/new?template=add-link.yml)**:
+   once a maintainer approves it, a bot screenshots your site and opens the PR.
+3. `npm run new` and choose `external`.
+
+Have code but no git? **[Use the ZIP submission form →](https://github.com/shankumar7/thefolioclub/issues/new?template=portfolio-submission.yml)**
 
 Full rules, the `portfolio.json` schema, and the three submission types
 (`static`, `prebuilt`, `external`) are in **[CONTRIBUTING.md](CONTRIBUTING.md)**.
@@ -102,7 +117,7 @@ thefolioclub/
 ├── scripts/                      ← zero-dependency Node tooling
 │   ├── validate.mjs              ← the PR checker (also `npm run validate`)
 │   ├── new-portfolio.mjs         ← `npm run new` scaffolder
-│   ├── screenshot.mjs            ← `npm run screenshot` (optional, needs Playwright)
+│   ├── screenshot.mjs            ← `npm run screenshot` (a folder, or `--url` for link-only sites)
 │   ├── issue-to-portfolio.mjs    ← turns an issue form into a folder
 │   ├── lib/                      ← shared rules + a tiny ZIP writer
 │   └── test/                     ← `npm test` (node:test, no deps)
@@ -123,7 +138,7 @@ thefolioclub/
 | [`validate-portfolio.yml`](.github/workflows/validate-portfolio.yml) | PR touching `Collections/**` | Runs the validator with scope and ownership checks, posts or updates a sticky comment, and labels the PR (`new-portfolio` / `portfolio-update`, `ready-for-review` / `needs-changes`). |
 | [`ci.yml`](.github/workflows/ci.yml) | Every PR and push to `main` | Runs the unit tests, validates all portfolios, lints the site, and does a full site build. |
 | [`deploy-site.yml`](.github/workflows/deploy-site.yml) | Push to `main` | Builds the gallery (previews, ZIPs, JSON API) and deploys it to GitHub Pages. |
-| [`issue-to-pr.yml`](.github/workflows/issue-to-pr.yml) | Maintainer adds the `approved-submission` label | Builds a folder from the issue form and the attached ZIP, validates it, opens a PR, and replies on the issue. |
+| [`issue-to-pr.yml`](.github/workflows/issue-to-pr.yml) | Maintainer adds the `approved-submission` label | Builds a folder from either issue form (ZIP or link only). For link-only entries, a separate read-only job screenshots the site first. Then it validates the folder, opens a PR, and replies on the issue. |
 | [`community.yml`](.github/workflows/community.yml) | New issue or PR | Welcomes first-time contributors and explains the next step for form submissions. |
 
 Dependabot keeps the site's npm packages and the actions up to date (monthly, grouped).

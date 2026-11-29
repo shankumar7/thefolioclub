@@ -1,16 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import Icon from "@/components/Icon";
 
-export default function CopyButton({
-  text,
-  label = "copy",
-  variant = "light",
-}: {
-  text: string;
-  label?: string;
-  variant?: "light" | "dark";
-}) {
+export default function CopyButton({ text, label = "Copy", tone = "light" }: { text: string; label?: string; tone?: "light" | "dark" }) {
   const [copied, setCopied] = useState(false);
 
   async function copy() {
@@ -25,22 +18,20 @@ export default function CopyButton({
       ta.remove();
     }
     setCopied(true);
-    setTimeout(() => setCopied(false), 1600);
+    window.setTimeout(() => setCopied(false), 1600);
   }
 
-  const styles =
-    variant === "dark"
-      ? "border-white/15 text-terminal-dim hover:text-terminal-text"
-      : "border-line bg-card text-ink-soft hover:border-amber hover:text-ink";
+  const toneClass =
+    tone === "dark" ? "text-terminal-dim hover:bg-white/10 hover:text-terminal-text" : "text-ink-soft hover:bg-sunk hover:text-ink";
 
   return (
     <button
       type="button"
       onClick={copy}
-      className={`rounded border px-2 py-0.5 font-mono text-[11px] transition-colors ${styles}`}
-      aria-live="polite"
+      className={`inline-flex h-7 items-center gap-1.5 rounded-sm px-2 text-micro font-medium transition-[background-color,color,transform] duration-hover ease-out active:scale-[0.95] ${toneClass}`}
     >
-      {copied ? "copied ✓" : label}
+      <Icon name={copied ? "check" : "copy"} size={13} />
+      <span aria-live="polite">{copied ? "Copied" : label}</span>
     </button>
   );
 }
