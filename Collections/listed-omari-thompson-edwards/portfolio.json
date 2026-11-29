@@ -1,0 +1,17 @@
+{
+  "name": "Omari Thompson-Edwards",
+  "title": "Omari Thompson-Edwards's portfolio",
+  "slug": "listed-omari-thompson-edwards",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://omarileon.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Opeyemi Obembe",
+  "title": "Opeyemi Obembe's portfolio",
+  "slug": "listed-opeyemi-obembe",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://obem.be/opeyemi",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

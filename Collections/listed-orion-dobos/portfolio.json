@@ -1,0 +1,17 @@
+{
+  "name": "Orion Dobos",
+  "title": "Orion Dobos's portfolio",
+  "slug": "listed-orion-dobos",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://oriondobos.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

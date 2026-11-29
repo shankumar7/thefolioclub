@@ -1,0 +1,17 @@
+{
+  "name": "Owono2001",
+  "title": "Owono2001's portfolio",
+  "slug": "listed-owono2001",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://myportfolio-b-type.onrender.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

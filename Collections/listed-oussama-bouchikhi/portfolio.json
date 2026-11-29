@@ -1,0 +1,17 @@
+{
+  "name": "Oussama Bouchikhi",
+  "title": "Oussama Bouchikhi's portfolio",
+  "slug": "listed-oussama-bouchikhi",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://oussamabouchikhi.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Osama Islam",
+  "title": "Osama Islam's portfolio",
+  "slug": "listed-osama-islam",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://osamaislam.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

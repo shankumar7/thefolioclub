@@ -1,0 +1,17 @@
+{
+  "name": "Olle Andreasson",
+  "title": "Olle Andreasson, Staff Engineer",
+  "slug": "listed-olle-andreasson",
+  "type": "external",
+  "category": "developer",
+  "description": "Staff Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://oted.online/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

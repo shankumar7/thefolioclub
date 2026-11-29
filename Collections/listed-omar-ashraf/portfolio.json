@@ -1,0 +1,17 @@
+{
+  "name": "Omar Ashraf",
+  "title": "Omar Ashraf, Frontend Developer",
+  "slug": "listed-omar-ashraf",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfollio-five-nu.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
