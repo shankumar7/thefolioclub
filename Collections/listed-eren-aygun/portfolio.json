@@ -1,0 +1,17 @@
+{
+  "name": "Eren Aygün",
+  "title": "Eren Aygün, Frontend Developer",
+  "slug": "listed-eren-aygun",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.erenaygun.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

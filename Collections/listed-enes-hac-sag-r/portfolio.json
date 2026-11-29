@@ -1,0 +1,17 @@
+{
+  "name": "Enes Hacısağır",
+  "title": "Enes Hacısağır's portfolio",
+  "slug": "listed-enes-hac-sag-r",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://enesehs.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

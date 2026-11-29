@@ -1,0 +1,17 @@
+{
+  "name": "Ekaterine Mitagvaria",
+  "title": "Ekaterine Mitagvaria's portfolio",
+  "slug": "listed-ekaterine-mitagvaria",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ekaterine-mitagvaria.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

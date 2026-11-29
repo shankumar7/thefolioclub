@@ -1,0 +1,17 @@
+{
+  "name": "Elio Jordan Lopes",
+  "title": "Elio Jordan Lopes's portfolio",
+  "slug": "listed-elio-jordan-lopes",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://developer.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

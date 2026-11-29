@@ -1,0 +1,17 @@
+{
+  "name": "Elliot Négrel-Jerzy",
+  "title": "Elliot Négrel-Jerzy's portfolio",
+  "slug": "listed-elliot-negrel-jerzy",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://bsodium.fr/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

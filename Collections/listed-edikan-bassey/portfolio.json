@@ -1,0 +1,17 @@
+{
+  "name": "Edikan Bassey",
+  "title": "Edikan Bassey, Full Stack Developer",
+  "slug": "listed-edikan-bassey",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://edikan-bassey.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

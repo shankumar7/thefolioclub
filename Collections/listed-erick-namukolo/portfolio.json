@@ -1,0 +1,17 @@
+{
+  "name": "Erick Namukolo",
+  "title": "Erick Namukolo's portfolio",
+  "slug": "listed-erick-namukolo",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.ericknamukolo.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

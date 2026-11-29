@@ -1,0 +1,17 @@
+{
+  "name": "Emir Bolat",
+  "title": "Emir Bolat's portfolio",
+  "slug": "listed-emir-bolat",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://spee.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

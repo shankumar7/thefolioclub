@@ -1,0 +1,17 @@
+{
+  "name": "Eric Zhu",
+  "title": "Eric Zhu's portfolio",
+  "slug": "listed-eric-zhu",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://eric4048.framer.website/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

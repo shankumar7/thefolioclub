@@ -1,0 +1,17 @@
+{
+  "name": "Elon Feng",
+  "title": "Elon Feng, AI Engineer",
+  "slug": "listed-elon-feng",
+  "type": "external",
+  "category": "developer",
+  "description": "AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dinq.me/elonfeng",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

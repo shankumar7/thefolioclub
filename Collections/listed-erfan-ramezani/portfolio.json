@@ -1,0 +1,17 @@
+{
+  "name": "Erfan Ramezani",
+  "title": "Erfan Ramezani, Llm And Agentic Ai Engineer",
+  "slug": "listed-erfan-ramezani",
+  "type": "external",
+  "category": "developer",
+  "description": "Llm And Agentic Ai Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://erfan-ramezani.ir/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

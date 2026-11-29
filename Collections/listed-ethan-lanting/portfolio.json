@@ -1,0 +1,17 @@
+{
+  "name": "Ethan Lanting",
+  "title": "Ethan Lanting, Developer, Designer, And Creator",
+  "slug": "listed-ethan-lanting",
+  "type": "external",
+  "category": "developer",
+  "description": "Developer, Designer, And Creator. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ethanlanting.dev/#home",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

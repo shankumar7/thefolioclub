@@ -1,0 +1,17 @@
+{
+  "name": "Elmo Nickol",
+  "title": "Elmo Nickol's portfolio",
+  "slug": "listed-elmo-nickol",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://elmonickcool.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
