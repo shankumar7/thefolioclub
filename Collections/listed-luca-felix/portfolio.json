@@ -1,0 +1,17 @@
+{
+  "name": "Luca Félix",
+  "title": "Luca Félix, Design System Engineer | Digital Product Designer & Develope",
+  "slug": "listed-luca-felix",
+  "type": "external",
+  "category": "developer",
+  "description": "Design System Engineer | Digital Product Designer & Develope. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://luca-felix.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

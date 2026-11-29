@@ -1,0 +1,17 @@
+{
+  "name": "Lakshya Jain",
+  "title": "Lakshya Jain, For Any Developer | Has Multiple Templates | Semi - Automate",
+  "slug": "listed-lakshya-jain",
+  "type": "external",
+  "category": "developer",
+  "description": "For Any Developer | Has Multiple Templates | Semi - Automate. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://port-folio-nine-lemon-27.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

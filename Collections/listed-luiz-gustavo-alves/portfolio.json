@@ -1,0 +1,17 @@
+{
+  "name": "Luiz Gustavo Alves",
+  "title": "Luiz Gustavo Alves, Full Stack Developer",
+  "slug": "listed-luiz-gustavo-alves",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.luizgustavoalves.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

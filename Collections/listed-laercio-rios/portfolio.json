@@ -1,0 +1,17 @@
+{
+  "name": "Laercio Rios",
+  "title": "Laercio Rios, Full Stack Developer | Software Engineer",
+  "slug": "listed-laercio-rios",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://laerciorios.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

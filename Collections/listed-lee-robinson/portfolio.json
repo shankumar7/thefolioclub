@@ -1,0 +1,17 @@
+{
+  "name": "Lee Robinson",
+  "title": "Lee Robinson's portfolio",
+  "slug": "listed-lee-robinson",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://leerob.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

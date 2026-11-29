@@ -1,0 +1,17 @@
+{
+  "name": "Luís Oliveira",
+  "title": "Luís Oliveira's portfolio",
+  "slug": "listed-luis-oliveira",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://lo-devpage.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Leandro Qazuor Asrilevich",
+  "title": "Leandro Qazuor Asrilevich, Full Stack Developer (Frontend-Focused)",
+  "slug": "listed-leandro-qazuor-asrilevich",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer (Frontend-Focused). A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://qazuor.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Liran Tal",
+  "title": "Liran Tal, Developer Advocate At Snyk, Github Star, Openjs Foundation P",
+  "slug": "listed-liran-tal",
+  "type": "external",
+  "category": "developer",
+  "description": "Developer Advocate At Snyk, Github Star, Openjs Foundation P. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://lirantal.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

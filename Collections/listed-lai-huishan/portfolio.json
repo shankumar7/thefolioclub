@@ -1,0 +1,17 @@
+{
+  "name": "Lai Huishan",
+  "title": "Lai Huishan, Full Stack Developer | Master Student",
+  "slug": "listed-lai-huishan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Master Student. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://shan-verse.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

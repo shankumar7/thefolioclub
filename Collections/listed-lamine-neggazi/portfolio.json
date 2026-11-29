@@ -1,0 +1,17 @@
+{
+  "name": "Lamine Neggazi",
+  "title": "Lamine Neggazi, Full Stack Developer | Algiers",
+  "slug": "listed-lamine-neggazi",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Algiers. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://lamine.cc/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

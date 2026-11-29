@@ -1,0 +1,17 @@
+{
+  "name": "Lampard Kipyegon",
+  "title": "Lampard Kipyegon, Data Scientist | AI/ML Engineer | Full Stack Dev | Scikit-le",
+  "slug": "listed-lampard-kipyegon",
+  "type": "external",
+  "category": "developer",
+  "description": "Data Scientist | AI/ML Engineer | Full Stack Dev | Scikit-le. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://lampard.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

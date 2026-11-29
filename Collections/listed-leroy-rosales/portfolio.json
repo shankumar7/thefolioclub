@@ -1,0 +1,17 @@
+{
+  "name": "Leroy Rosales",
+  "title": "Leroy Rosales's portfolio",
+  "slug": "listed-leroy-rosales",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://leroyrosales.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

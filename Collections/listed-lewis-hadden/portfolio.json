@@ -1,0 +1,17 @@
+{
+  "name": "Lewis Hadden",
+  "title": "Lewis Hadden, Senior Full Stack Engineer | React, Typescript, Node",
+  "slug": "listed-lewis-hadden",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Full Stack Engineer | React, Typescript, Node. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio.lewishadden.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
