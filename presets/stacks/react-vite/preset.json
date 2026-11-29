@@ -1,0 +1,1 @@
+{ "name": "Spotlight", "stack": "React", "description": "A React + Vite portfolio: a project list you can filter by technology and expand in place, with about and experience sections.", "tech": ["React", "Vite", "JavaScript"], "tags": ["react", "interactive", "filter"], "styles": ["nocturne", "graphite", "citrus"] }
