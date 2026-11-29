@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import Icon from "@/components/Icon";
 import PortfolioCard from "@/components/PortfolioCard";
-import type { Portfolio } from "@/lib/types";
+import type { PortfolioSummary as Portfolio } from "@/lib/types";
 
 type Sort = "newest" | "updated" | "oldest" | "az";
 type Kind = "all" | "live" | "link";
@@ -21,25 +21,35 @@ const KINDS: { value: Kind; label: string }[] = [
   { value: "link", label: "Link only" },
 ];
 const TAG_LIMIT = 10;
+const PAGE = 24;
+type Made = "all" | "people" | "presets";
+const MADE: { value: Made; label: string }[] = [
+  { value: "all", label: "Everyone" },
+  { value: "people", label: "People" },
+  { value: "presets", label: "Presets" },
+];
 
 interface Filters {
   q: string;
   tag: string | null;
   tech: string | null;
   kind: Kind;
+  made: Made;
   sort: Sort;
 }
-const DEFAULTS: Filters = { q: "", tag: null, tech: null, kind: "all", sort: "newest" };
+const DEFAULTS: Filters = { q: "", tag: null, tech: null, kind: "all", made: "all", sort: "newest" };
 
 function readUrl(): Filters {
   const p = new URLSearchParams(window.location.search);
   const kind = p.get("kind") as Kind;
   const sort = p.get("sort") as Sort;
+  const made = p.get("made") as Made;
   return {
     q: p.get("q") || "",
     tag: p.get("tag"),
     tech: p.get("tech"),
     kind: KINDS.some((k) => k.value === kind) ? kind : "all",
+    made: MADE.some((m) => m.value === made) ? made : "all",
     sort: SORTS.some((s) => s.value === sort) ? sort : "newest",
   };
 }
@@ -50,6 +60,7 @@ function writeUrl(f: Filters) {
   if (f.tag) p.set("tag", f.tag);
   if (f.tech) p.set("tech", f.tech);
   if (f.kind !== "all") p.set("kind", f.kind);
+  if (f.made !== "all") p.set("made", f.made);
   if (f.sort !== "newest") p.set("sort", f.sort);
   const qs = p.toString();
   window.history.replaceState(null, "", `${window.location.pathname}${qs ? `?${qs}` : ""}`);
@@ -68,6 +79,7 @@ export default function GalleryGrid({
   const [f, setF] = useState<Filters>(DEFAULTS);
   const [ready, setReady] = useState(false);
   const [allTagsOpen, setAllTagsOpen] = useState(false);
+  const [shown, setShown] = useState(PAGE);
 
   useEffect(() => {
     setF(readUrl());
@@ -77,7 +89,10 @@ export default function GalleryGrid({
     if (ready) writeUrl(f);
   }, [f, ready]);
 
-  const update = (patch: Partial<Filters>) => setF((prev) => ({ ...prev, ...patch }));
+  const update = (patch: Partial<Filters>) => {
+    setF((prev) => ({ ...prev, ...patch }));
+    setShown(PAGE);
+  };
 
   const filtered = useMemo(() => {
     const words = f.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -87,7 +102,8 @@ export default function GalleryGrid({
         words.every((w) => hay.includes(w)) &&
         (!f.tag || p.tags.includes(f.tag)) &&
         (!f.tech || p.tech.some((t) => t.toLowerCase() === f.tech!.toLowerCase())) &&
-        (f.kind === "all" || (f.kind === "link" ? p.type === "external" : p.type !== "external"))
+        (f.kind === "all" || (f.kind === "link" ? p.type === "external" : p.type !== "external")) &&
+        (f.made === "all" || (f.made === "presets" ? Boolean(p.preset) : !p.preset))
       );
     });
     const by = {
@@ -100,7 +116,8 @@ export default function GalleryGrid({
   }, [portfolios, f]);
 
   const visibleTags = allTagsOpen ? allTags : allTags.filter((t, i) => i < TAG_LIMIT || t.value === f.tag);
-  const filtersOn = Boolean(f.q || f.tag || f.tech || f.kind !== "all");
+  const filtersOn = Boolean(f.q || f.tag || f.tech || f.kind !== "all" || f.made !== "all");
+  const visible = filtered.slice(0, shown);
 
   function surprise() {
     const pool = filtered.length ? filtered : portfolios;
@@ -123,6 +140,21 @@ export default function GalleryGrid({
           />
         </label>
         <div className="flex flex-wrap items-center gap-2">
+          <div className="flex rounded-md bg-sunk p-0.5" role="group" aria-label="Made by">
+            {MADE.map((m) => (
+              <button
+                key={m.value}
+                type="button"
+                onClick={() => update({ made: m.value })}
+                aria-pressed={f.made === m.value}
+                className={`h-9 rounded-[2px] px-3 text-small font-medium transition-[background-color,color,box-shadow] duration-state ease-out ${
+                  f.made === m.value ? "bg-card text-ink shadow-[0_1px_2px_rgb(var(--c-ink)/0.12)]" : "text-ink-soft hover:text-ink"
+                }`}
+              >
+                {m.label}
+              </button>
+            ))}
+          </div>
           <div className="flex rounded-md bg-sunk p-0.5" role="group" aria-label="Kind of portfolio">
             {KINDS.map((k) => (
               <button
@@ -203,7 +235,7 @@ export default function GalleryGrid({
           <span className="font-mono text-ink">{filtered.length}</span> of {portfolios.length} portfolios
         </p>
         {filtersOn && (
-          <button type="button" onClick={() => setF({ ...DEFAULTS, sort: f.sort })} className="inline-flex items-center gap-1 font-medium text-ink transition-colors duration-hover hover:text-accent">
+          <button type="button" onClick={() => { setF({ ...DEFAULTS, sort: f.sort }); setShown(PAGE); }} className="inline-flex items-center gap-1 font-medium text-ink transition-colors duration-hover hover:text-accent">
             <Icon name="x" size={14} />
             Clear filters
           </button>
@@ -214,7 +246,7 @@ export default function GalleryGrid({
         <div className="py-24 text-center">
           <p className="font-display text-h2 text-ink">Nothing in the drawer.</p>
           <p className="mt-2 text-small text-ink-soft">No portfolio matches those filters. Try another word or tag.</p>
-          <button type="button" onClick={() => setF(DEFAULTS)} className="btn-secondary mt-6">
+          <button type="button" onClick={() => { setF(DEFAULTS); setShown(PAGE); }} className="btn-secondary mt-6">
             Clear filters
           </button>
         </div>
@@ -222,13 +254,23 @@ export default function GalleryGrid({
         <>
         <h2 className="sr-only">Results</h2>
         {/* Keyed by the filters so the whole result set settles in once per change. */}
-        <ul key={`${f.q}|${f.tag}|${f.tech}|${f.kind}|${f.sort}`} className={`mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 ${ready ? "results-in" : ""}`}>
-          {filtered.map((p, i) => (
+        <ul key={`${f.q}|${f.tag}|${f.tech}|${f.kind}|${f.made}|${f.sort}`} className={`mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 ${ready ? "results-in" : ""}`}>
+          {visible.map((p, i) => (
             <li key={p.slug}>
               <PortfolioCard portfolio={p} eager={i < 3} />
             </li>
           ))}
         </ul>
+        {filtered.length > shown && (
+          <div className="mt-14 flex flex-col items-center gap-3">
+            <p className="text-small text-ink-soft">
+              Showing <span className="font-mono text-ink">{shown}</span> of {filtered.length}
+            </p>
+            <button type="button" onClick={() => setShown((n) => n + PAGE)} className="btn-secondary !h-11 !px-5">
+              Show {Math.min(PAGE, filtered.length - shown)} more
+            </button>
+          </div>
+        )}
         </>
       )}
     </div>
