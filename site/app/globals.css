@@ -243,7 +243,8 @@ body:has(#home) main {
 }
 
 /* Reduced motion: nothing moves or scales, but colour and opacity feedback stays.
-   Hover/press transforms use Tailwind's motion-safe: variant; the deal is skipped. */
+   Hover/press transforms use Tailwind's motion-safe: variant; the kit skips its own hero
+   entrance and iris under reduced motion. */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
