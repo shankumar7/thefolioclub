@@ -1,0 +1,1 @@
+{ "name": "Ledger", "stack": "Svelte", "description": "A Svelte + Vite portfolio: hover or focus a technology to light up the projects that used it.", "tech": ["Svelte", "Vite", "JavaScript"], "tags": ["svelte", "interactive"], "styles": ["swiss", "forest", "blueprint"] }
