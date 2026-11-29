@@ -1,0 +1,29 @@
+{
+  "name": "Felix Brandauer",
+  "title": "Brutal in Terracotta",
+  "slug": "preset-brutal-terracotta",
+  "type": "static",
+  "category": "developer",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Terracotta style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "warm",
+    "serif",
+    "earthy"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "terracotta",
+    "person": "felix"
+  }
+}

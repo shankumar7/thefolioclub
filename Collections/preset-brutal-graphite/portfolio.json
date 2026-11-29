@@ -1,0 +1,29 @@
+{
+  "name": "Saoirse Kehoe",
+  "title": "Brutal in Graphite",
+  "slug": "preset-brutal-graphite",
+  "type": "static",
+  "category": "designer",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Graphite style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "minimal",
+    "light",
+    "blue"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "graphite",
+    "person": "saoirse"
+  }
+}

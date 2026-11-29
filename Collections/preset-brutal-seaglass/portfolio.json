@@ -1,0 +1,29 @@
+{
+  "name": "Yusra Haddad",
+  "title": "Brutal in Sea glass",
+  "slug": "preset-brutal-seaglass",
+  "type": "static",
+  "category": "developer",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "seaglass",
+    "person": "yusra"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Hiroshi Tanabe",
+  "title": "Brutal in Citrus",
+  "slug": "preset-brutal-citrus",
+  "type": "static",
+  "category": "developer",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Citrus style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "citrus",
+    "person": "hiroshi"
+  }
+}

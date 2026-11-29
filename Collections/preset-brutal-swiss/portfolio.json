@@ -1,0 +1,29 @@
+{
+  "name": "Nalini Rajapaksa",
+  "title": "Brutal in Swiss",
+  "slug": "preset-brutal-swiss",
+  "type": "static",
+  "category": "data",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Swiss style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "swiss",
+    "grid",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "swiss",
+    "person": "nalini"
+  }
+}

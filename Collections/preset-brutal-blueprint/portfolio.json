@@ -1,0 +1,29 @@
+{
+  "name": "Elif Demirci",
+  "title": "Brutal in Blueprint",
+  "slug": "preset-brutal-blueprint",
+  "type": "static",
+  "category": "developer",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Blueprint style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "blueprint",
+    "technical",
+    "monospace"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "blueprint",
+    "person": "elif"
+  }
+}

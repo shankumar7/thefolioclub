@@ -1,0 +1,29 @@
+{
+  "name": "Rafael Montoya",
+  "title": "Brutal in Nocturne",
+  "slug": "preset-brutal-nocturne",
+  "type": "static",
+  "category": "creative",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Nocturne style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "dark-mode",
+    "mint",
+    "developer"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "nocturne",
+    "person": "rafael"
+  }
+}

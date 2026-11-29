@@ -1,0 +1,29 @@
+{
+  "name": "Marguerite Delaunay",
+  "title": "Brutal in Forest",
+  "slug": "preset-brutal-forest",
+  "type": "static",
+  "category": "creative",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Forest style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "green",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "forest",
+    "person": "marguerite"
+  }
+}

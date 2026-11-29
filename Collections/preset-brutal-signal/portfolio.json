@@ -1,0 +1,28 @@
+{
+  "name": "Zainab Olatunji",
+  "title": "Brutal in Signal",
+  "slug": "preset-brutal-signal",
+  "type": "static",
+  "category": "student",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Signal style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "black",
+    "orange"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "signal",
+    "person": "zainab"
+  }
+}

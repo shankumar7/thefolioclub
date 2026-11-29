@@ -1,0 +1,29 @@
+{
+  "name": "Kwame Asante",
+  "title": "Brutal in Rosewood",
+  "slug": "preset-brutal-rosewood",
+  "type": "static",
+  "category": "developer",
+  "description": "A neo-brutalist page: thick borders, uppercase labels, oversized blocks and buttons that press down hard. Rosewood style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "brutal",
+    "brutalist",
+    "bold",
+    "elegant",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "brutal",
+    "style": "rosewood",
+    "person": "kwame"
+  }
+}
