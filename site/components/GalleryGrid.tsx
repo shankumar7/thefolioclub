@@ -221,7 +221,8 @@ export default function GalleryGrid({
       ) : (
         <>
         <h2 className="sr-only">Results</h2>
-        <ul className="mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+        {/* Keyed by the filters so the whole result set settles in once per change. */}
+        <ul key={`${f.q}|${f.tag}|${f.tech}|${f.kind}|${f.sort}`} className={`mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 ${ready ? "results-in" : ""}`}>
           {filtered.map((p, i) => (
             <li key={p.slug}>
               <PortfolioCard portfolio={p} eager={i < 3} />

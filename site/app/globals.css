@@ -152,6 +152,31 @@
   animation-delay: calc(var(--i) * 60ms + 120ms);
 }
 
+/* State changes: one motion language (expo out, transform + opacity only). */
+@keyframes results-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@keyframes icon-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6) rotate(-25deg);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.results-in {
+  animation: results-in 180ms var(--ease-out) both;
+}
+.icon-in {
+  animation: icon-in 200ms var(--ease-out) both;
+}
+
 /* Reduced motion: nothing moves or scales, but colour and opacity feedback stays.
    Hover/press transforms use Tailwind's motion-safe: variant; the deal is skipped. */
 @media (prefers-reduced-motion: reduce) {
@@ -160,5 +185,9 @@
   }
   .deck-card {
     animation: none;
+  }
+  .results-in,
+  .icon-in {
+    animation-name: fade-in;
   }
 }
