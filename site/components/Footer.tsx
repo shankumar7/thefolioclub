@@ -1,6 +1,9 @@
 import Link from "next/link";
-import { BASE_PATH, REPO_URL, newIssueUrl } from "@/lib/config";
+import Icon from "@/components/Icon";
+import LinkPoster from "@/components/LinkPoster";
 import Wordmark from "@/components/Wordmark";
+import { getAllPortfolios } from "@/lib/portfolios";
+import { BASE_PATH, REPO_URL, newIssueUrl } from "@/lib/config";
 
 const columns = [
   {
@@ -28,38 +31,72 @@ const columns = [
   },
 ];
 
+const linkClass = "inline-flex min-h-[44px] items-center text-ink transition-colors duration-hover hover:text-accent";
+
+/** The close and the footer in one: the next open number, its blank card, then the links. */
 export default function Footer() {
+  const nextNo = String(getAllPortfolios().length + 1).padStart(3, "0");
+
   return (
-    <footer className="border-t border-line">
-      <div className="wrap grid gap-10 py-14 md:grid-cols-[1.4fr_repeat(3,1fr)]">
-        <div className="max-w-xs">
-          <Wordmark />
-          <p className="mt-4 text-small text-ink-soft">
-            The site and tooling are MIT licensed. Every portfolio belongs to the person who made it.
+    <footer className="closing flex flex-col border-t border-line">
+      <div className="wrap grid flex-1 items-start gap-12 py-20 lg:grid-cols-12 lg:gap-8 lg:py-24">
+        <div className="lg:col-span-6 lg:pt-6">
+          <h2 className="font-display text-h1 text-ink">
+            No. {nextNo} <span className="text-ink-soft">is open.</span>
+          </h2>
+          <p className="mt-4 max-w-md text-ink-soft">
+            Add your code, your build, or just your link. It takes about two minutes, and the bot will help.
           </p>
-        </div>
-        {columns.map((col) => (
-          <div key={col.title}>
-            <p className="label">{col.title}</p>
-            <ul className="mt-3 space-y-2 text-small">
-              {col.links.map((l) =>
-                l.raw ? (
-                  <li key={l.label}>
-                    <a href={l.href} className="text-ink transition-colors duration-hover hover:text-accent">
-                      {l.label}
-                    </a>
-                  </li>
-                ) : (
-                  <li key={l.label}>
-                    <Link href={l.href} className="text-ink transition-colors duration-hover hover:text-accent">
-                      {l.label}
-                    </Link>
-                  </li>
-                )
-              )}
-            </ul>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/submit/" className="btn-primary !h-11 !px-5">
+              Add your portfolio
+            </Link>
+            <Link href="/submit/#link" className="btn-secondary !h-11 !px-5">
+              <Icon name="link" size={16} />
+              Add just a link
+            </Link>
           </div>
-        ))}
+        </div>
+        <Link
+          href="/submit/"
+          className="group block overflow-hidden rounded-lg border border-line shadow-frame transition-[border-color,transform] duration-hover ease-out hover:border-ink/25 motion-safe:hover:-translate-y-0.5 lg:col-span-6"
+          aria-label={`Claim number ${nextNo}: add your portfolio`}
+        >
+          <div className="aspect-[16/10]">
+            <LinkPoster host="your-site.dev" name="Your name" accession={nextNo} />
+          </div>
+        </Link>
+      </div>
+
+      <div className="border-t border-line">
+        <div className="wrap grid gap-10 py-12 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-6">
+            <Wordmark />
+            <p className="mt-3 max-w-xs text-small text-ink-soft">
+              The site and tooling are MIT licensed. Every portfolio belongs to the person who made it.
+            </p>
+          </div>
+          {columns.map((col) => (
+            <div key={col.title} className="lg:col-span-2">
+              <p className="label">{col.title}</p>
+              <ul className="mt-1 text-small">
+                {col.links.map((l) => (
+                  <li key={l.label}>
+                    {l.raw ? (
+                      <a href={l.href} className={linkClass}>
+                        {l.label}
+                      </a>
+                    ) : (
+                      <Link href={l.href} className={linkClass}>
+                        {l.label}
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
       </div>
     </footer>
   );
