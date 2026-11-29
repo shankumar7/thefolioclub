@@ -59,7 +59,8 @@ const config: Config = {
       transitionDuration: {
         press: "120ms",
         hover: "200ms",
-        state: "280ms",
+        state: "220ms",
+        reveal: "320ms",
       },
     },
   },

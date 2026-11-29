@@ -50,7 +50,8 @@ No blue, no violet, no gradients. One accent use per view, at most two.
 | `--ease-in-out` | `cubic-bezier(0.65, 0, 0.35, 1)` | state swaps |
 | `--dur-press` | 120ms | button press |
 | `--dur-hover` | 200ms | hover lift, colour |
-| `--dur-state` | 280ms | toggles, filters |
+| `--dur-state` | 220ms | toggles, filters |
+| `--dur-reveal` | 320ms | image zoom, results swap |
 
 - **The one authored moment:** the home hero deals five portfolio cards out
   of a stack (≈700ms, expo out, 60ms stagger). It starts from a visible

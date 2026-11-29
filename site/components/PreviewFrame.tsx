@@ -70,7 +70,7 @@ export default function PreviewFrame({ src, title }: { src: string; title: strin
           sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox allow-forms"
           referrerPolicy="no-referrer"
           loading="lazy"
-          className="origin-top bg-white transition-[width] duration-state ease-out"
+          className="origin-top bg-white"
           style={{ width, height: HEIGHT, transform: `scale(${scale})`, flex: "none" }}
         />
       </div>
