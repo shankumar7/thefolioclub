@@ -16,6 +16,13 @@ export const metadata: Metadata = {
     title: SITE_NAME,
     description: SITE_TAGLINE,
     type: "website",
+    images: [{ url: "share.png", width: 1200, height: 630, alt: "The Folio Club: portfolios worth stealing" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_NAME,
+    description: SITE_TAGLINE,
+    images: ["share.png"],
   },
 };
 
