@@ -1,0 +1,17 @@
+{
+  "name": "Nico Bachner",
+  "title": "Nico Bachner's portfolio",
+  "slug": "listed-nico-bachner",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nicobachner.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

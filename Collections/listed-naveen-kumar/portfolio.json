@@ -1,0 +1,17 @@
+{
+  "name": "Naveen Kumar",
+  "title": "Naveen Kumar, Full Stack Developer | MERN Stack",
+  "slug": "listed-naveen-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | MERN Stack. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://naveenweb.site/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

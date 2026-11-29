@@ -1,0 +1,17 @@
+{
+  "name": "Nikhila Koneru",
+  "title": "Nikhila Koneru, Full Stack Developer | DevOps Engineer",
+  "slug": "listed-nikhila-koneru",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | DevOps Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nikhilakoneru.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

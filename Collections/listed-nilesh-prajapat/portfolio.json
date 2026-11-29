@@ -1,0 +1,17 @@
+{
+  "name": "Nilesh Prajapat",
+  "title": "Nilesh Prajapat, App Developer",
+  "slug": "listed-nilesh-prajapat",
+  "type": "external",
+  "category": "developer",
+  "description": "App Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://itsnilesh.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

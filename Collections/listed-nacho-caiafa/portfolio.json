@@ -1,0 +1,17 @@
+{
+  "name": "Nacho Caiafa",
+  "title": "Nacho Caiafa's portfolio",
+  "slug": "listed-nacho-caiafa",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nachokai.github.io/rpg-cv",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Natasha Pierre-Louis",
+  "title": "Natasha Pierre-Louis, Front-End Developer | Design Technologist | Ui/Ux Engineer",
+  "slug": "listed-natasha-pierre-louis",
+  "type": "external",
+  "category": "developer",
+  "description": "Front-End Developer | Design Technologist | Ui/Ux Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.natashasfolio.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

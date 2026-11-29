@@ -1,0 +1,17 @@
+{
+  "name": "Nazia Shehnaz Joynab",
+  "title": "Nazia Shehnaz Joynab's portfolio",
+  "slug": "listed-nazia-shehnaz-joynab",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://geek-a-byte.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

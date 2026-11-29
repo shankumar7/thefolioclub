@@ -1,0 +1,17 @@
+{
+  "name": "Nikunj Khitha",
+  "title": "Nikunj Khitha, Full Stack Gen AI Developer",
+  "slug": "listed-nikunj-khitha",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Gen AI Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nikunj.codenex.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

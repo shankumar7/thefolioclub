@@ -1,0 +1,17 @@
+{
+  "name": "Naimur Reza",
+  "title": "Naimur Reza, Software Engineer | Mid Level",
+  "slug": "listed-naimur-reza",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Mid Level. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://naimur-reza.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

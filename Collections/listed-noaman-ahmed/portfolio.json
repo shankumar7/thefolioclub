@@ -1,0 +1,17 @@
+{
+  "name": "Noaman Ahmed",
+  "title": "Noaman Ahmed's portfolio",
+  "slug": "listed-noaman-ahmed",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://noamanahmed.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

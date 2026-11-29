@@ -1,0 +1,17 @@
+{
+  "name": "Nico Van Zyl",
+  "title": "Nico Van Zyl's portfolio",
+  "slug": "listed-nico-van-zyl",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nicovanzyl.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

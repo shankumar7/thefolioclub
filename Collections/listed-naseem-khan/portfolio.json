@@ -1,0 +1,17 @@
+{
+  "name": "Naseem Khan",
+  "title": "Naseem Khan, Full Stack Developer | SaaS Builder | Freelancer",
+  "slug": "listed-naseem-khan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | SaaS Builder | Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://naseemkhan.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

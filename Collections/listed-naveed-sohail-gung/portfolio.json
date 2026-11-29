@@ -1,0 +1,17 @@
+{
+  "name": "Naveed Sohail Gung",
+  "title": "Naveed Sohail Gung, Software Engineer",
+  "slug": "listed-naveed-sohail-gung",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://naveed-gung.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

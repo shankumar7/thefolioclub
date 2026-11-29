@@ -1,0 +1,17 @@
+{
+  "name": "Neelanjan Chakraborty",
+  "title": "Neelanjan Chakraborty's portfolio",
+  "slug": "listed-neelanjan-chakraborty",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://neelanjan-chakraborty.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Nidal Ghonaim",
+  "title": "Nidal Ghonaim, Full Stack Developer | Designer",
+  "slug": "listed-nidal-ghonaim",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.nidal.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

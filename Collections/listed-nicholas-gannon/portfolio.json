@@ -1,0 +1,17 @@
+{
+  "name": "Nicholas Gannon",
+  "title": "Nicholas Gannon's portfolio",
+  "slug": "listed-nicholas-gannon",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nicholasgannon.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

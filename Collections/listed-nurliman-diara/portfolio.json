@@ -1,0 +1,17 @@
+{
+  "name": "Nurliman Diara",
+  "title": "Nurliman Diara's portfolio",
+  "slug": "listed-nurliman-diara",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nurliman.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

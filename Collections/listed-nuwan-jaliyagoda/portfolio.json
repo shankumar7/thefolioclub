@@ -1,0 +1,17 @@
+{
+  "name": "Nuwan Jaliyagoda",
+  "title": "Nuwan Jaliyagoda's portfolio",
+  "slug": "listed-nuwan-jaliyagoda",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nuwanjaliyagoda.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

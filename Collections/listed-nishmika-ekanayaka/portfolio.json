@@ -1,0 +1,17 @@
+{
+  "name": "Nishmika Ekanayaka",
+  "title": "Nishmika Ekanayaka, Full Stack Developer | Junior",
+  "slug": "listed-nishmika-ekanayaka",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Junior. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nishmika-dev.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

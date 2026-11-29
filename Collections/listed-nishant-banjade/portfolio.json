@@ -1,0 +1,17 @@
+{
+  "name": "Nishant Banjade",
+  "title": "Nishant Banjade's portfolio",
+  "slug": "listed-nishant-banjade",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nishantbanjade.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

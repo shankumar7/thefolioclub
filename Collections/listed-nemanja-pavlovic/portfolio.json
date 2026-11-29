@@ -1,0 +1,17 @@
+{
+  "name": "Nemanja Pavlovic",
+  "title": "Nemanja Pavlovic, Frontend Developer | Full Stack Developer | Software Enginee",
+  "slug": "listed-nemanja-pavlovic",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer | Full Stack Developer | Software Enginee. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nemanja.works/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
