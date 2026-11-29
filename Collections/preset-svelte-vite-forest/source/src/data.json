@@ -1,0 +1,84 @@
+{
+  "person": {
+    "id": "hiroshi",
+    "name": "Hiroshi Tanabe",
+    "role": "Embedded systems engineer",
+    "category": "developer",
+    "location": "Nagoya",
+    "tagline": "Firmware for machines that can't be rebooted.",
+    "bio": "I write C and Rust for factory robots and sensors. Most of my bugs are measured in microseconds and found with an oscilloscope.",
+    "skills": [
+      "C",
+      "Rust",
+      "RTOS",
+      "STM32",
+      "CAN bus",
+      "PCB bring-up",
+      "Python",
+      "Oscilloscopes"
+    ],
+    "projects": [
+      {
+        "name": "torque-guard",
+        "year": 2026,
+        "summary": "Motor-current watchdog that stops a robot arm within 4 ms of a collision.",
+        "stack": [
+          "C",
+          "FreeRTOS"
+        ],
+        "metric": "4 ms"
+      },
+      {
+        "name": "canlog",
+        "year": 2025,
+        "summary": "A pocket CAN-bus logger with a web UI, running on a $6 board.",
+        "stack": [
+          "Rust",
+          "embassy"
+        ],
+        "metric": "$6 BOM"
+      },
+      {
+        "name": "kiln-pid",
+        "year": 2024,
+        "summary": "Open-source kiln controller used by ceramic studios in nine countries.",
+        "stack": [
+          "C",
+          "KiCad"
+        ],
+        "metric": "9 countries"
+      },
+      {
+        "name": "bootfix",
+        "year": 2023,
+        "summary": "A bootloader that survives power loss mid-update, verified with fault injection.",
+        "stack": [
+          "C"
+        ],
+        "metric": "10k cuts"
+      }
+    ],
+    "experience": [
+      {
+        "org": "Asahi Motion",
+        "role": "Firmware engineer",
+        "period": "2022 — now",
+        "note": "Safety firmware for collaborative robots."
+      },
+      {
+        "org": "Tokai Sensors",
+        "role": "Embedded developer",
+        "period": "2019 — 2022",
+        "note": "Low-power sensor nodes on coin cells."
+      },
+      {
+        "org": "Nagoya Institute of Technology",
+        "role": "Research assistant",
+        "period": "2017 — 2019",
+        "note": "Motor control for small legged robots."
+      }
+    ],
+    "education": "M.Eng. Mechatronics, Nagoya Institute of Technology",
+    "now": "Porting a motor driver from C to Rust, one ISR at a time."
+  }
+}

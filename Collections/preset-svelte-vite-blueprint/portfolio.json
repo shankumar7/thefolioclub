@@ -1,0 +1,33 @@
+{
+  "name": "Ingrid Solheim",
+  "title": "Ledger (Svelte) in Blueprint",
+  "slug": "preset-svelte-vite-blueprint",
+  "type": "source",
+  "category": "creative",
+  "description": "A Svelte + Vite portfolio: hover or focus a technology to light up the projects that used it. Blueprint style.",
+  "tech": [
+    "Svelte",
+    "Vite",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "svelte",
+    "interactive",
+    "blueprint",
+    "technical",
+    "monospace"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.png",
+  "license": "MIT",
+  "build": {
+    "script": "build",
+    "output": "dist"
+  },
+  "preset": {
+    "layout": "svelte-vite",
+    "style": "blueprint",
+    "person": "ingrid"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "person": {
+    "id": "ingrid",
+    "name": "Ingrid Solheim",
+    "role": "Creative technologist",
+    "category": "creative",
+    "location": "Bergen",
+    "tagline": "Interactive installations that weather can't break.",
+    "bio": "I make light, sound and code pieces for museums and public spaces, usually outdoors, usually in the rain.",
+    "skills": [
+      "TouchDesigner",
+      "openFrameworks",
+      "C++",
+      "Three.js",
+      "Arduino",
+      "Projection mapping",
+      "Sound design",
+      "Fabrication"
+    ],
+    "projects": [
+      {
+        "name": "Fjordlys",
+        "year": 2026,
+        "summary": "A tide-driven light installation along 400 m of harbour wall.",
+        "stack": [
+          "TouchDesigner",
+          "DMX"
+        ],
+        "metric": "400 m"
+      },
+      {
+        "name": "Whale song room",
+        "year": 2025,
+        "summary": "A museum room where visitors' voices are answered by recorded whale calls.",
+        "stack": [
+          "openFrameworks",
+          "C++"
+        ],
+        "metric": "220k visitors"
+      },
+      {
+        "name": "Rain piano",
+        "year": 2024,
+        "summary": "Sensors on a glass roof turn rainfall into a slowly changing piano piece.",
+        "stack": [
+          "Arduino",
+          "Max"
+        ],
+        "metric": "3 seasons"
+      },
+      {
+        "name": "Northern lines",
+        "year": 2023,
+        "summary": "A WebGL piece mapping 50 years of ferry routes as light.",
+        "stack": [
+          "Three.js"
+        ],
+        "metric": "50 years"
+      }
+    ],
+    "experience": [
+      {
+        "org": "Studio Brygge",
+        "role": "Creative technologist",
+        "period": "2021 — now",
+        "note": "Installations for museums and city festivals."
+      },
+      {
+        "org": "Vestland Museum",
+        "role": "Interactive developer",
+        "period": "2018 — 2021",
+        "note": "Exhibits that survive school groups."
+      },
+      {
+        "org": "Bergen Academy of Art",
+        "role": "Guest teacher",
+        "period": "2019 — now",
+        "note": "Physical computing workshops."
+      }
+    ],
+    "education": "MFA Art and Technology, University of Bergen",
+    "now": "Testing marine-grade LEDs for a winter commission."
+  }
+}

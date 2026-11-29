@@ -1,0 +1,11 @@
+/* Blueprint style: change these to restyle the page. */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+:root {
+  --bg: #0b2b4c; --surface: #0f3660; --ink: #f2f7ff; --muted: #a9c1dc; --line: #2c5684;
+  --accent: #ffd24a; --on-accent: #1f1700; --radius: 2px;
+  --font-display: "IBM Plex Mono", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}

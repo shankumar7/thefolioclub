@@ -1,0 +1,33 @@
+{
+  "name": "Hiroshi Tanabe",
+  "title": "Ledger (Svelte) in Forest",
+  "slug": "preset-svelte-vite-forest",
+  "type": "source",
+  "category": "developer",
+  "description": "A Svelte + Vite portfolio: hover or focus a technology to light up the projects that used it. Forest style.",
+  "tech": [
+    "Svelte",
+    "Vite",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "svelte",
+    "interactive",
+    "green",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.png",
+  "license": "MIT",
+  "build": {
+    "script": "build",
+    "output": "dist"
+  },
+  "preset": {
+    "layout": "svelte-vite",
+    "style": "forest",
+    "person": "hiroshi"
+  }
+}

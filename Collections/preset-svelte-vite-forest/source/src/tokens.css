@@ -1,0 +1,11 @@
+/* Forest style: change these to restyle the page. */
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap");
+:root {
+  --bg: #102119; --surface: #173026; --ink: #eef3ea; --muted: #a8bcae; --line: #28463a;
+  --accent: #e6c35c; --on-accent: #1d1606; --radius: 14px;
+  --font-display: "Young Serif", system-ui, sans-serif;
+  --font-text: "Work Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}

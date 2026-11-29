@@ -1,0 +1,33 @@
+{
+  "name": "Vikrant Sahni",
+  "title": "Ledger (Svelte) in Swiss",
+  "slug": "preset-svelte-vite-swiss",
+  "type": "source",
+  "category": "student",
+  "description": "A Svelte + Vite portfolio: hover or focus a technology to light up the projects that used it. Swiss style.",
+  "tech": [
+    "Svelte",
+    "Vite",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "svelte",
+    "interactive",
+    "swiss",
+    "grid",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.png",
+  "license": "MIT",
+  "build": {
+    "script": "build",
+    "output": "dist"
+  },
+  "preset": {
+    "layout": "svelte-vite",
+    "style": "swiss",
+    "person": "vikrant"
+  }
+}

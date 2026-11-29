@@ -1,0 +1,83 @@
+{
+  "person": {
+    "id": "vikrant",
+    "name": "Vikrant Sahni",
+    "role": "Computer engineering student",
+    "category": "student",
+    "location": "Pune",
+    "tagline": "Final-year student building robots and the software around them.",
+    "bio": "Final-year computer engineering student who likes robotics, competitive programming and explaining things on a whiteboard.",
+    "skills": [
+      "C++",
+      "Python",
+      "ROS 2",
+      "OpenCV",
+      "React",
+      "Competitive programming",
+      "Linux",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "Line follower v4",
+        "year": 2026,
+        "summary": "Competition robot with a PID controller tuned from logged runs.",
+        "stack": [
+          "C++",
+          "Arduino"
+        ],
+        "metric": "1st of 60"
+      },
+      {
+        "name": "Campus nav",
+        "year": 2025,
+        "summary": "Indoor navigation for the college library using QR waypoints.",
+        "stack": [
+          "React",
+          "Python"
+        ],
+        "metric": "2k users"
+      },
+      {
+        "name": "ROS lab notes",
+        "year": 2025,
+        "summary": "Step-by-step ROS 2 setup guides for my juniors.",
+        "stack": [
+          "ROS 2"
+        ],
+        "metric": "40 guides"
+      },
+      {
+        "name": "Contest tracker",
+        "year": 2024,
+        "summary": "Discord bot that reminds the club about programming contests.",
+        "stack": [
+          "Python"
+        ],
+        "metric": "300 members"
+      }
+    ],
+    "experience": [
+      {
+        "org": "Robotics club",
+        "role": "Software lead",
+        "period": "2025 — now",
+        "note": "Leads a team of eight."
+      },
+      {
+        "org": "Summer internship",
+        "role": "Software intern",
+        "period": "2025",
+        "note": "Computer vision for warehouse robots."
+      },
+      {
+        "org": "Teaching assistant",
+        "role": "Data structures lab",
+        "period": "2024 — 2025",
+        "note": "Weekly lab sessions."
+      }
+    ],
+    "education": "B.E. Computer Engineering (final year), Pune",
+    "now": "Writing a ROS 2 driver for our new lidar."
+  }
+}
