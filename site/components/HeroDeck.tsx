@@ -2,14 +2,8 @@ import Link from "next/link";
 import PortfolioVisual from "@/components/PortfolioVisual";
 import type { Portfolio } from "@/lib/types";
 
-// The hero visual: the three newest folios, the latest one large. On load the
-// two smaller cards are dealt out from under the lead card (globals.css,
-// .deck-card); at rest nothing tilts or overlaps.
-const DEAL_FROM = [
-  { fx: "0", fy: "0" },
-  { fx: "50%", fy: "-110%" },
-  { fx: "-50%", fy: "-110%" },
-];
+// The hero visual: the three newest folios, the latest one large. The kit's
+// hero entrance (public/assets/motion) settles it once on load; nothing tilts or overlaps.
 
 export default function HeroDeck({ portfolios }: { portfolios: Portfolio[] }) {
   const [lead, ...rest] = portfolios.slice(0, 3);
@@ -22,8 +16,7 @@ export default function HeroDeck({ portfolios }: { portfolios: Portfolio[] }) {
         <Link
           key={p.slug}
           href={`/portfolio/${p.slug}/`}
-          className={`deck-card group block ${i === 0 ? "z-10 col-span-2" : "hidden sm:block"}`}
-          style={{ "--i": i, "--fx": DEAL_FROM[i].fx, "--fy": DEAL_FROM[i].fy } as React.CSSProperties}
+          className={`group block ${i === 0 ? "col-span-2" : "hidden sm:block"}`}
           aria-label={`${p.title} by ${p.name}`}
         >
           <span className="block overflow-hidden rounded-lg border border-line bg-card transition-[border-color,box-shadow,transform] duration-hover ease-out group-hover:border-ink/25 group-hover:shadow-lift motion-safe:group-hover:-translate-y-0.5">
