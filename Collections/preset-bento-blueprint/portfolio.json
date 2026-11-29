@@ -1,0 +1,29 @@
+{
+  "name": "Thảo Lâm",
+  "title": "Bento in Blueprint",
+  "slug": "preset-bento-blueprint",
+  "type": "static",
+  "category": "creative",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Blueprint style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "blueprint",
+    "technical",
+    "monospace"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "blueprint",
+    "person": "thao"
+  }
+}

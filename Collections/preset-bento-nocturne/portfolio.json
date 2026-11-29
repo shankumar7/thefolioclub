@@ -1,0 +1,29 @@
+{
+  "name": "Lucía Ferrandis",
+  "title": "Bento in Nocturne",
+  "slug": "preset-bento-nocturne",
+  "type": "static",
+  "category": "data",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Nocturne style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "dark-mode",
+    "mint",
+    "developer"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "nocturne",
+    "person": "lucia"
+  }
+}

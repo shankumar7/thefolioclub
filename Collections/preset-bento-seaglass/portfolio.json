@@ -1,0 +1,29 @@
+{
+  "name": "Mateus Albuquerque",
+  "title": "Bento in Sea glass",
+  "slug": "preset-bento-seaglass",
+  "type": "static",
+  "category": "developer",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "seaglass",
+    "person": "mateus"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Ifeoluwa Bankole",
+  "title": "Bento in Rosewood",
+  "slug": "preset-bento-rosewood",
+  "type": "static",
+  "category": "designer",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Rosewood style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "elegant",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "rosewood",
+    "person": "ifeoluwa"
+  }
+}

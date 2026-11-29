@@ -1,0 +1,29 @@
+{
+  "name": "Vikrant Sahni",
+  "title": "Bento in Citrus",
+  "slug": "preset-bento-citrus",
+  "type": "static",
+  "category": "student",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Citrus style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "citrus",
+    "person": "vikrant"
+  }
+}

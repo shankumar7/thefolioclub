@@ -1,0 +1,29 @@
+{
+  "name": "Dmitri Volkonsky",
+  "title": "Bento in Terracotta",
+  "slug": "preset-bento-terracotta",
+  "type": "static",
+  "category": "developer",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Terracotta style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "warm",
+    "serif",
+    "earthy"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "terracotta",
+    "person": "dmitri"
+  }
+}

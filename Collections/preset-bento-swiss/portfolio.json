@@ -1,0 +1,28 @@
+{
+  "name": "Tomasz Wierzbicki",
+  "title": "Bento in Swiss",
+  "slug": "preset-bento-swiss",
+  "type": "static",
+  "category": "developer",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Swiss style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "swiss",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "swiss",
+    "person": "tomasz"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Keala Kahananui",
+  "title": "Bento in Graphite",
+  "slug": "preset-bento-graphite",
+  "type": "static",
+  "category": "data",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Graphite style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "minimal",
+    "light",
+    "blue"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "graphite",
+    "person": "keala"
+  }
+}

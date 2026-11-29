@@ -1,0 +1,29 @@
+{
+  "name": "Ingrid Solheim",
+  "title": "Bento in Forest",
+  "slug": "preset-bento-forest",
+  "type": "static",
+  "category": "creative",
+  "description": "A tile-grid home page: intro, current focus, stack, four project tiles with generated art and a contact tile. Forest style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "bento",
+    "grid",
+    "cards",
+    "green",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "bento",
+    "style": "forest",
+    "person": "ingrid"
+  }
+}
