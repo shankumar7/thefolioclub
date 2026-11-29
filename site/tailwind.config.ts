@@ -24,14 +24,15 @@ const config: Config = {
         "terminal-dim": "#9A9A9A",
       },
       fontFamily: {
-        display: ["Newsreader", "Iowan Old Style", "Georgia", "serif"],
-        sans: ["Schibsted Grotesk", "system-ui", "sans-serif"],
+        // Dealt pairing "familjen": Familjen Grotesk + IBM Plex Mono
+        display: ["Familjen Grotesk", "system-ui", "sans-serif"],
+        sans: ["Familjen Grotesk", "system-ui", "sans-serif"],
         mono: ["IBM Plex Mono", "ui-monospace", "monospace"],
       },
       fontSize: {
-        display: ["clamp(2.75rem, 7vw, 5.5rem)", { lineHeight: "0.95", letterSpacing: "-0.025em" }],
-        h1: ["clamp(2.25rem, 4.6vw, 3.5rem)", { lineHeight: "1.02", letterSpacing: "-0.02em" }],
-        h2: ["1.75rem", { lineHeight: "1.1", letterSpacing: "-0.015em" }],
+        display: ["clamp(2.75rem, 7vw, 5.5rem)", { lineHeight: "0.96", letterSpacing: "-0.04em" }],
+        h1: ["clamp(2.25rem, 4.6vw, 3.5rem)", { lineHeight: "1.02", letterSpacing: "-0.03em" }],
+        h2: ["1.75rem", { lineHeight: "1.12", letterSpacing: "-0.02em" }],
         title: ["1.0625rem", { lineHeight: "1.35" }],
         body: ["1rem", { lineHeight: "1.6" }],
         small: ["0.875rem", { lineHeight: "1.5" }],

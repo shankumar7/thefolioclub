@@ -28,3 +28,7 @@ Thumbs.db
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# tasteskill: keep the deal history, not the gate/browser state
+.taste-skill/*
+!.taste-skill/history.json

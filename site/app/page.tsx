@@ -37,7 +37,7 @@ export default function HomePage() {
       <section className="mx-auto grid max-w-content items-center gap-12 px-4 pb-20 pt-14 sm:px-8 sm:pt-20 lg:grid-cols-[1fr_1.05fr] lg:gap-8 lg:pb-28">
         <div>
           <h1 className="font-display text-display font-normal text-ink">
-            Portfolios worth <em className="font-normal">stealing</em>.
+            Portfolios worth stealing.
           </h1>
           <p className="mt-6 max-w-[34rem] text-[1.125rem] leading-relaxed text-ink-soft">
             An open collection of personal sites built by developers and designers. Try any of them live,
@@ -87,7 +87,7 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-content gap-14 px-4 py-20 sm:px-8 lg:grid-cols-[1fr_1fr] lg:gap-20 lg:py-28">
           <div>
             <h2 className="font-display text-h1 text-ink">
-              One folder each. <em className="font-normal">Nothing to merge.</em>
+              One folder each. <span className="text-ink-soft">Nothing to merge.</span>
             </h2>
             <p className="mt-5 max-w-prose text-ink-soft">
               Your portfolio lives in a folder named after your GitHub username, and your pull request touches only
@@ -140,7 +140,7 @@ export default function HomePage() {
       <section className="border-t border-line bg-card/40">
         <div className="mx-auto max-w-content px-4 py-20 text-center sm:px-8 lg:py-24">
           <h2 className="font-display text-h1 text-ink">
-            No. {nextNo} <em className="font-normal">is open.</em>
+            No. {nextNo} <span className="text-ink-soft">is open.</span>
           </h2>
           <p className="mx-auto mt-4 max-w-md text-ink-soft">
             Add your code, your build, or just your link. It takes about two minutes, and the bot will help.

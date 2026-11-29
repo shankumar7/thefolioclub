@@ -40,7 +40,7 @@ export default function LinkPoster({
         <p className="whitespace-nowrap font-display font-medium leading-none tracking-[-0.02em]" style={{ fontSize }}>
           {text}
         </p>
-        <p className={`mt-2 truncate font-display italic text-ink-soft ${large ? "text-h2" : "text-title"}`}>{name}</p>
+        <p className={`mt-2 truncate font-display text-ink-soft ${large ? "text-h2" : "text-title"}`}>{name}</p>
       </div>
     </div>
   );

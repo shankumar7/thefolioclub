@@ -40,7 +40,6 @@
   }
   body {
     @apply bg-paper font-sans text-body text-ink antialiased;
-    font-feature-settings: "ss01";
   }
   h1, h2, h3 {
     text-wrap: balance;

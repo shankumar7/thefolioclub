@@ -59,7 +59,7 @@ export default function SubmitPage() {
       <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "submit" }]} />
       <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
         <h1 className="font-display text-display font-normal text-ink">
-          Add your <em className="font-normal">portfolio</em>
+          Add your portfolio
         </h1>
         <nav aria-label="On this page" className="flex flex-wrap gap-2 lg:pb-3">
           <a href="#link" className="btn-secondary btn-sm">Just a link</a>
@@ -74,7 +74,7 @@ export default function SubmitPage() {
 
       {/* 1. Link only */}
       <section className="mt-20 border-t border-line pt-14">
-        <SectionHead id="link" title={<>Just a link <em className="font-normal text-ink-soft">· 1 minute</em></>}>
+        <SectionHead id="link" title={<>Just a link <span className="text-ink-soft">· 1 minute</span></>}>
           You don&apos;t have to share your code. Fill this in and GitHub opens a one-file pull request for you, with no
           cloning and no setup. You get an index card in the gallery that links to your site.
         </SectionHead>
@@ -92,7 +92,7 @@ export default function SubmitPage() {
 
       {/* 2. Code via PR */}
       <section className="mt-20 border-t border-line pt-14">
-        <SectionHead id="code" title={<>Your code <em className="font-normal text-ink-soft">· 5 minutes</em></>}>
+        <SectionHead id="code" title={<>Your code <span className="text-ink-soft">· 5 minutes</span></>}>
           Share the source so people can try it live and download it. Fork the repo, add your folder, and open a pull
           request. A bot comments within a minute with anything to fix.
         </SectionHead>
