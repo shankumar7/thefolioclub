@@ -1,0 +1,17 @@
+{
+  "name": "Mohd Ubaid Khan",
+  "title": "Mohd Ubaid Khan, Software Engineer | Full Stack Engineer | Problem Solver",
+  "slug": "listed-mohd-ubaid-khan",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Full Stack Engineer | Problem Solver. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mdubaid.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

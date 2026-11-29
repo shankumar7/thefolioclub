@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Furqan",
+  "title": "Muhammad Furqan, Full Stack AI Engineer | RAG & Voice AI Specialist",
+  "slug": "listed-muhammad-furqan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack AI Engineer | RAG & Voice AI Specialist. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://iammuhammadfurqan.github.io/portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

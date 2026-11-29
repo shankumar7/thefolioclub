@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Aamir Malik",
+  "title": "Muhammad Aamir Malik, Full Stack Hybride App Developer",
+  "slug": "listed-muhammad-aamir-malik",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Hybride App Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.muhammadaamirmalik.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

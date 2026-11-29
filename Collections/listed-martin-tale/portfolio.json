@@ -1,0 +1,17 @@
+{
+  "name": "Martin Tale",
+  "title": "Martin Tale, Web, App, Game Developer",
+  "slug": "listed-martin-tale",
+  "type": "external",
+  "category": "developer",
+  "description": "Web, App, Game Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://martintale.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

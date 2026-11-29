@@ -1,0 +1,17 @@
+{
+  "name": "Masab Qurban",
+  "title": "Masab Qurban, Software Engineer | Full Stack Developer",
+  "slug": "listed-masab-qurban",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.masabqurban.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

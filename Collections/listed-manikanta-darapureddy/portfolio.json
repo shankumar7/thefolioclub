@@ -1,0 +1,17 @@
+{
+  "name": "Manikanta Darapureddy",
+  "title": "Manikanta Darapureddy, AI Engineer | Full Stack Engineer",
+  "slug": "listed-manikanta-darapureddy",
+  "type": "external",
+  "category": "developer",
+  "description": "AI Engineer | Full Stack Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://manikantadarapureddy.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

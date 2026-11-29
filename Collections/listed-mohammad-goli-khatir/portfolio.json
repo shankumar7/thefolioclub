@@ -1,0 +1,17 @@
+{
+  "name": "Mohammad Goli Khatir",
+  "title": "Mohammad Goli Khatir's portfolio",
+  "slug": "listed-mohammad-goli-khatir",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Backend Developer | .Net, Python, Rest A. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://github.com/mgolikhatir",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mees Verberne",
+  "title": "Mees Verberne, Creative Frontend Developer & Designer",
+  "slug": "listed-mees-verberne",
+  "type": "external",
+  "category": "developer",
+  "description": "Creative Frontend Developer & Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://meesverberne.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

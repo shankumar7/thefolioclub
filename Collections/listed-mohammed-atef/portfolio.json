@@ -1,0 +1,17 @@
+{
+  "name": "Mohammed Atef",
+  "title": "Mohammed Atef, .Net Full Stack Developer | Software Engineer",
+  "slug": "listed-mohammed-atef",
+  "type": "external",
+  "category": "developer",
+  "description": ".Net Full Stack Developer | Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mohammedatefportfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

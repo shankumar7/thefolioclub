@@ -1,0 +1,17 @@
+{
+  "name": "Mohammed Abdullah Khan",
+  "title": "Mohammed Abdullah Khan's portfolio",
+  "slug": "listed-mohammed-abdullah-khan",
+  "type": "external",
+  "category": "developer",
+  "description": "React Native Developer | Full Stack Developer | Software Eng. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.mohammedabdullahkhan.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

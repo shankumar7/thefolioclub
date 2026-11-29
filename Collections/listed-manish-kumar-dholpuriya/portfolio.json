@@ -1,0 +1,17 @@
+{
+  "name": "Manish Kumar Dholpuriya",
+  "title": "Manish Kumar Dholpuriya's portfolio",
+  "slug": "listed-manish-kumar-dholpuriya",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://manish-dholpuriya.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

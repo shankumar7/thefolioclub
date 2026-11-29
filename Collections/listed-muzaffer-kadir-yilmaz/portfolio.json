@@ -1,0 +1,17 @@
+{
+  "name": "Muzaffer Kadir Yilmaz",
+  "title": "Muzaffer Kadir Yilmaz's portfolio",
+  "slug": "listed-muzaffer-kadir-yilmaz",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mkdir.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

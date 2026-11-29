@@ -1,0 +1,17 @@
+{
+  "name": "Mohit Kumar",
+  "title": "Mohit Kumar, Cloud Native Software Engineer | Java | Spring Boot | Azure ",
+  "slug": "listed-mohit-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "Cloud Native Software Engineer | Java | Spring Boot | Azure . A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mohit1r.github.io/Portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

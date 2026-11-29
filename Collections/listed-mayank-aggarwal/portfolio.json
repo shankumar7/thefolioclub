@@ -1,0 +1,17 @@
+{
+  "name": "Mayank Aggarwal",
+  "title": "Mayank Aggarwal's portfolio",
+  "slug": "listed-mayank-aggarwal",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mayank0255.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Mustafiz Rahman",
+  "title": "Muhammad Mustafiz Rahman, Frontend Developer | Mern Stack Developer",
+  "slug": "listed-muhammad-mustafiz-rahman",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer | Mern Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mustafizrahman.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

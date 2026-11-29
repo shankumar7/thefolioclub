@@ -1,0 +1,17 @@
+{
+  "name": "Mariya Baig",
+  "title": "Mariya Baig's portfolio",
+  "slug": "listed-mariya-baig",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mariyabaig.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

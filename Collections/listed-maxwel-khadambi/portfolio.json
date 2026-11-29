@@ -1,0 +1,17 @@
+{
+  "name": "Maxwel Khadambi",
+  "title": "Maxwel Khadambi, Software Developer | Full Stack Developer",
+  "slug": "listed-maxwel-khadambi",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://maxwel-khadambi.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

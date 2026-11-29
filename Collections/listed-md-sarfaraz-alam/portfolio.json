@@ -1,0 +1,17 @@
+{
+  "name": "Md Sarfaraz Alam",
+  "title": "Md Sarfaraz Alam, Full Stack DevOps Engineer",
+  "slug": "listed-md-sarfaraz-alam",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack DevOps Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mdsaifedu.eu.cc/3D-portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

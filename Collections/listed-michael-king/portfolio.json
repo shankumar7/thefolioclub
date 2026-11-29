@@ -1,0 +1,17 @@
+{
+  "name": "Michael King",
+  "title": "Michael King, Frontend Developer",
+  "slug": "listed-michael-king",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.mikeking.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

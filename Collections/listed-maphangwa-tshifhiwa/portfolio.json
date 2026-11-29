@@ -1,0 +1,17 @@
+{
+  "name": "Maphangwa Tshifhiwa",
+  "title": "Maphangwa Tshifhiwa's portfolio",
+  "slug": "listed-maphangwa-tshifhiwa",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://tmaphangwa.github.io/Profile",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

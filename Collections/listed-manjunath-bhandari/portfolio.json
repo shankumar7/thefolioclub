@@ -1,0 +1,17 @@
+{
+  "name": "Manjunath Bhandari",
+  "title": "Manjunath Bhandari, Full Stack Developer | React | Spring Boot",
+  "slug": "listed-manjunath-bhandari",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | React | Spring Boot. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://manjunathbhandari.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Melvin Biju",
+  "title": "Melvin Biju, Full Stack Dev | Graphic Designer",
+  "slug": "listed-melvin-biju",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Dev | Graphic Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://melvinbiju.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

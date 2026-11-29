@@ -1,0 +1,17 @@
+{
+  "name": "Mahdi.Is-A.Dev",
+  "title": "Mahdi.Is-A.Dev's portfolio",
+  "slug": "listed-mahdi-is-a-dev",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mahdi.is-a.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

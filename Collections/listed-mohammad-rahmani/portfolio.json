@@ -1,0 +1,17 @@
+{
+  "name": "Mohammad Rahmani",
+  "title": "Mohammad Rahmani's portfolio",
+  "slug": "listed-mohammad-rahmani",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://afgprogrammer.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

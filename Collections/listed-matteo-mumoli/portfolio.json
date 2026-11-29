@@ -1,0 +1,17 @@
+{
+  "name": "Matteo Mumoli",
+  "title": "Matteo Mumoli, Full Stack | Web | App | Game Dev & Freelancer",
+  "slug": "listed-matteo-mumoli",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack | Web | App | Game Dev & Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://matteomumoli.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

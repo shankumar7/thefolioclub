@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Ubaid Raza",
+  "title": "Muhammad Ubaid Raza's portfolio",
+  "slug": "listed-muhammad-ubaid-raza",
+  "type": "external",
+  "category": "developer",
+  "description": "Sr. Software Engineer | Full Stack Developer | Chrome Extens. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mubaidr.js.org/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

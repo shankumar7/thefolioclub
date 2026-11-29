@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Tayyab",
+  "title": "Muhammad Tayyab, Full Stack Software Engineer",
+  "slug": "listed-muhammad-tayyab",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://iamtayyab.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Martin Lefebvre",
+  "title": "Martin Lefebvre, Senior Full Stack Developer | Tech Lead",
+  "slug": "listed-martin-lefebvre",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Full Stack Developer | Tech Lead. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://martinlefebvre.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

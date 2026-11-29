@@ -1,0 +1,17 @@
+{
+  "name": "Maciej Pulikowski",
+  "title": "Maciej Pulikowski, Software Engineer & Security Researcher | 8 X Google Hall Of",
+  "slug": "listed-maciej-pulikowski",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer & Security Researcher | 8 X Google Hall Of. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pulik.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

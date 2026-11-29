@@ -1,0 +1,17 @@
+{
+  "name": "Mubashar Hussain | Mubashar Dev",
+  "title": "Mubashar Hussain | Mubashar Dev's portfolio",
+  "slug": "listed-mubashar-hussain-mubashar-dev",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Full Stack Engineer | Mobile App Developer | Python &. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mubashar.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

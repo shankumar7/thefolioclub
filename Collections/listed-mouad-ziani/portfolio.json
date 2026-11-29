@@ -1,0 +1,17 @@
+{
+  "name": "Mouad Ziani",
+  "title": "Mouad Ziani's portfolio",
+  "slug": "listed-mouad-ziani",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mouadziani.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

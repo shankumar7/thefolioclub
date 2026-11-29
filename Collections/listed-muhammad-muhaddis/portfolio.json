@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Muhaddis",
+  "title": "Muhammad Muhaddis's portfolio",
+  "slug": "listed-muhammad-muhaddis",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://muhaddis.info/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

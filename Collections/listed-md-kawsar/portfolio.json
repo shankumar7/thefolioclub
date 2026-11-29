@@ -1,0 +1,17 @@
+{
+  "name": "Md Kawsar",
+  "title": "Md Kawsar, Python Developer | Web Scraping, Automation, And Development",
+  "slug": "listed-md-kawsar",
+  "type": "external",
+  "category": "developer",
+  "description": "Python Developer | Web Scraping, Automation, And Development. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.kawsarlog.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mads Hougesen",
+  "title": "Mads Hougesen's portfolio",
+  "slug": "listed-mads-hougesen",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mhouge.dk/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

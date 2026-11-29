@@ -1,0 +1,17 @@
+{
+  "name": "Mehedi Hasan",
+  "title": "Mehedi Hasan, Frontend Developer",
+  "slug": "listed-mehedi-hasan",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://m-hasan.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

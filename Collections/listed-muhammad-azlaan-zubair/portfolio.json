@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Azlaan Zubair",
+  "title": "Muhammad Azlaan Zubair, Frontend Developer",
+  "slug": "listed-muhammad-azlaan-zubair",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.mdazlaanzubair.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

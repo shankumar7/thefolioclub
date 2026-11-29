@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Iqbal Nazulis",
+  "title": "Muhammad Iqbal Nazulis, Software Engineer | Backend",
+  "slug": "listed-muhammad-iqbal-nazulis",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Backend. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://iqbalnzls.github.io/portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

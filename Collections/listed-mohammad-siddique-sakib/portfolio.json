@@ -1,0 +1,17 @@
+{
+  "name": "Mohammad Siddique Sakib",
+  "title": "Mohammad Siddique Sakib, Frontend Developer | React, Nextjs, TypeScript",
+  "slug": "listed-mohammad-siddique-sakib",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer | React, Nextjs, TypeScript. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ssakib-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

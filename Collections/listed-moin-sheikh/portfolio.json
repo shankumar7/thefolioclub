@@ -1,0 +1,17 @@
+{
+  "name": "Moin Sheikh",
+  "title": "Moin Sheikh, Full Stack Developer | AI Innovator",
+  "slug": "listed-moin-sheikh",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | AI Innovator. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://moinsheikh.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

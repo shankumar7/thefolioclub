@@ -1,0 +1,17 @@
+{
+  "name": "Md Muhaiminul Islam Shihab",
+  "title": "Md Muhaiminul Islam Shihab, Software Developer | Php, Laravel, Next.Js, Mysql.",
+  "slug": "listed-md-muhaiminul-islam-shihab",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Php, Laravel, Next.Js, Mysql.. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://muhaiminshihab.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

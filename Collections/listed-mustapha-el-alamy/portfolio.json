@@ -1,0 +1,17 @@
+{
+  "name": "Mustapha El Alamy",
+  "title": "Mustapha El Alamy, Full Stack Software Engineer",
+  "slug": "listed-mustapha-el-alamy",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://alamy.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

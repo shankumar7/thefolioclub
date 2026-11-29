@@ -1,0 +1,17 @@
+{
+  "name": "Mydhily",
+  "title": "Mydhily, Embedded Developer | Electronics",
+  "slug": "listed-mydhily",
+  "type": "external",
+  "category": "developer",
+  "description": "Embedded Developer | Electronics. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mydhily-mr.github.io/portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

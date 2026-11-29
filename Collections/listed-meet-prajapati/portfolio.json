@@ -1,0 +1,17 @@
+{
+  "name": "Meet Prajapati",
+  "title": "Meet Prajapati, Lead Mobile Engineer | Android, AI, Flutter, React Native",
+  "slug": "listed-meet-prajapati",
+  "type": "external",
+  "category": "developer",
+  "description": "Lead Mobile Engineer | Android, AI, Flutter, React Native. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://meetprajapati.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

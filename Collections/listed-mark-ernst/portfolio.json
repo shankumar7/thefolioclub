@@ -1,0 +1,17 @@
+{
+  "name": "Mark Ernst",
+  "title": "Mark Ernst, Freelance Senior Full Stack Software Engineer at Cyntax | .N",
+  "slug": "listed-mark-ernst",
+  "type": "external",
+  "category": "developer",
+  "description": "Freelance Senior Full Stack Software Engineer at Cyntax | .N. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://cyntax.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

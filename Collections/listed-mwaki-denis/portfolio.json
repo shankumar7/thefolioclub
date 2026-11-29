@@ -1,0 +1,17 @@
+{
+  "name": "Mwaki Denis",
+  "title": "Mwaki Denis, Prompt AI",
+  "slug": "listed-mwaki-denis",
+  "type": "external",
+  "category": "developer",
+  "description": "Prompt AI. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mwakidenis.pages.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

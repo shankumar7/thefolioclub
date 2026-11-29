@@ -1,0 +1,17 @@
+{
+  "name": "Md Usman Ansari",
+  "title": "Md Usman Ansari's portfolio",
+  "slug": "listed-md-usman-ansari",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mdusmanansari.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

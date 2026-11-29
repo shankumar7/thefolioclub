@@ -1,0 +1,17 @@
+{
+  "name": "Martin Barker",
+  "title": "Martin Barker's portfolio",
+  "slug": "listed-martin-barker",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://martinbarker.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

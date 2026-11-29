@@ -1,0 +1,17 @@
+{
+  "name": "Md Nuruzzaman",
+  "title": "Md Nuruzzaman, Frontend Developer",
+  "slug": "listed-md-nuruzzaman",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mdnuruzzamandev.web.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

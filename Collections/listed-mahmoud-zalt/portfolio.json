@@ -1,0 +1,17 @@
+{
+  "name": "Mahmoud Zalt",
+  "title": "Mahmoud Zalt, Full Stack Engineer | Software Architect | Ai Engineer | Tec",
+  "slug": "listed-mahmoud-zalt",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Engineer | Software Architect | Ai Engineer | Tec. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zalt.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

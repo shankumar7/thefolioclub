@@ -1,0 +1,17 @@
+{
+  "name": "Madhuravas",
+  "title": "Madhuravas, Mern Stack Developer",
+  "slug": "listed-madhuravas",
+  "type": "external",
+  "category": "developer",
+  "description": "Mern Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.madhuravas.online/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

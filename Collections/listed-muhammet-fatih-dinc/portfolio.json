@@ -1,0 +1,17 @@
+{
+  "name": "Muhammet Fatih Di̇Nç",
+  "title": "Muhammet Fatih Di̇Nç's portfolio",
+  "slug": "listed-muhammet-fatih-dinc",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://mfatihdinc.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

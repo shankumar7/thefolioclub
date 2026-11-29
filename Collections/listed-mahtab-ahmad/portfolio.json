@@ -1,0 +1,17 @@
+{
+  "name": "Mahtab Ahmad",
+  "title": "Mahtab Ahmad, Machine Learning Engineer",
+  "slug": "listed-mahtab-ahmad",
+  "type": "external",
+  "category": "developer",
+  "description": "Machine Learning Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-1-0xhg.onrender.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

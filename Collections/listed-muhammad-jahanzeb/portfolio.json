@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Jahanzeb",
+  "title": "Muhammad Jahanzeb, Mobile App Developer | React Native | Expo | Kotlin | NodeJS",
+  "slug": "listed-muhammad-jahanzeb",
+  "type": "external",
+  "category": "developer",
+  "description": "Mobile App Developer | React Native | Expo | Kotlin | NodeJS. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jahanzeb.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

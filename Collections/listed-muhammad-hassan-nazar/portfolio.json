@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Hassan Nazar",
+  "title": "Muhammad Hassan Nazar's portfolio",
+  "slug": "listed-muhammad-hassan-nazar",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hassannazar72.github.io/portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

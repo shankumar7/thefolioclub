@@ -1,0 +1,17 @@
+{
+  "name": "Mahatab Hossen Sudip",
+  "title": "Mahatab Hossen Sudip, MERN Stack Developer",
+  "slug": "listed-mahatab-hossen-sudip",
+  "type": "external",
+  "category": "developer",
+  "description": "MERN Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://sudipmhx.pro.bd/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

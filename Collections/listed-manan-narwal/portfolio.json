@@ -1,0 +1,17 @@
+{
+  "name": "Manan Narwal",
+  "title": "Manan Narwal, Full Stack | App | Web",
+  "slug": "listed-manan-narwal",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack | App | Web. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://manannarwal.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Madhurima Rawat",
+  "title": "Madhurima Rawat, Data Scientist & Frontend Developer",
+  "slug": "listed-madhurima-rawat",
+  "type": "external",
+  "category": "developer",
+  "description": "Data Scientist & Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://madhurimarawat.github.io/Portfolio-Website",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

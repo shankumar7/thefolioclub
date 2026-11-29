@@ -1,0 +1,17 @@
+{
+  "name": "Min Khant Kyaw",
+  "title": "Min Khant Kyaw, Front-End Developer",
+  "slug": "listed-min-khant-kyaw",
+  "type": "external",
+  "category": "developer",
+  "description": "Front-End Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://min-khant-kyaw-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

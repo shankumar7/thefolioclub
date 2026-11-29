@@ -1,0 +1,17 @@
+{
+  "name": "Masud Rana Shawon Light",
+  "title": "Masud Rana Shawon Light's portfolio",
+  "slug": "listed-masud-rana-shawon-light",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://masudranashawon.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
