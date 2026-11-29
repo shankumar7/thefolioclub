@@ -1,0 +1,17 @@
+{
+  "name": "Jay Gaha",
+  "title": "Jay Gaha, Full Stack Developer",
+  "slug": "listed-jay-gaha",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jaygaha.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

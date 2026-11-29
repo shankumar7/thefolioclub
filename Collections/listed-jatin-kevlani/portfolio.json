@@ -1,0 +1,17 @@
+{
+  "name": "Jatin Kevlani",
+  "title": "Jatin Kevlani, Full Stack Developer | AI/ML Enginner | IoT Engineer",
+  "slug": "listed-jatin-kevlani",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | AI/ML Enginner | IoT Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jatin-kevlani.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

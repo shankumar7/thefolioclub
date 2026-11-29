@@ -1,0 +1,17 @@
+{
+  "name": "Joy Biswas",
+  "title": "Joy Biswas, Backend Developer",
+  "slug": "listed-joy-biswas",
+  "type": "external",
+  "category": "developer",
+  "description": "Backend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://joybtw.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Jithin Vijayan",
+  "title": "Jithin Vijayan, Lead Software Engineer / Full Stack Developer (React / Node ",
+  "slug": "listed-jithin-vijayan",
+  "type": "external",
+  "category": "developer",
+  "description": "Lead Software Engineer / Full Stack Developer (React / Node . A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jithin.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

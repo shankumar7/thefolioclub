@@ -1,0 +1,17 @@
+{
+  "name": "Jainex Patel",
+  "title": "Jainex Patel's portfolio",
+  "slug": "listed-jainex-patel",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jainex.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

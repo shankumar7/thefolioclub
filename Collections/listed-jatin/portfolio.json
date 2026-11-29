@@ -1,0 +1,17 @@
+{
+  "name": "Jatin",
+  "title": "Jatin, Full Stack Developer | .Net + React",
+  "slug": "listed-jatin",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | .Net + React. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jating07925.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

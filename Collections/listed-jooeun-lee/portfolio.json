@@ -1,0 +1,17 @@
+{
+  "name": "Jooeun Lee",
+  "title": "Jooeun Lee, Web Developer | UI/UX Designer",
+  "slug": "listed-jooeun-lee",
+  "type": "external",
+  "category": "developer",
+  "description": "Web Developer | UI/UX Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jooeunlee.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

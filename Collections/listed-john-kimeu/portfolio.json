@@ -1,0 +1,17 @@
+{
+  "name": "John Kimeu",
+  "title": "John Kimeu, Front-End Developer & Creative",
+  "slug": "listed-john-kimeu",
+  "type": "external",
+  "category": "developer",
+  "description": "Front-End Developer & Creative. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kimeu-johnn.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

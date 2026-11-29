@@ -1,0 +1,17 @@
+{
+  "name": "Jake Ginesin",
+  "title": "Jake Ginesin's portfolio",
+  "slug": "listed-jake-ginesin",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jakegines.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

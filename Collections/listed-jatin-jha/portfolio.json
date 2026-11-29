@@ -1,0 +1,17 @@
+{
+  "name": "Jatin Jha",
+  "title": "Jatin Jha's portfolio",
+  "slug": "listed-jatin-jha",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jatin0jha.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

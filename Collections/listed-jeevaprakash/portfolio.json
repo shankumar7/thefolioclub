@@ -1,0 +1,17 @@
+{
+  "name": "Jeevaprakash",
+  "title": "Jeevaprakash, Software Developer",
+  "slug": "listed-jeevaprakash",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://c1ph3rj.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

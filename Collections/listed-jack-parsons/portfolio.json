@@ -1,0 +1,17 @@
+{
+  "name": "Jack Parsons",
+  "title": "Jack Parsons's portfolio",
+  "slug": "listed-jack-parsons",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jackparsonss.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

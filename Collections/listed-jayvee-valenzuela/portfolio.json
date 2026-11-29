@@ -1,0 +1,17 @@
+{
+  "name": "Jayvee Valenzuela",
+  "title": "Jayvee Valenzuela's portfolio",
+  "slug": "listed-jayvee-valenzuela",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jayveepvalenzuela.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

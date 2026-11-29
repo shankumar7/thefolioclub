@@ -1,0 +1,17 @@
+{
+  "name": "Jeff Cardinal",
+  "title": "Jeff Cardinal, Software Engineer | Designer",
+  "slug": "listed-jeff-cardinal",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jeffcardinal.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

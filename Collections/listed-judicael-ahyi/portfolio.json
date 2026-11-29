@@ -1,0 +1,17 @@
+{
+  "name": "Judicaël Ahyi",
+  "title": "Judicaël Ahyi's portfolio",
+  "slug": "listed-judicael-ahyi",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://judicael-ahyi.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

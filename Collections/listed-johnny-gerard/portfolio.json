@@ -1,0 +1,17 @@
+{
+  "name": "Johnny Gérard",
+  "title": "Johnny Gérard, Frontend Engineer",
+  "slug": "listed-johnny-gerard",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.jgerard.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

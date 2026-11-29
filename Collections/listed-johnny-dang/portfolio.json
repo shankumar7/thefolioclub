@@ -1,0 +1,17 @@
+{
+  "name": "Johnny Dang",
+  "title": "Johnny Dang, Full Stack Developer",
+  "slug": "listed-johnny-dang",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dnh2703.work/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

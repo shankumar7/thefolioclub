@@ -1,0 +1,17 @@
+{
+  "name": "Jatin Sharma",
+  "title": "Jatin Sharma's portfolio",
+  "slug": "listed-jatin-sharma",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://j471n.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

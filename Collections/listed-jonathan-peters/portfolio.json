@@ -1,0 +1,17 @@
+{
+  "name": "Jonathan Peters",
+  "title": "Jonathan Peters, Front End Developer",
+  "slug": "listed-jonathan-peters",
+  "type": "external",
+  "category": "developer",
+  "description": "Front End Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://github.com/QMS85/MyPortfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

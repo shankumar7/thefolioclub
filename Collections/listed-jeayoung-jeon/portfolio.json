@@ -1,0 +1,17 @@
+{
+  "name": "Jeayoung Jeon",
+  "title": "Jeayoung Jeon, GenAi/Mlops Engineer",
+  "slug": "listed-jeayoung-jeon",
+  "type": "external",
+  "category": "developer",
+  "description": "GenAi/Mlops Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jyje.online/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

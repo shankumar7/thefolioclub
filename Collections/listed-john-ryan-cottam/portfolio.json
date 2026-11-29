@@ -1,0 +1,17 @@
+{
+  "name": "John Ryan Cottam",
+  "title": "John Ryan Cottam's portfolio",
+  "slug": "listed-john-ryan-cottam",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://johnryancottam.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Jahidul Islam",
+  "title": "Jahidul Islam, Digital Marketing & SEO Specialist",
+  "slug": "listed-jahidul-islam",
+  "type": "external",
+  "category": "developer",
+  "description": "Digital Marketing & SEO Specialist. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://xahidex.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

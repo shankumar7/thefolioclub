@@ -1,0 +1,17 @@
+{
+  "name": "Jason Cameron",
+  "title": "Jason Cameron, Repo",
+  "slug": "listed-jason-cameron",
+  "type": "external",
+  "category": "developer",
+  "description": "Repo. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jsn.cam/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
