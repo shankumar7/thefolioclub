@@ -2,57 +2,41 @@ import Link from "next/link";
 import PortfolioVisual from "@/components/PortfolioVisual";
 import type { Portfolio } from "@/lib/types";
 
-// The home page's one authored moment: five folios dealt out of a stack.
-// Final positions per card (fanned, overlapping). The CSS keyframe in
-// globals.css animates from the stacked origin to these values, once.
-const LAYOUT = [
-  { x: "-34%", y: "10%", r: "-9deg" },
-  { x: "-17%", y: "2%", r: "-4deg" },
-  { x: "0%", y: "-2%", r: "0deg" },
-  { x: "17%", y: "3%", r: "4.5deg" },
-  { x: "34%", y: "11%", r: "9deg" },
+// The hero visual: the three newest folios, the latest one large. On load the
+// two smaller cards are dealt out from under the lead card (globals.css,
+// .deck-card); at rest nothing tilts or overlaps.
+const DEAL_FROM = [
+  { fx: "0", fy: "0" },
+  { fx: "50%", fy: "-110%" },
+  { fx: "-50%", fy: "-110%" },
 ];
 
 export default function HeroDeck({ portfolios }: { portfolios: Portfolio[] }) {
-  const cards = portfolios.slice(0, 5);
-  // Put the newest in the middle, on top.
-  const order = [3, 1, 0, 2, 4].filter((i) => i < cards.length).map((i) => cards[i]);
+  const [lead, ...rest] = portfolios.slice(0, 3);
+  if (!lead) return null;
+  const cards = [lead, ...rest];
+
   return (
-    // --spread narrows the fan on small screens so the outer cards stay inside the margins.
-    <div className="relative mx-auto aspect-[5/4] w-full max-w-[560px] [--spread:0.58] sm:[--spread:0.8] lg:[--spread:1]">
-      {order.map((p, i) => {
-        const l = LAYOUT[i + Math.floor((5 - order.length) / 2)];
-        return (
-          <Link
-            key={p.slug}
-            href={`/portfolio/${p.slug}/`}
-            className="deck-card group absolute left-[22%] top-[18%] block w-[56%] origin-bottom transition-[translate,box-shadow] duration-hover ease-out hover:z-20 motion-safe:hover:[translate:0_-10px] focus-visible:z-20"
-            style={
-              {
-                "--x": l.x,
-                "--y": l.y,
-                "--r": l.r,
-                "--i": i,
-                zIndex: i === 2 ? 10 : 5 - Math.abs(2 - i),
-              } as React.CSSProperties
-            }
-            aria-label={`${p.title} by ${p.name}`}
-          >
-            <span className="block overflow-hidden rounded-lg border border-line bg-card shadow-frame">
-              <span className="block aspect-[16/10] overflow-hidden">
-                <PortfolioVisual portfolio={p} eager />
-              </span>
-              {/* Only the top card carries a caption; the fanned cards behind it show their sites. */}
-              {i === 2 && (
-                <span className="flex items-center justify-between gap-2 border-t border-line px-3 py-2">
-                  <span className="truncate text-micro font-medium text-ink">{p.name}</span>
-                  <span className="font-mono text-micro text-ink-soft">No. {p.accession}</span>
-                </span>
-              )}
+    <div className="grid grid-cols-2 gap-4">
+      {cards.map((p, i) => (
+        <Link
+          key={p.slug}
+          href={`/portfolio/${p.slug}/`}
+          className={`deck-card group block ${i === 0 ? "z-10 col-span-2" : ""}`}
+          style={{ "--i": i, "--fx": DEAL_FROM[i].fx, "--fy": DEAL_FROM[i].fy } as React.CSSProperties}
+          aria-label={`${p.title} by ${p.name}`}
+        >
+          <span className="block overflow-hidden rounded-lg border border-line bg-card transition-[border-color,box-shadow,transform] duration-hover ease-out group-hover:border-ink/25 group-hover:shadow-lift motion-safe:group-hover:-translate-y-0.5">
+            <span className="block aspect-[16/10] overflow-hidden border-b border-line">
+              <PortfolioVisual portfolio={p} eager zoomOnHover />
             </span>
-          </Link>
-        );
-      })}
+            <span className="flex items-center justify-between gap-3 px-3 py-2.5">
+              <span className="truncate text-micro font-medium text-ink">{i === 0 ? p.title : p.name}</span>
+              <span className="shrink-0 font-mono text-micro text-ink-soft">No. {p.accession}</span>
+            </span>
+          </span>
+        </Link>
+      ))}
     </div>
   );
 }
