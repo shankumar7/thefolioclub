@@ -1,0 +1,30 @@
+{
+  "name": "Zainab Olatunji",
+  "title": "Sidebar in Graphite",
+  "slug": "preset-sidebar-graphite",
+  "type": "static",
+  "category": "student",
+  "description": "A two-column layout: a sticky profile with section links that highlight as you scroll, and a long reading column. Graphite style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "sidebar",
+    "two-column",
+    "sticky-nav",
+    "minimal",
+    "light",
+    "blue"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "sidebar",
+    "style": "graphite",
+    "person": "zainab"
+  }
+}

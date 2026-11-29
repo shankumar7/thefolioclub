@@ -1,0 +1,30 @@
+{
+  "name": "Marguerite Delaunay",
+  "title": "Sidebar in Swiss",
+  "slug": "preset-sidebar-swiss",
+  "type": "static",
+  "category": "creative",
+  "description": "A two-column layout: a sticky profile with section links that highlight as you scroll, and a long reading column. Swiss style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "sidebar",
+    "two-column",
+    "sticky-nav",
+    "swiss",
+    "grid",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "sidebar",
+    "style": "swiss",
+    "person": "marguerite"
+  }
+}

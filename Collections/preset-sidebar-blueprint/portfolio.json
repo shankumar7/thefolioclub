@@ -1,0 +1,30 @@
+{
+  "name": "Kwame Asante",
+  "title": "Sidebar in Blueprint",
+  "slug": "preset-sidebar-blueprint",
+  "type": "static",
+  "category": "developer",
+  "description": "A two-column layout: a sticky profile with section links that highlight as you scroll, and a long reading column. Blueprint style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "sidebar",
+    "two-column",
+    "sticky-nav",
+    "blueprint",
+    "technical",
+    "monospace"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "sidebar",
+    "style": "blueprint",
+    "person": "kwame"
+  }
+}

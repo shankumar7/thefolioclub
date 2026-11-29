@@ -1,0 +1,30 @@
+{
+  "name": "Tomasz Wierzbicki",
+  "title": "Sidebar in Sea glass",
+  "slug": "preset-sidebar-seaglass",
+  "type": "static",
+  "category": "developer",
+  "description": "A two-column layout: a sticky profile with section links that highlight as you scroll, and a long reading column. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "sidebar",
+    "two-column",
+    "sticky-nav",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "sidebar",
+    "style": "seaglass",
+    "person": "tomasz"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Lucía Ferrandis",
+  "title": "Sidebar in Signal",
+  "slug": "preset-sidebar-signal",
+  "type": "static",
+  "category": "data",
+  "description": "A two-column layout: a sticky profile with section links that highlight as you scroll, and a long reading column. Signal style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "sidebar",
+    "two-column",
+    "sticky-nav",
+    "brutalist",
+    "black",
+    "orange"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "sidebar",
+    "style": "signal",
+    "person": "lucia"
+  }
+}

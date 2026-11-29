@@ -1,0 +1,30 @@
+{
+  "name": "Elif Demirci",
+  "title": "Sidebar in Nocturne",
+  "slug": "preset-sidebar-nocturne",
+  "type": "static",
+  "category": "developer",
+  "description": "A two-column layout: a sticky profile with section links that highlight as you scroll, and a long reading column. Nocturne style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "sidebar",
+    "two-column",
+    "sticky-nav",
+    "dark-mode",
+    "mint",
+    "developer"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "sidebar",
+    "style": "nocturne",
+    "person": "elif"
+  }
+}

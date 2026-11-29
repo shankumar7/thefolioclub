@@ -1,0 +1,42 @@
+<!doctype html>
+<!--
+  Sidebar layout · Terracotta style · a preset from The Folio Club.
+  Everything about "Hiroshi Tanabe" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hiroshi Tanabe — Embedded systems engineer</title>
+<meta name="description" content="Firmware for machines that can&#39;t be rebooted." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-sidebar">
+<div class="wrap">
+  <aside class="side">
+    <h1>Hiroshi Tanabe</h1>
+    <p class="role">Embedded systems engineer</p>
+    <p class="muted tag">Firmware for machines that can&#39;t be rebooted.</p>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <p class="mono muted loc">Nagoya</p>
+  </aside>
+  <main>
+    <section id="about"><h2 class="sr">About</h2><p class="bio">I write C and Rust for factory robots and sensors. Most of my bugs are measured in microseconds and found with an oscilloscope.</p><p class="muted">Currently: Porting a motor driver from C to Rust, one ISR at a time.</p></section>
+    <section id="experience"><h2 class="sr">Experience</h2>
+      <article class="row"><p class="mono muted when">2022 — now</p><div><h3>Firmware engineer · <span class="org">Asahi Motion</span></h3><p class="muted">Safety firmware for collaborative robots.</p></div></article><article class="row"><p class="mono muted when">2019 — 2022</p><div><h3>Embedded developer · <span class="org">Tokai Sensors</span></h3><p class="muted">Low-power sensor nodes on coin cells.</p></div></article><article class="row"><p class="mono muted when">2017 — 2019</p><div><h3>Research assistant · <span class="org">Nagoya Institute of Technology</span></h3><p class="muted">Motor control for small legged robots.</p></div></article>
+      <p class="edu muted">M.Eng. Mechatronics, Nagoya Institute of Technology</p>
+    </section>
+    <section id="projects"><h2 class="sr">Projects</h2>
+      <a class="row card" href="#"><p class="mono muted when">2026</p><div><h3>torque-guard <span class="arrow" aria-hidden="true">↗</span></h3><p class="muted">Motor-current watchdog that stops a robot arm within 4 ms of a collision.</p><ul class="chips"><li>C</li><li>FreeRTOS</li></ul></div></a><a class="row card" href="#"><p class="mono muted when">2025</p><div><h3>canlog <span class="arrow" aria-hidden="true">↗</span></h3><p class="muted">A pocket CAN-bus logger with a web UI, running on a $6 board.</p><ul class="chips"><li>Rust</li><li>embassy</li></ul></div></a><a class="row card" href="#"><p class="mono muted when">2024</p><div><h3>kiln-pid <span class="arrow" aria-hidden="true">↗</span></h3><p class="muted">Open-source kiln controller used by ceramic studios in nine countries.</p><ul class="chips"><li>C</li><li>KiCad</li></ul></div></a><a class="row card" href="#"><p class="mono muted when">2023</p><div><h3>bootfix <span class="arrow" aria-hidden="true">↗</span></h3><p class="muted">A bootloader that survives power loss mid-update, verified with fault injection.</p><ul class="chips"><li>C</li></ul></div></a>
+    </section>
+    <section id="contact"><h2 class="sr">Contact</h2><p class="bio">Open to good problems. <a href="mailto:hiroshi@example.com">hiroshi@example.com</a></p><p class="preset-note">Preset from The Folio Club · Hiroshi Tanabe is sample content · replace it with yours</p></section>
+  </main>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "name": "Saoirse Kehoe",
+  "title": "Sidebar in Forest",
+  "slug": "preset-sidebar-forest",
+  "type": "static",
+  "category": "designer",
+  "description": "A two-column layout: a sticky profile with section links that highlight as you scroll, and a long reading column. Forest style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "sidebar",
+    "two-column",
+    "sticky-nav",
+    "green",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "sidebar",
+    "style": "forest",
+    "person": "saoirse"
+  }
+}

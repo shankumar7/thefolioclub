@@ -1,0 +1,30 @@
+{
+  "name": "Yusra Haddad",
+  "title": "Sidebar in Citrus",
+  "slug": "preset-sidebar-citrus",
+  "type": "static",
+  "category": "developer",
+  "description": "A two-column layout: a sticky profile with section links that highlight as you scroll, and a long reading column. Citrus style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "sidebar",
+    "two-column",
+    "sticky-nav",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "sidebar",
+    "style": "citrus",
+    "person": "yusra"
+  }
+}
