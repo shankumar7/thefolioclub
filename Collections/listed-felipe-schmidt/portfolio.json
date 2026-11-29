@@ -1,0 +1,17 @@
+{
+  "name": "Felipe Schmidt",
+  "title": "Felipe Schmidt, Front-End Developer",
+  "slug": "listed-felipe-schmidt",
+  "type": "external",
+  "category": "developer",
+  "description": "Front-End Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://felipeschmidt.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Fabien Laurence",
+  "title": "Fabien Laurence, Full Stack Developer | TypeScript / Python / C#",
+  "slug": "listed-fabien-laurence",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | TypeScript / Python / C#. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://fabienlaurence.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

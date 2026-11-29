@@ -1,0 +1,17 @@
+{
+  "name": "Farindra Bhandari",
+  "title": "Farindra Bhandari's portfolio",
+  "slug": "listed-farindra-bhandari",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://fbb.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

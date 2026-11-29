@@ -1,0 +1,17 @@
+{
+  "name": "Florian Giacinti",
+  "title": "Florian Giacinti, Software Developer",
+  "slug": "listed-florian-giacinti",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://florian.giacinti.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

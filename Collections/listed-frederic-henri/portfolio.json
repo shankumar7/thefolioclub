@@ -1,0 +1,17 @@
+{
+  "name": "Frederic Henri",
+  "title": "Frederic Henri's portfolio",
+  "slug": "listed-frederic-henri",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://cloud06.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

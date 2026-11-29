@@ -1,0 +1,17 @@
+{
+  "name": "Franck Galliod",
+  "title": "Franck Galliod, Full Stack & Webflow Developer",
+  "slug": "listed-franck-galliod",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack & Webflow Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.franckwebpro.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

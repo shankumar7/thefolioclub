@@ -1,0 +1,17 @@
+{
+  "name": "Fikri Izzuddin",
+  "title": "Fikri Izzuddin, Technical Lead | System Architect & Web3",
+  "slug": "listed-fikri-izzuddin",
+  "type": "external",
+  "category": "developer",
+  "description": "Technical Lead | System Architect & Web3. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://oyi77.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

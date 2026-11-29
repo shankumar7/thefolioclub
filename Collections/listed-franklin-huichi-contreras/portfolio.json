@@ -1,0 +1,17 @@
+{
+  "name": "Franklin Huichi Contreras",
+  "title": "Franklin Huichi Contreras's portfolio",
+  "slug": "listed-franklin-huichi-contreras",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://franh20.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

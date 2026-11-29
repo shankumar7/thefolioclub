@@ -1,0 +1,17 @@
+{
+  "name": "Fayed Ishtar Chowdhury",
+  "title": "Fayed Ishtar Chowdhury, Full Stack Developer",
+  "slug": "listed-fayed-ishtar-chowdhury",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-fayed.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

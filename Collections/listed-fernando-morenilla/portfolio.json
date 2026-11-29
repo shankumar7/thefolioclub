@@ -1,0 +1,17 @@
+{
+  "name": "Fernando Morenilla",
+  "title": "Fernando Morenilla, Front End Developer",
+  "slug": "listed-fernando-morenilla",
+  "type": "external",
+  "category": "developer",
+  "description": "Front End Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://fmorenil.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

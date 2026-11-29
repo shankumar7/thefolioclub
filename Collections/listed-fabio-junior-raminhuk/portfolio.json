@@ -1,0 +1,17 @@
+{
+  "name": "Fabio Junior Raminhuk",
+  "title": "Fabio Junior Raminhuk's portfolio",
+  "slug": "listed-fabio-junior-raminhuk",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://fabra.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
