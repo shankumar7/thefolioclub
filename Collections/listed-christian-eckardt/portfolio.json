@@ -1,0 +1,17 @@
+{
+  "name": "Christian Eckardt",
+  "title": "Christian Eckardt, Full Stack Developer",
+  "slug": "listed-christian-eckardt",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://eckeecke.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

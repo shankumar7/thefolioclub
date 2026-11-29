@@ -1,0 +1,17 @@
+{
+  "name": "ChickyHuynh",
+  "title": "ChickyHuynh, Junior Flutter Dev",
+  "slug": "listed-chickyhuynh",
+  "type": "external",
+  "category": "developer",
+  "description": "Junior Flutter Dev. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chickyhuynhprojects.xo.je/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

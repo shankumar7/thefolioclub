@@ -1,0 +1,17 @@
+{
+  "name": "Charles Ouimet",
+  "title": "Charles Ouimet, Backend Developer",
+  "slug": "listed-charles-ouimet",
+  "type": "external",
+  "category": "developer",
+  "description": "Backend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ouimet.info/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

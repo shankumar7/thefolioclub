@@ -1,0 +1,17 @@
+{
+  "name": "Crisbelo Neto",
+  "title": "Crisbelo Neto, Software Engineer",
+  "slug": "listed-crisbelo-neto",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://crisbeloneto.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

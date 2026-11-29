@@ -1,0 +1,17 @@
+{
+  "name": "Chuck Smith",
+  "title": "Chuck Smith's portfolio",
+  "slug": "listed-chuck-smith",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://eclecticcoding.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Chiragchrg",
+  "title": "Chiragchrg, Full Stack Developer",
+  "slug": "listed-chiragchrg",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chiragchrg.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

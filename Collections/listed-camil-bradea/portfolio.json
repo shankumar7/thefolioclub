@@ -1,0 +1,17 @@
+{
+  "name": "Camil Bradea",
+  "title": "Camil Bradea, Senior Full Stack Engineer | TypeScript, React, Laravel, Doc",
+  "slug": "listed-camil-bradea",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Full Stack Engineer | TypeScript, React, Laravel, Doc. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://bradeac.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

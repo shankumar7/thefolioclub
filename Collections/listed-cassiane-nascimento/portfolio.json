@@ -1,0 +1,17 @@
+{
+  "name": "Cassiane Nascimento",
+  "title": "Cassiane Nascimento's portfolio",
+  "slug": "listed-cassiane-nascimento",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://cassymari.github.io/Portfolio-profissional/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

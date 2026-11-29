@@ -1,0 +1,17 @@
+{
+  "name": "Chamindu Wn",
+  "title": "Chamindu Wn, Mern Stack Developer | Mobile App Developer (Flutter/ Kotlin",
+  "slug": "listed-chamindu-wn",
+  "type": "external",
+  "category": "developer",
+  "description": "Mern Stack Developer | Mobile App Developer (Flutter/ Kotlin. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chamindu-wn.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Conor Crutchley",
+  "title": "Conor Crutchley, Front-End Developer",
+  "slug": "listed-conor-crutchley",
+  "type": "external",
+  "category": "developer",
+  "description": "Front-End Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-for-conor-crutchley.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

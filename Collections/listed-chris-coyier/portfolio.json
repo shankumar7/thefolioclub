@@ -1,0 +1,17 @@
+{
+  "name": "Chris Coyier",
+  "title": "Chris Coyier, Co-Founder Of Codepen",
+  "slug": "listed-chris-coyier",
+  "type": "external",
+  "category": "developer",
+  "description": "Co-Founder Of Codepen. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chriscoyier.net/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

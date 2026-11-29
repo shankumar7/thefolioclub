@@ -1,0 +1,17 @@
+{
+  "name": "Chris Otto",
+  "title": "Chris Otto's portfolio",
+  "slug": "listed-chris-otto",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chrisotto.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

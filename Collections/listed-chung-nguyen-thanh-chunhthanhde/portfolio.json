@@ -1,0 +1,17 @@
+{
+  "name": "Chung Nguyen Thanh Chunhthanhde",
+  "title": "Chung Nguyen Thanh Chunhthanhde's portfolio",
+  "slug": "listed-chung-nguyen-thanh-chunhthanhde",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chunhthanhde.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

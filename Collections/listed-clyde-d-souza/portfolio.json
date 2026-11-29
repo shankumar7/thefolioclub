@@ -1,0 +1,17 @@
+{
+  "name": "Clyde D'Souza",
+  "title": "Clyde D'Souza's portfolio",
+  "slug": "listed-clyde-d-souza",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://clydedsouza.net/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

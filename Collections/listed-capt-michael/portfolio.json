@@ -1,0 +1,17 @@
+{
+  "name": "Capt Michael",
+  "title": "Capt Michael, Mern Full Stack Developer",
+  "slug": "listed-capt-michael",
+  "type": "external",
+  "category": "developer",
+  "description": "Mern Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://captmichael.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

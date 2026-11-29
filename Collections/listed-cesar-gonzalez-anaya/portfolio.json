@@ -1,0 +1,17 @@
+{
+  "name": "Cesar Gonzalez Anaya",
+  "title": "Cesar Gonzalez Anaya, Full Stack Developer",
+  "slug": "listed-cesar-gonzalez-anaya",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.caesarcode.com.mx/index.html",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

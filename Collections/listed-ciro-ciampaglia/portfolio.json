@@ -1,0 +1,17 @@
+{
+  "name": "Ciro Ciampaglia",
+  "title": "Ciro Ciampaglia's portfolio",
+  "slug": "listed-ciro-ciampaglia",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://cirociampaglia.it/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

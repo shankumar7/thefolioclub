@@ -1,0 +1,17 @@
+{
+  "name": "Claudia Freitas",
+  "title": "Claudia Freitas, Product Owner | Project Manager | Digital Marketer",
+  "slug": "listed-claudia-freitas",
+  "type": "external",
+  "category": "developer",
+  "description": "Product Owner | Project Manager | Digital Marketer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://icfclaudia.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

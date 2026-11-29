@@ -1,0 +1,17 @@
+{
+  "name": "Carlos Rojas",
+  "title": "Carlos Rojas, Full Stack Developer | Aspiring Software Engineer",
+  "slug": "listed-carlos-rojas",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Aspiring Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://carlos-rojas-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

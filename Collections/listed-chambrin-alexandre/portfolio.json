@@ -1,0 +1,17 @@
+{
+  "name": "Chambrin Alexandre",
+  "title": "Chambrin Alexandre's portfolio",
+  "slug": "listed-chambrin-alexandre",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chambrin.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

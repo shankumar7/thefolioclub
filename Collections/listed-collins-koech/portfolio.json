@@ -1,0 +1,17 @@
+{
+  "name": "Collins Koech",
+  "title": "Collins Koech's portfolio",
+  "slug": "listed-collins-koech",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://collinskoechportfolio.web.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

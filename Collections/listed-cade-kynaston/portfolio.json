@@ -1,0 +1,17 @@
+{
+  "name": "Cade Kynaston",
+  "title": "Cade Kynaston's portfolio",
+  "slug": "listed-cade-kynaston",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://cade.codes/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

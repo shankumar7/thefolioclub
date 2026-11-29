@@ -1,0 +1,17 @@
+{
+  "name": "Chetanya Kandhari",
+  "title": "Chetanya Kandhari's portfolio",
+  "slug": "listed-chetanya-kandhari",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://availchet.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

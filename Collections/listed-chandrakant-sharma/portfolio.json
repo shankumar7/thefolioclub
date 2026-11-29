@@ -1,0 +1,17 @@
+{
+  "name": "Chandrakant Sharma",
+  "title": "Chandrakant Sharma, Software Engineer | Remote Engineer",
+  "slug": "listed-chandrakant-sharma",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Remote Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ichandrasharma.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

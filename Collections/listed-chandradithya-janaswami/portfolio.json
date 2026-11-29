@@ -1,0 +1,17 @@
+{
+  "name": "Chandradithya Janaswami",
+  "title": "Chandradithya Janaswami, Undergrad, SWE and OSC",
+  "slug": "listed-chandradithya-janaswami",
+  "type": "external",
+  "category": "developer",
+  "description": "Undergrad, SWE and OSC. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chandradithya.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Chanhdai",
+  "title": "Chanhdai's portfolio",
+  "slug": "listed-chanhdai",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://chanhdai.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
