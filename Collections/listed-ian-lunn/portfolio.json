@@ -1,0 +1,17 @@
+{
+  "name": "Ian Lunn",
+  "title": "Ian Lunn, Frontend Developer | Responsive Web Specialist",
+  "slug": "listed-ian-lunn",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer | Responsive Web Specialist. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ianlunn.co.uk/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

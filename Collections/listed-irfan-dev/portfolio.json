@@ -1,0 +1,17 @@
+{
+  "name": "Irfan.Dev",
+  "title": "Irfan.Dev, Frontend Developer",
+  "slug": "listed-irfan-dev",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://irfan-devs.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ishaan Ray",
+  "title": "Ishaan Ray, Full Stack Developer | AI Engineer",
+  "slug": "listed-ishaan-ray",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://galaxir.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
