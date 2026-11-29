@@ -1,13 +1,20 @@
 {
-  "palettes": [
-    "white-link-blue"
-  ],
-  "types": [
-    "familjen"
-  ],
-  "dealt": [
-    "familjen",
-    "urbanist",
-    "schibsted"
-  ]
+ "palettes": [
+  "white-link-blue"
+ ],
+ "types": [
+  "familjen"
+ ],
+ "dealt": [
+  "familjen",
+  "urbanist",
+  "schibsted"
+ ],
+ "moments": [
+  {
+   "id": "iris-opens",
+   "at": "2026-11-29T05:38:22.727Z",
+   "seed": "8152e375"
+  }
+ ]
 }

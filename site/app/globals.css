@@ -10,12 +10,18 @@
   --c-card: 255 255 255;
   --c-sunk: 244 244 244;
   --c-ink: 17 17 17;
-  --c-ink-soft: 107 107 107;
+  --c-ink-soft: 82 82 82;
   --c-ink-faint: 163 163 163;
   --c-line: 226 226 226;
   --c-accent: 26 75 224;
   --c-accent-soft: 230 236 252;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Bridge for the tasteskill kit's moment CSS (public/assets/moments), which reads these names. */
+  --p-bg: rgb(var(--c-paper));
+  --p-surface: rgb(var(--c-sunk));
+  --p-inv-bg: rgb(var(--c-ink));
+  --accent: rgb(var(--c-accent));
+  --r-lg: 8px;
   color-scheme: light;
 }
 
@@ -25,7 +31,7 @@
   --c-card: 30 30 30;
   --c-sunk: 38 38 38;
   --c-ink: 255 255 255;
-  --c-ink-soft: 154 154 154;
+  --c-ink-soft: 176 176 176;
   --c-ink-faint: 96 96 96;
   --c-line: 51 51 51;
   --c-accent: 138 164 255;
@@ -85,12 +91,12 @@
   /* The content container: its own edges are the content edges (no padding),
      so every heading, grid and row starts and ends on the same two lines. */
   .wrap {
-    width: min(100% - 2rem, 1136px);
+    width: min(100% - 2rem, 1200px);
     margin-inline: auto;
   }
   @media (min-width: 640px) {
     .wrap {
-      width: min(100% - 4rem, 1136px);
+      width: min(100% - 4rem, 1200px);
     }
   }
 
@@ -152,16 +158,22 @@
   }
 }
 
-/* --- The one authored moment: the hero deck is dealt out of a stack. --- */
+/* On the home page the close is the last screen of the page. */
+body:has(#home) footer.closing {
+  min-height: 100svh;
+}
+
+/* --- The hero entrance: three folios dealt out from under the lead card. ---
+   At rest nothing is tilted or overlapping; each card starts where the lead
+   card sits (--fx/--fy) and slides to its own place once. */
 @keyframes deal {
   from {
-    transform: translate(0, 0) rotate(0deg);
+    transform: translate(var(--fx, 0), var(--fy, 0)) scale(0.96);
   }
 }
 .deck-card {
-  transform: translate(calc(var(--x) * var(--spread, 1)), var(--y)) rotate(calc(var(--r) * var(--spread, 1)));
-  animation: deal 720ms var(--ease-out) both;
-  animation-delay: calc(var(--i) * 60ms + 120ms);
+  animation: deal 640ms var(--ease-out) both;
+  animation-delay: calc(var(--i) * 70ms + 100ms);
 }
 
 /* State changes: one motion language (expo out, transform + opacity only). */

@@ -1,26 +1,31 @@
 import Link from "next/link";
+import Script from "next/script";
 import HeroDeck from "@/components/HeroDeck";
 import Icon from "@/components/Icon";
 import PortfolioCard from "@/components/PortfolioCard";
 import { getAllPortfolios, getStats } from "@/lib/portfolios";
-import { COLLECTIONS_DIR } from "@/lib/config";
+import { BASE_PATH, COLLECTIONS_DIR } from "@/lib/config";
+
+// Page plan (tasteskill): kind software · palette white-link-blue (white card stock and biro
+// blue, the index card the club is named for) · type familjen · radius sharp ·
+// moment iris-opens on the folder section · close in the footer.
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
 const WAYS = [
   {
     icon: "code" as const,
-    title: "Your code",
+    title: "Static site",
     body: "Plain HTML, CSS and JavaScript. It runs live in the gallery, and anyone can download it.",
   },
   {
     icon: "folder" as const,
-    title: "Your build",
+    title: "Framework build",
     body: "Built with React, Vue or Svelte? Commit the build output, and your source too if you like.",
   },
   {
     icon: "link" as const,
-    title: "Just a link",
+    title: "Link only",
     body: "Keep your code private. One file with your URL gets you a card in the gallery.",
   },
 ];
@@ -28,47 +33,47 @@ const WAYS = [
 export default function HomePage() {
   const portfolios = getAllPortfolios();
   const stats = getStats();
-  const latest = portfolios.slice(0, 6);
-  const nextNo = String(portfolios.length + 1).padStart(3, "0");
+  const latest = portfolios.slice(0, 3);
 
   return (
     <>
-      {/* Hero */}
-      <section>
-        <div className="wrap grid items-center gap-12 pb-20 pt-14 sm:pt-20 lg:grid-cols-[1fr_1.05fr] lg:gap-8 lg:pb-28">
-        <div>
-          <h1 className="font-display text-display font-normal text-ink">
-            Portfolios worth stealing.
-          </h1>
-          <p className="mt-6 max-w-[34rem] text-[1.125rem] leading-relaxed text-ink-soft">
-            An open collection of personal sites built by developers and designers. Try any of them live,
-            download the code, and start yours from something real.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/gallery/" className="btn-primary !h-11 !px-5">
-              Browse the gallery
-              <Icon name="arrow-right" size={16} />
-            </Link>
-            <Link href="/submit/" className="btn-secondary !h-11 !px-5">
-              Add your portfolio
-            </Link>
+      {/* Hero: the first screen, alone */}
+      <section id="home" className="flex min-h-[calc(100svh-4rem)] items-center py-14">
+        <div className="wrap grid items-start gap-12 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-6 lg:pt-6">
+            <h1 className="font-display text-display font-normal text-ink">Portfolios worth stealing.</h1>
+            <p className="mt-6 max-w-[34rem] text-[1.125rem] leading-relaxed text-ink-soft">
+              An open collection of personal sites built by developers and designers. Try any of them live,
+              download the code, and start yours from something real.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link href="/gallery/" className="btn-primary !h-11 !px-5">
+                Browse the gallery
+                <Icon name="arrow-right" size={16} />
+              </Link>
+              <Link href="/submit/#link" className="btn-secondary !h-11 !px-5">
+                <Icon name="link" size={16} />
+                Add just a link
+              </Link>
+            </div>
+            <p className="mt-8 text-small text-ink-soft">
+              {plural(stats.portfolios, "portfolio", "portfolios")} from {plural(stats.contributors, "person", "people")}.{" "}
+              {stats.live} run live in your browser.
+            </p>
           </div>
-          <p className="mt-8 text-small text-ink-soft">
-            {plural(stats.portfolios, "portfolio", "portfolios")} from {plural(stats.contributors, "person", "people")}.{" "}
-            {stats.live} run live in your browser.
-          </p>
-        </div>
-        <HeroDeck portfolios={portfolios} />
+          <div className="lg:col-span-6">
+            <HeroDeck portfolios={portfolios} />
+          </div>
         </div>
       </section>
 
-      {/* Latest */}
+      {/* Latest: one screen */}
       {latest.length > 0 && (
-        <section className="border-t border-line bg-card/40">
-          <div className="wrap py-20 lg:py-24">
+        <section className="flex min-h-[100svh] flex-col border-t border-line py-20 lg:py-24">
+          <div className="wrap">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <h2 className="font-display text-h1 text-ink">Latest additions</h2>
-              <Link href="/gallery/" className="group inline-flex items-center gap-1.5 text-small font-medium text-ink transition-colors duration-hover hover:text-accent">
+              <Link href="/gallery/" className="group inline-flex h-11 items-center gap-1.5 text-small font-medium text-ink transition-colors duration-hover hover:text-accent">
                 All {portfolios.length} portfolios
                 <Icon name="arrow-right" size={16} className="transition-transform duration-hover ease-out motion-safe:group-hover:translate-x-0.5" />
               </Link>
@@ -84,13 +89,15 @@ export default function HomePage() {
         </section>
       )}
 
-      {/* How it works */}
-      <section className="border-t border-line">
-        <div className="wrap grid items-start gap-14 py-20 lg:grid-cols-[1fr_1fr] lg:gap-20 lg:py-28">
-          <div>
-            <h2 className="font-display text-h1 text-ink">
-              One folder each. <span className="text-ink-soft">Nothing to merge.</span>
-            </h2>
+      {/* How it works: one screen on its own ground, opened by the dealt moment */}
+      <section
+        className="flex min-h-[100svh] flex-col border-t border-line bg-sunk py-20 lg:py-24"
+        data-moment="iris-opens"
+        data-moment-opts='{"from": "base"}'
+      >
+        <div className="wrap grid items-start gap-14 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-6 lg:pr-8">
+            <h2 className="font-display text-h1 text-ink">One folder per contributor</h2>
             <p className="mt-5 max-w-prose text-ink-soft">
               Your portfolio lives in a folder named after your GitHub username, and your pull request touches only
               that folder. There&apos;s no shared list to edit, so it can&apos;t conflict with anyone else&apos;s. A bot
@@ -99,7 +106,7 @@ export default function HomePage() {
             <ul className="mt-10 divide-y divide-line border-y border-line">
               {WAYS.map((w) => (
                 <li key={w.title} className="flex gap-4 py-5">
-                  <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-sunk text-ink">
+                  <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-card text-ink">
                     <Icon name={w.icon} size={18} />
                   </span>
                   <div>
@@ -111,8 +118,8 @@ export default function HomePage() {
             </ul>
           </div>
 
-          {/* The repo, as it really is, with the reader's folder added. */}
-          <figure className="overflow-hidden lg:mt-2 rounded-lg bg-terminal shadow-frame" aria-label="The Collections folder with your new folder in it">
+          {/* The repository as it really is, with the reader's folder added. */}
+          <figure className="app-frame overflow-hidden rounded-lg bg-terminal shadow-frame lg:col-span-6" aria-label="The Collections folder with your new folder in it">
             <div className="flex h-10 items-center border-b border-white/10 px-4 font-mono text-micro text-terminal-dim">
               thefolioclub / {COLLECTIONS_DIR}
             </div>
@@ -138,28 +145,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Close */}
-      <section className="border-t border-line bg-card/40">
-        <div className="wrap grid gap-8 py-20 lg:grid-cols-[1fr_auto] lg:items-end lg:py-24">
-          <div>
-            <h2 className="font-display text-h1 text-ink">
-              No. {nextNo} <span className="text-ink-soft">is open.</span>
-            </h2>
-            <p className="mt-4 max-w-md text-ink-soft">
-              Add your code, your build, or just your link. It takes about two minutes, and the bot will help.
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-3">
-            <Link href="/submit/" className="btn-primary !h-11 !px-5">
-              Add your portfolio
-            </Link>
-            <Link href="/submit/#link" className="btn-secondary !h-11 !px-5">
-              <Icon name="link" size={16} />
-              Add just a link
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* The kit's moment loader (MIT, tasteskill). Without it, or under reduced motion, the section simply stands. */}
+      <Script id="moments" type="module" src={`${BASE_PATH}/assets/moments/moments.js`} strategy="afterInteractive" />
     </>
   );
 }

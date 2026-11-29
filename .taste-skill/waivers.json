@@ -1,0 +1,5 @@
+[
+  {"check": "copy-cast", "target": "Priya", "reason": "Priya Nataraj is the demo portfolio from the owner's initial commit (the brief), not a name chosen in this build."},
+  {"check": "collide", "target": "li:nth-of-type(3) > article.folder-tab.group > div.flex.flex-1 > p.mt-2.line-clamp-2", "reason": "line-clamp-2 hides lines 3+ with overflow:hidden; the hidden text is measured but nothing renders over the footer (verified in a 320px screenshot)."},
+  {"check": "collide", "target": "li:nth-of-type(5) > article.folder-tab.group > div.flex.flex-1 > p.mt-2.line-clamp-2", "reason": "Same clamped description: lines past the second are hidden by overflow, so there is no visible collision with the card footer."}
+]
