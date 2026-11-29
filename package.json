@@ -16,6 +16,7 @@
     "dev": "npm --prefix site run dev",
     "build": "npm --prefix site run build",
     "test": "node --test scripts/test/*.test.mjs",
-    "build:sources": "node scripts/build-sources.mjs --all"
+    "build:sources": "node scripts/build-sources.mjs --all",
+    "presets": "node presets/generate.mjs"
   }
 }
