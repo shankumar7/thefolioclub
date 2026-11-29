@@ -9,7 +9,7 @@ import PortfolioCard from "@/components/PortfolioCard";
 import PortfolioVisual from "@/components/PortfolioVisual";
 import PreviewFrame from "@/components/PreviewFrame";
 import { getAllPortfolios, getNeighbours, getPortfolioBySlug, getPresetSiblings, getRelated, toSummary } from "@/lib/portfolios";
-import { asset, degitCommand, sourceUrl } from "@/lib/config";
+import { REPO_URL, asset, degitCommand, sourceUrl } from "@/lib/config";
 import { formatBytes, formatDate } from "@/lib/format";
 
 export const dynamicParams = false;
@@ -96,7 +96,21 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
         <div className="min-w-0">
           <h1 className="font-display text-h1 font-normal text-ink">{p.title}</h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-small text-ink-soft">
-            {p.preset ? (
+            {p.listed ? (
+              <>
+                <span className="font-medium text-ink">{p.name}</span>
+                <span>
+                  Listed from{" "}
+                  <a href={p.listed.source} target="_blank" rel="noopener noreferrer" className="text-link">
+                    {p.listed.from}
+                  </a>
+                  .{" "}
+                  <a href={`${REPO_URL}/issues/new?template=claim-listing.yml&title=${encodeURIComponent(`[Listing] ${p.slug}`)}`} target="_blank" rel="noopener noreferrer" className="text-link">
+                    Is this yours? Claim or remove it
+                  </a>
+                </span>
+              </>
+            ) : p.preset ? (
               <>
                 <span className="font-medium text-accent">Preset</span>
                 <span>Sample content for a fictional {p.category === "student" ? "student" : "professional"}, {p.name}. Swap in your own.</span>

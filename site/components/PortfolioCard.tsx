@@ -25,6 +25,10 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
             <>
               <span className="font-medium text-accent">Preset</span> · sample content
             </>
+          ) : p.listed ? (
+            <>
+              <span className="font-medium text-ink">Listed</span> · {p.host}
+            </>
           ) : (
             <>
               {p.name}

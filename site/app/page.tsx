@@ -63,7 +63,7 @@ export default function HomePage() {
               </div>
               <p className="mt-8 hidden text-small text-ink-soft sm:block">
                 {plural(stats.portfolios, "portfolio", "portfolios")} from {plural(stats.contributors, "person", "people")}.{" "}
-                Plus {stats.presets} presets to start from.
+                Plus {stats.listed} listed sites and {stats.presets} presets to start from.
               </p>
             </div>
             <div className="hero__media lg:col-span-6 lg:col-start-7">
