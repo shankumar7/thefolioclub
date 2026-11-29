@@ -1,0 +1,1 @@
+{ "name": "Dossier", "stack": "Vue", "description": "A Vue + Vite portfolio as a case file: keyboard-friendly tabs for work, experience and about, with a sortable project list.", "tech": ["Vue", "Vite", "JavaScript"], "tags": ["vue", "tabs", "interactive"], "styles": ["terracotta", "seaglass", "rosewood"] }
