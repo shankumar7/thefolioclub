@@ -3,7 +3,7 @@ import Script from "next/script";
 import HeroDeck from "@/components/HeroDeck";
 import Icon from "@/components/Icon";
 import PortfolioCard from "@/components/PortfolioCard";
-import { getAllPortfolios, getStats } from "@/lib/portfolios";
+import { getAllPortfolios, getPeoplePortfolios, getStats, toSummary } from "@/lib/portfolios";
 import { BASE_PATH, COLLECTIONS_DIR } from "@/lib/config";
 
 // Page plan (tasteskill): kind software · palette white-link-blue (white card stock and biro
@@ -31,7 +31,9 @@ const WAYS = [
 ];
 
 export default function HomePage() {
-  const portfolios = getAllPortfolios();
+  // The home page features people's work; presets are one filter away in the gallery.
+  const portfolios = getPeoplePortfolios();
+  const total = getAllPortfolios().length;
   const stats = getStats();
   const latest = portfolios.slice(0, 3);
 
@@ -61,11 +63,11 @@ export default function HomePage() {
               </div>
               <p className="mt-8 hidden text-small text-ink-soft sm:block">
                 {plural(stats.portfolios, "portfolio", "portfolios")} from {plural(stats.contributors, "person", "people")}.{" "}
-                {stats.live} run live in your browser.
+                Plus {stats.presets} presets to start from.
               </p>
             </div>
             <div className="hero__media lg:col-span-6 lg:col-start-7">
-              <HeroDeck portfolios={portfolios} />
+              <HeroDeck portfolios={portfolios.map(toSummary)} />
             </div>
           </div>
         </div>
@@ -78,14 +80,14 @@ export default function HomePage() {
             <div className="flex flex-wrap items-end justify-between gap-4">
               <h2 className="font-display text-h1 text-ink">The newest portfolios</h2>
               <Link href="/gallery/" className="group inline-flex h-11 items-center gap-1.5 text-small font-medium text-ink transition-colors duration-hover hover:text-accent">
-                All {portfolios.length} portfolios
+                All {total} portfolios
                 <Icon name="arrow-right" size={16} className="transition-transform duration-hover ease-out motion-safe:group-hover:translate-x-0.5" />
               </Link>
             </div>
             <ul className="mt-12 grid gap-x-6 gap-y-8 sm:grid-cols-2 sm:gap-y-12 lg:grid-cols-3">
               {latest.map((p) => (
                 <li key={p.slug}>
-                  <PortfolioCard portfolio={p} />
+                  <PortfolioCard portfolio={toSummary(p)} />
                 </li>
               ))}
             </ul>

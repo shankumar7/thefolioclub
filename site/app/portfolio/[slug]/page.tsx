@@ -8,7 +8,7 @@ import Icon from "@/components/Icon";
 import PortfolioCard from "@/components/PortfolioCard";
 import PortfolioVisual from "@/components/PortfolioVisual";
 import PreviewFrame from "@/components/PreviewFrame";
-import { getAllPortfolios, getNeighbours, getPortfolioBySlug, getRelated } from "@/lib/portfolios";
+import { getAllPortfolios, getNeighbours, getPortfolioBySlug, getPresetSiblings, getRelated, toSummary } from "@/lib/portfolios";
 import { asset, degitCommand, sourceUrl } from "@/lib/config";
 import { formatBytes, formatDate } from "@/lib/format";
 
@@ -39,6 +39,38 @@ const KIND: Record<string, string> = {
   external: "Link only",
 };
 
+/** Jump between a preset's siblings: same layout in other styles, same style in other layouts. */
+function PresetSwitcher({ current, sameLayout, sameStyle }: { current: string; sameLayout: { slug: string; title: string }[]; sameStyle: { slug: string; title: string }[] }) {
+  const rows = [
+    { label: "Same layout, other styles", items: sameLayout.map((o) => ({ slug: o.slug, text: o.title.split(" in ")[1] || o.title })) },
+    { label: "Same style, other layouts", items: sameStyle.map((o) => ({ slug: o.slug, text: o.title.split(" in ")[0] || o.title })) },
+  ];
+  return (
+    <div className="mt-6 grid gap-4">
+      {rows.map((r) => (
+        <nav key={r.label} aria-label={r.label}>
+          <p className="label">{r.label}</p>
+          <ul className="mt-2 flex flex-wrap gap-1.5">
+            {r.items.map((it) => (
+              <li key={it.slug}>
+                <Link
+                  href={`/portfolio/${it.slug}/`}
+                  aria-current={it.slug === current ? "page" : undefined}
+                  className={`inline-flex min-h-[36px] items-center rounded-md border px-3 text-small transition-[background-color,border-color,color] duration-hover ease-out ${
+                    it.slug === current ? "border-ink bg-ink text-paper" : "border-line text-ink-soft hover:border-ink/40 hover:text-ink"
+                  }`}
+                >
+                  {it.text}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))}
+    </div>
+  );
+}
+
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="grid grid-cols-[6.5rem_1fr] gap-3 py-3">
@@ -64,12 +96,21 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
         <div className="min-w-0">
           <h1 className="font-display text-h1 font-normal text-ink">{p.title}</h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-small text-ink-soft">
-            {p.avatarUrl && <img src={p.avatarUrl} alt="" width={24} height={24} className="h-6 w-6 rounded-full border border-line bg-sunk" />}
-            <span className="font-medium text-ink">{p.name}</span>
-            {p.author && (
-              <a href={p.github} target="_blank" rel="noopener noreferrer" className="text-link">
-                @{p.author}
-              </a>
+            {p.preset ? (
+              <>
+                <span className="font-medium text-accent">Preset</span>
+                <span>Sample content for a fictional {p.category === "student" ? "student" : "professional"}, {p.name}. Swap in your own.</span>
+              </>
+            ) : (
+              <>
+                {p.avatarUrl && <img src={p.avatarUrl} alt="" width={24} height={24} className="h-6 w-6 rounded-full border border-line bg-sunk" />}
+                <span className="font-medium text-ink">{p.name}</span>
+                {p.author && (
+                  <a href={p.github} target="_blank" rel="noopener noreferrer" className="text-link">
+                    @{p.author}
+                  </a>
+                )}
+              </>
             )}
             <span aria-hidden="true" className="text-ink-faint">·</span>
             <span>{KIND[p.type]}</span>
@@ -110,6 +151,8 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
               </div>
             </a>
           )}
+
+          {p.preset && <PresetSwitcher current={p.slug} {...getPresetSiblings(p)} />}
 
           {p.type === "source" && !p.embeddable && (
             <p className="mt-3 max-w-prose text-small text-ink-soft">
@@ -257,7 +300,7 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
           <ul className="mt-12 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((r) => (
               <li key={r.slug}>
-                <PortfolioCard portfolio={r} />
+                <PortfolioCard portfolio={toSummary(r)} />
               </li>
             ))}
           </ul>

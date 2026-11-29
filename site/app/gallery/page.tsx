@@ -1,6 +1,6 @@
 import Breadcrumb from "@/components/Breadcrumb";
 import GalleryGrid from "@/components/GalleryGrid";
-import { countBy, getAllPortfolios, getStats } from "@/lib/portfolios";
+import { countBy, getAllPortfolios, getStats, toSummary } from "@/lib/portfolios";
 
 export const metadata = {
   title: "Gallery",
@@ -19,11 +19,11 @@ export default function GalleryPage() {
       <div className="mt-6 grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
         <h1 className="font-display text-display font-normal text-ink">The gallery</h1>
         <p className="max-w-sm text-ink-soft lg:pb-2 lg:text-right">
-          {stats.portfolios} portfolios, filed in the order they arrived. {stats.live} run live; the rest link to the author&apos;s own site.
+          {stats.portfolios} portfolios by people and {stats.presets} presets to start from, filed in the order they arrived.
         </p>
       </div>
       <div className="mt-12">
-        <GalleryGrid portfolios={portfolios} allTags={allTags} allTech={allTech} />
+        <GalleryGrid portfolios={portfolios.map(toSummary)} allTags={allTags} allTech={allTech} />
       </div>
     </div>
   );

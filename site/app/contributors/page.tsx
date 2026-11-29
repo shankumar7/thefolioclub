@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element -- remote GitHub avatars in a static export */
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
-import { getContributors } from "@/lib/portfolios";
+import { getContributors, getStats } from "@/lib/portfolios";
 
 export const metadata = {
   title: "Contributors",
@@ -10,13 +10,14 @@ export const metadata = {
 
 export default function ContributorsPage() {
   const contributors = getContributors();
+  const { presets } = getStats();
   return (
     <div className="wrap pb-24 pt-10">
       <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "Contributors" }]} />
       <div className="mt-6 grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
         <h1 className="font-display text-display font-normal text-ink">Contributors</h1>
         <p className="max-w-sm text-ink-soft lg:pb-2 lg:text-right">
-          {contributors.length} {contributors.length === 1 ? "person has" : "people have"} added work so far. Each one is credited here, on their own page, and in every download.
+          {contributors.length} {contributors.length === 1 ? "person has" : "people have"} added work so far. Each one is credited here, on their own page, and in every download. The {presets} presets are sample templates, so they aren&apos;t listed.
         </p>
       </div>
 
