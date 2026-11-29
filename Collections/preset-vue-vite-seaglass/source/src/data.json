@@ -1,0 +1,83 @@
+{
+  "person": {
+    "id": "nalini",
+    "name": "Nalini Rajapaksa",
+    "role": "Machine learning engineer",
+    "category": "data",
+    "location": "Colombo",
+    "tagline": "Small models, shipped, measured.",
+    "bio": "I take models from notebooks to phones and servers, with evaluation that survives contact with real users.",
+    "skills": [
+      "PyTorch",
+      "ONNX",
+      "Python",
+      "MLOps",
+      "Evaluation",
+      "Speech",
+      "Kubernetes",
+      "TypeScript"
+    ],
+    "projects": [
+      {
+        "name": "Sinhala ASR",
+        "year": 2026,
+        "summary": "On-device speech recognition for Sinhala and Tamil, 40 MB, works offline.",
+        "stack": [
+          "PyTorch",
+          "ONNX"
+        ],
+        "metric": "11% WER"
+      },
+      {
+        "name": "eval-harness",
+        "year": 2025,
+        "summary": "A regression suite for models: every release compared on 30 real-world slices.",
+        "stack": [
+          "Python"
+        ],
+        "metric": "30 slices"
+      },
+      {
+        "name": "Crop doctor",
+        "year": 2024,
+        "summary": "Leaf-disease classifier for tea and rice farmers, running on budget phones.",
+        "stack": [
+          "TFLite"
+        ],
+        "metric": "92% top-1"
+      },
+      {
+        "name": "drift-watch",
+        "year": 2023,
+        "summary": "Alerts when production inputs stop looking like training data.",
+        "stack": [
+          "Python",
+          "Grafana"
+        ],
+        "metric": "3 incidents caught"
+      }
+    ],
+    "experience": [
+      {
+        "org": "Lanka Voice AI",
+        "role": "ML engineer",
+        "period": "2023 — now",
+        "note": "Speech models for local languages."
+      },
+      {
+        "org": "AgriSense",
+        "role": "ML engineer",
+        "period": "2021 — 2023",
+        "note": "Computer vision for agriculture."
+      },
+      {
+        "org": "University of Moratuwa",
+        "role": "Teaching assistant",
+        "period": "2019 — 2021",
+        "note": "Machine learning course labs."
+      }
+    ],
+    "education": "B.Sc. Computer Science and Engineering, University of Moratuwa",
+    "now": "Distilling a speech model to run on a $40 phone."
+  }
+}

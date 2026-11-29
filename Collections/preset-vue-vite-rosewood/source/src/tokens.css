@@ -1,0 +1,11 @@
+/* Rosewood style: change these to restyle the page. */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Source+Sans+3:wght@400;500;600&family=Source+Code+Pro&display=swap");
+:root {
+  --bg: #1b1214; --surface: #271a1d; --ink: #f6ecea; --muted: #c3a9a7; --line: #3c2a2e;
+  --accent: #f28c7a; --on-accent: #2a0c07; --radius: 8px;
+  --font-display: "Playfair Display", system-ui, sans-serif;
+  --font-text: "Source Sans 3", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}

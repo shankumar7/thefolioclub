@@ -1,0 +1,83 @@
+{
+  "person": {
+    "id": "zainab",
+    "name": "Zainab Olatunji",
+    "role": "Computer science student",
+    "category": "student",
+    "location": "Ibadan",
+    "tagline": "Second-year student, first-rate debugger.",
+    "bio": "I'm studying CS and building tools for my campus. Looking for a summer internship in back-end or developer tooling.",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Django",
+      "SQL",
+      "Git",
+      "Linux",
+      "Data structures",
+      "Technical writing"
+    ],
+    "projects": [
+      {
+        "name": "Timetable fix",
+        "year": 2026,
+        "summary": "Clash detector for course timetables, adopted by my faculty.",
+        "stack": [
+          "Python",
+          "Django"
+        ],
+        "metric": "3k students"
+      },
+      {
+        "name": "Hostel market",
+        "year": 2025,
+        "summary": "Buy-and-sell board for hostel residents with campus-email sign-in.",
+        "stack": [
+          "Django",
+          "SQLite"
+        ],
+        "metric": "900 listings"
+      },
+      {
+        "name": "Algo notes",
+        "year": 2025,
+        "summary": "Illustrated notes on graph algorithms, shared with my class.",
+        "stack": [
+          "Writing"
+        ],
+        "metric": "1.2k readers"
+      },
+      {
+        "name": "Power cut log",
+        "year": 2024,
+        "summary": "A tiny app tracking campus outages to plan study sessions.",
+        "stack": [
+          "JavaScript"
+        ],
+        "metric": "180 users"
+      }
+    ],
+    "experience": [
+      {
+        "org": "Campus Developers Club",
+        "role": "Lead",
+        "period": "2025 — now",
+        "note": "Runs weekly build nights."
+      },
+      {
+        "org": "Open-source",
+        "role": "Contributor",
+        "period": "2024 — now",
+        "note": "Docs and small fixes to Python libraries."
+      },
+      {
+        "org": "Lab assistant",
+        "role": "Part-time",
+        "period": "2024 — 2025",
+        "note": "Helped first-years with Python labs."
+      }
+    ],
+    "education": "B.Sc. Computer Science (in progress), University of Ibadan",
+    "now": "Preparing for internship interviews."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Tomasz Wierzbicki",
+  "title": "Dossier (Vue) in Terracotta",
+  "slug": "preset-vue-vite-terracotta",
+  "type": "source",
+  "category": "developer",
+  "description": "A Vue + Vite portfolio as a case file: keyboard-friendly tabs for work, experience and about, with a sortable project list. Terracotta style.",
+  "tech": [
+    "Vue",
+    "Vite",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "vue",
+    "tabs",
+    "interactive",
+    "warm",
+    "serif",
+    "earthy"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.png",
+  "license": "MIT",
+  "build": {
+    "script": "build",
+    "output": "dist"
+  },
+  "preset": {
+    "layout": "vue-vite",
+    "style": "terracotta",
+    "person": "tomasz"
+  }
+}

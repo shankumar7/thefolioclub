@@ -1,0 +1,83 @@
+{
+  "person": {
+    "id": "tomasz",
+    "name": "Tomasz Wierzbicki",
+    "role": "Backend engineer",
+    "category": "developer",
+    "location": "Kraków",
+    "tagline": "I build the boring parts that keep payments moving.",
+    "bio": "Seven years on APIs, queues and databases. I like systems that page nobody at night and code reviews that teach something.",
+    "skills": [
+      "Go",
+      "PostgreSQL",
+      "Kafka",
+      "gRPC",
+      "Terraform",
+      "Kubernetes",
+      "Rust",
+      "Observability"
+    ],
+    "projects": [
+      {
+        "name": "ledgerline",
+        "year": 2026,
+        "summary": "A double-entry ledger service handling 4M postings a day with exactly-once writes.",
+        "stack": [
+          "Go",
+          "PostgreSQL"
+        ],
+        "metric": "4M/day"
+      },
+      {
+        "name": "queue-doctor",
+        "year": 2025,
+        "summary": "A CLI that explains why a Kafka consumer group is lagging, in plain sentences.",
+        "stack": [
+          "Rust"
+        ],
+        "metric": "2.1k stars"
+      },
+      {
+        "name": "pgdiff-safe",
+        "year": 2024,
+        "summary": "Migration linter that blocks table rewrites and long locks before they ship.",
+        "stack": [
+          "Go"
+        ],
+        "metric": "0 outages"
+      },
+      {
+        "name": "trace-lite",
+        "year": 2023,
+        "summary": "A 300-line tracing library for services that don't need a vendor.",
+        "stack": [
+          "Go",
+          "OpenTelemetry"
+        ],
+        "metric": "300 LOC"
+      }
+    ],
+    "experience": [
+      {
+        "org": "Ploma Payments",
+        "role": "Senior backend engineer",
+        "period": "2023 — now",
+        "note": "Owns the ledger and reconciliation services."
+      },
+      {
+        "org": "Kestrel Logistics",
+        "role": "Backend engineer",
+        "period": "2020 — 2023",
+        "note": "Rebuilt dispatch on an event log; p99 down 70%."
+      },
+      {
+        "org": "Freelance",
+        "role": "Developer",
+        "period": "2018 — 2020",
+        "note": "APIs for small shops and a few too many WordPress rescues."
+      }
+    ],
+    "education": "M.Sc. Computer Science, AGH University",
+    "now": "Writing a book chapter on idempotency keys."
+  }
+}

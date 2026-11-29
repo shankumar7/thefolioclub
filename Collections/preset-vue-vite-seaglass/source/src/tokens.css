@@ -1,0 +1,11 @@
+/* Sea glass style: change these to restyle the page. */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Nunito+Sans:wght@400;600;700&family=Red+Hat+Mono&display=swap");
+:root {
+  --bg: #e8f1ee; --surface: #f6fbf9; --ink: #11302a; --muted: #3f5f57; --line: #c7dbd4;
+  --accent: #0b7a63; --on-accent: #ffffff; --radius: 22px;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-text: "Nunito Sans", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: light;
+}
