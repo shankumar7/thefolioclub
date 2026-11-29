@@ -17,12 +17,12 @@ export default function HeroDeck({ portfolios }: { portfolios: Portfolio[] }) {
   const cards = [lead, ...rest];
 
   return (
-    <div className="grid grid-cols-2 gap-4">
+    <div className="grid grid-cols-2 gap-6">
       {cards.map((p, i) => (
         <Link
           key={p.slug}
           href={`/portfolio/${p.slug}/`}
-          className={`deck-card group block ${i === 0 ? "z-10 col-span-2" : ""}`}
+          className={`deck-card group block ${i === 0 ? "z-10 col-span-2" : "hidden sm:block"}`}
           style={{ "--i": i, "--fx": DEAL_FROM[i].fx, "--fy": DEAL_FROM[i].fy } as React.CSSProperties}
           aria-label={`${p.title} by ${p.name}`}
         >
