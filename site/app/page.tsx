@@ -34,7 +34,8 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="mx-auto grid max-w-content items-center gap-12 px-4 pb-20 pt-14 sm:px-8 sm:pt-20 lg:grid-cols-[1fr_1.05fr] lg:gap-8 lg:pb-28">
+      <section>
+        <div className="wrap grid items-center gap-12 pb-20 pt-14 sm:pt-20 lg:grid-cols-[1fr_1.05fr] lg:gap-8 lg:pb-28">
         <div>
           <h1 className="font-display text-display font-normal text-ink">
             Portfolios worth stealing.
@@ -58,12 +59,13 @@ export default function HomePage() {
           </p>
         </div>
         <HeroDeck portfolios={portfolios} />
+        </div>
       </section>
 
       {/* Latest */}
       {latest.length > 0 && (
         <section className="border-t border-line bg-card/40">
-          <div className="mx-auto max-w-content px-4 py-20 sm:px-8 lg:py-24">
+          <div className="wrap py-20 lg:py-24">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <h2 className="font-display text-h1 text-ink">Latest additions</h2>
               <Link href="/gallery/" className="group inline-flex items-center gap-1.5 text-small font-medium text-ink transition-colors duration-hover hover:text-accent">
@@ -84,7 +86,7 @@ export default function HomePage() {
 
       {/* How it works */}
       <section className="border-t border-line">
-        <div className="mx-auto grid max-w-content gap-14 px-4 py-20 sm:px-8 lg:grid-cols-[1fr_1fr] lg:gap-20 lg:py-28">
+        <div className="wrap grid items-start gap-14 py-20 lg:grid-cols-[1fr_1fr] lg:gap-20 lg:py-28">
           <div>
             <h2 className="font-display text-h1 text-ink">
               One folder each. <span className="text-ink-soft">Nothing to merge.</span>
@@ -110,7 +112,7 @@ export default function HomePage() {
           </div>
 
           {/* The repo, as it really is, with the reader's folder added. */}
-          <figure className="self-center overflow-hidden rounded-lg bg-terminal shadow-frame" aria-label="The Collections folder with your new folder in it">
+          <figure className="overflow-hidden lg:mt-2 rounded-lg bg-terminal shadow-frame" aria-label="The Collections folder with your new folder in it">
             <div className="flex h-10 items-center border-b border-white/10 px-4 font-mono text-micro text-terminal-dim">
               thefolioclub / {COLLECTIONS_DIR}
             </div>
@@ -138,14 +140,16 @@ export default function HomePage() {
 
       {/* Close */}
       <section className="border-t border-line bg-card/40">
-        <div className="mx-auto max-w-content px-4 py-20 text-center sm:px-8 lg:py-24">
-          <h2 className="font-display text-h1 text-ink">
-            No. {nextNo} <span className="text-ink-soft">is open.</span>
-          </h2>
-          <p className="mx-auto mt-4 max-w-md text-ink-soft">
-            Add your code, your build, or just your link. It takes about two minutes, and the bot will help.
-          </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
+        <div className="wrap grid gap-8 py-20 lg:grid-cols-[1fr_auto] lg:items-end lg:py-24">
+          <div>
+            <h2 className="font-display text-h1 text-ink">
+              No. {nextNo} <span className="text-ink-soft">is open.</span>
+            </h2>
+            <p className="mt-4 max-w-md text-ink-soft">
+              Add your code, your build, or just your link. It takes about two minutes, and the bot will help.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
             <Link href="/submit/" className="btn-primary !h-11 !px-5">
               Add your portfolio
             </Link>

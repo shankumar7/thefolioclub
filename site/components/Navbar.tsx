@@ -12,7 +12,7 @@ const links = [
 export default function Navbar() {
   return (
     <header className="sticky top-0 z-30 border-b border-line/70 bg-paper/85 backdrop-blur-md">
-      <div className="wrap mx-auto flex h-16 max-w-content items-center justify-between gap-2 px-4 sm:gap-4 sm:px-8">
+      <div className="wrap flex h-16 items-center justify-between gap-2 sm:gap-4">
         <Wordmark />
         <nav aria-label="Main" className="flex items-center gap-1">
           {links.map((link) => (

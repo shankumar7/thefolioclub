@@ -82,6 +82,18 @@
 }
 
 @layer components {
+  /* The content container: its own edges are the content edges (no padding),
+     so every heading, grid and row starts and ends on the same two lines. */
+  .wrap {
+    width: min(100% - 2rem, 1136px);
+    margin-inline: auto;
+  }
+  @media (min-width: 640px) {
+    .wrap {
+      width: min(100% - 4rem, 1136px);
+    }
+  }
+
   /* One button system: primary (ink), secondary (outlined), quiet (text). */
   .btn {
     @apply inline-flex h-10 select-none items-center justify-center gap-2 whitespace-nowrap rounded-md px-4 text-small font-medium

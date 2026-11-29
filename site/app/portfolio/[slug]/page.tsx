@@ -55,7 +55,7 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
   const linkOnly = p.type === "external";
 
   return (
-    <div className="mx-auto max-w-content px-4 pb-24 pt-10 sm:px-8">
+    <div className="wrap pb-24 pt-10">
       <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "Gallery", href: "/gallery/" }, { label: p.slug }]} />
 
       {/* Header */}

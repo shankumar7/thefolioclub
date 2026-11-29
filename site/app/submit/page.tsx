@@ -55,7 +55,7 @@ export default function SubmitPage() {
   const terminal = `git clone ${REPO_URL}.git\ncd ${REPO_NAME}\nnpm run new        # creates ${COLLECTIONS_DIR}/<you>-<name>/\nnpm run validate   # the same checks the bot runs\nnpm run dev        # preview it at localhost:3000`;
 
   return (
-    <div className="mx-auto max-w-content px-4 pb-24 pt-10 sm:px-8">
+    <div className="wrap pb-24 pt-10">
       <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "submit" }]} />
       <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
         <h1 className="font-display text-display font-normal text-ink">

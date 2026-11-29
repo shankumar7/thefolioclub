@@ -11,7 +11,7 @@ export const metadata = {
 export default function ContributorsPage() {
   const contributors = getContributors();
   return (
-    <div className="mx-auto max-w-content px-4 pb-24 pt-10 sm:px-8">
+    <div className="wrap pb-24 pt-10">
       <Breadcrumb trail={[{ label: "Home", href: "/" }, { label: "contributors" }]} />
       <div className="mt-6 grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
         <h1 className="font-display text-display font-normal text-ink">Contributors</h1>
