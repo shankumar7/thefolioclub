@@ -1,0 +1,13 @@
+{
+  "name": "Bhimavarapu Hruthwik Kharthikeya",
+  "title": "Electronics and IoT developer portfolio",
+  "slug": "hkharthikeya-portfolio",
+  "type": "source",
+  "category": "student",
+  "description": "An electronics student and IoT developer's portfolio: embedded systems, hardware prototypes and web work, with a photo gallery of builds.",
+  "tech": ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+  "tags": ["iot", "hardware", "gallery", "student"],
+  "github": "https://github.com/hkharthikeya",
+  "repository": "https://github.com/hkharthikeya/kharthikeya-portfolio",
+  "build": { "script": "build", "output": "out" }
+}
