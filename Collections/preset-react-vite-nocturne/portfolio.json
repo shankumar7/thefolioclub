@@ -1,0 +1,34 @@
+{
+  "name": "Rafael Montoya",
+  "title": "Spotlight (React) in Nocturne",
+  "slug": "preset-react-vite-nocturne",
+  "type": "source",
+  "category": "creative",
+  "description": "A React + Vite portfolio: a project list you can filter by technology and expand in place, with about and experience sections. Nocturne style.",
+  "tech": [
+    "React",
+    "Vite",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "react",
+    "interactive",
+    "filter",
+    "dark-mode",
+    "mint",
+    "developer"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.png",
+  "license": "MIT",
+  "build": {
+    "script": "build",
+    "output": "dist"
+  },
+  "preset": {
+    "layout": "react-vite",
+    "style": "nocturne",
+    "person": "rafael"
+  }
+}

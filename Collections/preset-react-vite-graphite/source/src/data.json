@@ -1,0 +1,84 @@
+{
+  "person": {
+    "id": "teodor",
+    "name": "Teodor Ilić",
+    "role": "Open-source maintainer",
+    "category": "developer",
+    "location": "Novi Sad",
+    "tagline": "I maintain the library you didn't know you depended on.",
+    "bio": "Maintainer of a parsing library used by thousands of projects. Most of my work is triage, docs and saying no kindly.",
+    "skills": [
+      "TypeScript",
+      "Rust",
+      "Parsers",
+      "WebAssembly",
+      "Documentation",
+      "Community",
+      "CI",
+      "Benchmarking"
+    ],
+    "projects": [
+      {
+        "name": "tidyparse",
+        "year": 2026,
+        "summary": "A fast, forgiving markup parser with 9M weekly downloads.",
+        "stack": [
+          "TypeScript",
+          "Rust"
+        ],
+        "metric": "9M/week"
+      },
+      {
+        "name": "wasm port",
+        "year": 2025,
+        "summary": "Moved the hot path to WebAssembly; 3x faster with the same API.",
+        "stack": [
+          "Rust",
+          "Wasm"
+        ],
+        "metric": "3x faster"
+      },
+      {
+        "name": "Maintainer handbook",
+        "year": 2024,
+        "summary": "How we triage 200 issues a month without burning out.",
+        "stack": [
+          "Docs"
+        ],
+        "metric": "200/month"
+      },
+      {
+        "name": "bench-bot",
+        "year": 2023,
+        "summary": "Comments benchmark changes on every pull request.",
+        "stack": [
+          "TypeScript",
+          "CI"
+        ],
+        "metric": "every PR"
+      }
+    ],
+    "experience": [
+      {
+        "org": "tidyparse",
+        "role": "Lead maintainer",
+        "period": "2021 — now",
+        "note": "Funded by sponsors and a foundation grant."
+      },
+      {
+        "org": "Vojvodina Software",
+        "role": "Software engineer",
+        "period": "2018 — 2021",
+        "note": "Editors and developer tools."
+      },
+      {
+        "org": "University of Novi Sad",
+        "role": "Student",
+        "period": "2014 — 2018",
+        "note": "Computing and control."
+      }
+    ],
+    "education": "B.Sc. Computing and Control, University of Novi Sad",
+    "now": "Planning version 5 with no breaking changes. Ambitious."
+  }
+}

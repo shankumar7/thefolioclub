@@ -1,0 +1,83 @@
+{
+  "person": {
+    "id": "mateus",
+    "name": "Mateus Albuquerque",
+    "role": "Mobile developer",
+    "category": "developer",
+    "location": "Porto Alegre",
+    "tagline": "Apps that work on the bus, offline, on 2 GB of RAM.",
+    "bio": "Android and Flutter developer obsessed with startup time and offline sync. I measure on the cheapest phone in the shop.",
+    "skills": [
+      "Kotlin",
+      "Flutter",
+      "Dart",
+      "SQLite",
+      "Offline sync",
+      "Jetpack Compose",
+      "Firebase",
+      "Performance"
+    ],
+    "projects": [
+      {
+        "name": "Feira",
+        "year": 2026,
+        "summary": "Offline-first app for street-market vendors; syncs when the vendor finds Wi-Fi.",
+        "stack": [
+          "Flutter",
+          "SQLite"
+        ],
+        "metric": "18k vendors"
+      },
+      {
+        "name": "Ônibus Agora",
+        "year": 2025,
+        "summary": "Live bus arrivals that load in under a second on a 3G connection.",
+        "stack": [
+          "Kotlin",
+          "Compose"
+        ],
+        "metric": "0.8 s cold start"
+      },
+      {
+        "name": "sync-lite",
+        "year": 2024,
+        "summary": "A tiny conflict-free sync layer for SQLite, open-sourced and well-tested.",
+        "stack": [
+          "Dart"
+        ],
+        "metric": "900 stars"
+      },
+      {
+        "name": "Bolso",
+        "year": 2023,
+        "summary": "A budgeting app for gig workers with weekly, not monthly, pay.",
+        "stack": [
+          "Kotlin"
+        ],
+        "metric": "4.8 rating"
+      }
+    ],
+    "experience": [
+      {
+        "org": "Rota Mobilidade",
+        "role": "Senior mobile engineer",
+        "period": "2023 — now",
+        "note": "Leads Android for a transit app with 1M users."
+      },
+      {
+        "org": "Cesta Digital",
+        "role": "Mobile developer",
+        "period": "2020 — 2023",
+        "note": "Built the vendor app from scratch."
+      },
+      {
+        "org": "Agência Pampa",
+        "role": "Junior developer",
+        "period": "2018 — 2020",
+        "note": "Client apps, lots of them."
+      }
+    ],
+    "education": "B.Sc. Computer Science, UFRGS",
+    "now": "Making a Compose app start in 500 ms on a 2019 phone."
+  }
+}

@@ -1,0 +1,11 @@
+/* Nocturne style: change these to restyle the page. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");
+:root {
+  --bg: #0d1117; --surface: #161b22; --ink: #e6edf3; --muted: #9aa4ae; --line: #2a313a;
+  --accent: #5fe0b7; --on-accent: #06231a; --radius: 10px;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}

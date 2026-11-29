@@ -1,0 +1,82 @@
+{
+  "person": {
+    "id": "rafael",
+    "name": "Rafael Montoya",
+    "role": "Game developer",
+    "category": "creative",
+    "location": "Medellín",
+    "tagline": "Small games with big feelings.",
+    "bio": "Indie developer and gameplay programmer. I prototype weekly and finish rarely, which is exactly the right ratio.",
+    "skills": [
+      "Godot",
+      "C#",
+      "Unity",
+      "GDScript",
+      "Shaders",
+      "Level design",
+      "Pixel art",
+      "Audio"
+    ],
+    "projects": [
+      {
+        "name": "Lantern Valley",
+        "year": 2026,
+        "summary": "A cosy puzzle game about restoring a mountain village's lights.",
+        "stack": [
+          "Godot"
+        ],
+        "metric": "92% positive"
+      },
+      {
+        "name": "Metro Rush",
+        "year": 2025,
+        "summary": "A one-button arcade game set on Medellín's cable cars.",
+        "stack": [
+          "Unity",
+          "C#"
+        ],
+        "metric": "300k plays"
+      },
+      {
+        "name": "shader-sketches",
+        "year": 2024,
+        "summary": "A year of daily shader experiments, open-sourced with notes.",
+        "stack": [
+          "GLSL"
+        ],
+        "metric": "365 sketches"
+      },
+      {
+        "name": "Jam toolkit",
+        "year": 2023,
+        "summary": "A Godot starter for 48-hour game jams: menus, saves and juice included.",
+        "stack": [
+          "Godot"
+        ],
+        "metric": "1.4k downloads"
+      }
+    ],
+    "experience": [
+      {
+        "org": "Colibrí Games",
+        "role": "Gameplay programmer",
+        "period": "2022 — now",
+        "note": "Shipped two console titles."
+      },
+      {
+        "org": "Freelance",
+        "role": "Game developer",
+        "period": "2019 — 2022",
+        "note": "Prototypes and ports for small studios."
+      },
+      {
+        "org": "EAFIT game lab",
+        "role": "Teaching assistant",
+        "period": "2017 — 2019",
+        "note": "Intro to game programming."
+      }
+    ],
+    "education": "B.Eng. Systems Engineering, Universidad EAFIT",
+    "now": "Finishing the last level of Lantern Valley. Really."
+  }
+}

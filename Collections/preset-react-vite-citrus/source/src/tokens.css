@@ -1,0 +1,11 @@
+/* Citrus style: change these to restyle the page. */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Manrope:wght@400;500;700&family=Space+Mono&display=swap");
+:root {
+  --bg: #fbf7e8; --surface: #f2ec8f; --ink: #1b1a14; --muted: #55513f; --line: #e2dcb4;
+  --accent: #1b1a14; --on-accent: #f2ec8f; --radius: 18px;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-text: "Manrope", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: light;
+}

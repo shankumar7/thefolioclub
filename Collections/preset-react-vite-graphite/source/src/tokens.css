@@ -1,0 +1,11 @@
+/* Graphite style: change these to restyle the page. */
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Karla:wght@400;500;700&family=Fira+Code:wght@400&display=swap");
+:root {
+  --bg: #f4f4f2; --surface: #ffffff; --ink: #141414; --muted: #585858; --line: #dcdcd8;
+  --accent: #0040e0; --on-accent: #ffffff; --radius: 6px;
+  --font-display: "Syne", system-ui, sans-serif;
+  --font-text: "Karla", system-ui, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: light;
+}

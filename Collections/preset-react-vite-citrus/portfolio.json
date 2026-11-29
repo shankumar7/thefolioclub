@@ -1,0 +1,34 @@
+{
+  "name": "Mateus Albuquerque",
+  "title": "Spotlight (React) in Citrus",
+  "slug": "preset-react-vite-citrus",
+  "type": "source",
+  "category": "developer",
+  "description": "A React + Vite portfolio: a project list you can filter by technology and expand in place, with about and experience sections. Citrus style.",
+  "tech": [
+    "React",
+    "Vite",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "react",
+    "interactive",
+    "filter",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.png",
+  "license": "MIT",
+  "build": {
+    "script": "build",
+    "output": "dist"
+  },
+  "preset": {
+    "layout": "react-vite",
+    "style": "citrus",
+    "person": "mateus"
+  }
+}
