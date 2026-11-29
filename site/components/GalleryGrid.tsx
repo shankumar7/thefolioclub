@@ -186,7 +186,7 @@ export default function GalleryGrid({
                 }`}
               >
                 {t.value}
-                <span className={`font-mono ${on ? "text-paper/70" : "text-ink-soft/80"}`}>{t.count}</span>
+                <span className={`font-mono ${on ? "text-paper/80" : "text-ink-soft"}`}>{t.count}</span>
               </button>
             );
           })}
