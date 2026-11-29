@@ -1,0 +1,30 @@
+{
+  "name": "Thảo Lâm",
+  "title": "Cardstack in Graphite",
+  "slug": "preset-cardstack-graphite",
+  "type": "static",
+  "category": "creative",
+  "description": "A single business card centred on the screen, with About, Work and Contact tabs that swap in place. Graphite style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "cardstack",
+    "one-screen",
+    "tabs",
+    "minimal",
+    "light",
+    "blue"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "cardstack",
+    "style": "graphite",
+    "person": "thao"
+  }
+}

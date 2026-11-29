@@ -1,0 +1,31 @@
+{
+  "name": "Ifeoluwa Bankole",
+  "title": "Cardstack in Signal",
+  "slug": "preset-cardstack-signal",
+  "type": "static",
+  "category": "designer",
+  "description": "A single business card centred on the screen, with About, Work and Contact tabs that swap in place. Signal style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "cardstack",
+    "one-screen",
+    "tabs",
+    "minimal",
+    "brutalist",
+    "black",
+    "orange"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "cardstack",
+    "style": "signal",
+    "person": "ifeoluwa"
+  }
+}

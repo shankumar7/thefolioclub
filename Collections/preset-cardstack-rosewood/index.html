@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+  Cardstack layout · Rosewood style · a preset from The Folio Club.
+  Everything about "Vikrant Sahni" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vikrant Sahni — Computer engineering student</title>
+<meta name="description" content="Final-year student building robots and the software around them." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Source+Sans+3:wght@400;500;600&family=Source+Code+Pro&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-cardstack">
+<main class="stage">
+  <article class="card">
+    <header class="head">
+      <span class="badge" aria-hidden="true">VS</span>
+      <div><h1>Vikrant Sahni</h1><p class="muted">Computer engineering student · Pune</p></div>
+    </header>
+    <div role="tablist" aria-label="Card sections" class="tabs">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">About</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Work</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Contact</button>
+    </div>
+    <section role="tabpanel" id="p1" aria-labelledby="t1" class="panel">
+      <p class="lede">Final-year student building robots and the software around them.</p>
+      <p class="muted">Final-year computer engineering student who likes robotics, competitive programming and explaining things on a whiteboard.</p>
+    </section>
+    <section role="tabpanel" id="p2" aria-labelledby="t2" class="panel" hidden>
+      <ul class="work"><li><a href="#"><strong>Line follower v4</strong><span class="mono">1st of 60</span></a></li><li><a href="#"><strong>Campus nav</strong><span class="mono">2k users</span></a></li><li><a href="#"><strong>ROS lab notes</strong><span class="mono">40 guides</span></a></li><li><a href="#"><strong>Contest tracker</strong><span class="mono">300 members</span></a></li></ul>
+    </section>
+    <section role="tabpanel" id="p3" aria-labelledby="t3" class="panel" hidden>
+      <a class="mail" href="mailto:vikrant@example.com">vikrant@example.com</a>
+      <p class="muted">Writing a ROS 2 driver for our new lidar.</p>
+    </section>
+  </article>
+  <p class="preset-note">Preset from The Folio Club · Vikrant Sahni is sample content · replace it with yours</p>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>

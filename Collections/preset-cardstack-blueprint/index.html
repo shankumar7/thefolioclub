@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+  Cardstack layout · Blueprint style · a preset from The Folio Club.
+  Everything about "Dmitri Volkonsky" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dmitri Volkonsky — Security engineer</title>
+<meta name="description" content="Breaking things on purpose so they don&#39;t break by accident." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-cardstack">
+<main class="stage">
+  <article class="card">
+    <header class="head">
+      <span class="badge" aria-hidden="true">DV</span>
+      <div><h1>Dmitri Volkonsky</h1><p class="muted">Security engineer · Tallinn</p></div>
+    </header>
+    <div role="tablist" aria-label="Card sections" class="tabs">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">About</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Work</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Contact</button>
+    </div>
+    <section role="tabpanel" id="p1" aria-labelledby="t1" class="panel">
+      <p class="lede">Breaking things on purpose so they don&#39;t break by accident.</p>
+      <p class="muted">Application security and threat modelling for fintech. I&#39;d rather fix the class of bug than the instance.</p>
+    </section>
+    <section role="tabpanel" id="p2" aria-labelledby="t2" class="panel" hidden>
+      <ul class="work"><li><a href="#"><strong>authz-lint</strong><span class="mono">214 bugs caught</span></a></li><li><a href="#"><strong>fuzz-farm</strong><span class="mono">38 CVE-class finds</span></a></li><li><a href="#"><strong>Threat cards</strong><span class="mono">90 teams</span></a></li><li><a href="#"><strong>secret-sweep</strong><span class="mono">600 repos</span></a></li></ul>
+    </section>
+    <section role="tabpanel" id="p3" aria-labelledby="t3" class="panel" hidden>
+      <a class="mail" href="mailto:dmitri@example.com">dmitri@example.com</a>
+      <p class="muted">Turning our threat-modelling deck into an open-source game.</p>
+    </section>
+  </article>
+  <p class="preset-note">Preset from The Folio Club · Dmitri Volkonsky is sample content · replace it with yours</p>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>

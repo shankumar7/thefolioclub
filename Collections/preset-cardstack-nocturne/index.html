@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+  Cardstack layout · Nocturne style · a preset from The Folio Club.
+  Everything about "Teodor Ilić" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Teodor Ilić — Open-source maintainer</title>
+<meta name="description" content="I maintain the library you didn&#39;t know you depended on." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-cardstack">
+<main class="stage">
+  <article class="card">
+    <header class="head">
+      <span class="badge" aria-hidden="true">TI</span>
+      <div><h1>Teodor Ilić</h1><p class="muted">Open-source maintainer · Novi Sad</p></div>
+    </header>
+    <div role="tablist" aria-label="Card sections" class="tabs">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">About</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Work</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Contact</button>
+    </div>
+    <section role="tabpanel" id="p1" aria-labelledby="t1" class="panel">
+      <p class="lede">I maintain the library you didn&#39;t know you depended on.</p>
+      <p class="muted">Maintainer of a parsing library used by thousands of projects. Most of my work is triage, docs and saying no kindly.</p>
+    </section>
+    <section role="tabpanel" id="p2" aria-labelledby="t2" class="panel" hidden>
+      <ul class="work"><li><a href="#"><strong>tidyparse</strong><span class="mono">9M/week</span></a></li><li><a href="#"><strong>wasm port</strong><span class="mono">3x faster</span></a></li><li><a href="#"><strong>Maintainer handbook</strong><span class="mono">200/month</span></a></li><li><a href="#"><strong>bench-bot</strong><span class="mono">every PR</span></a></li></ul>
+    </section>
+    <section role="tabpanel" id="p3" aria-labelledby="t3" class="panel" hidden>
+      <a class="mail" href="mailto:teodor@example.com">teodor@example.com</a>
+      <p class="muted">Planning version 5 with no breaking changes. Ambitious.</p>
+    </section>
+  </article>
+  <p class="preset-note">Preset from The Folio Club · Teodor Ilić is sample content · replace it with yours</p>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>

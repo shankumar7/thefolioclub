@@ -1,0 +1,31 @@
+{
+  "name": "Zainab Olatunji",
+  "title": "Cardstack in Swiss",
+  "slug": "preset-cardstack-swiss",
+  "type": "static",
+  "category": "student",
+  "description": "A single business card centred on the screen, with About, Work and Contact tabs that swap in place. Swiss style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "cardstack",
+    "one-screen",
+    "tabs",
+    "minimal",
+    "swiss",
+    "grid",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "cardstack",
+    "style": "swiss",
+    "person": "zainab"
+  }
+}

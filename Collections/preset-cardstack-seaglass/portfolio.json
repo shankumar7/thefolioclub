@@ -1,0 +1,31 @@
+{
+  "name": "Keala Kahananui",
+  "title": "Cardstack in Sea glass",
+  "slug": "preset-cardstack-seaglass",
+  "type": "static",
+  "category": "data",
+  "description": "A single business card centred on the screen, with About, Work and Contact tabs that swap in place. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "cardstack",
+    "one-screen",
+    "tabs",
+    "minimal",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "cardstack",
+    "style": "seaglass",
+    "person": "keala"
+  }
+}

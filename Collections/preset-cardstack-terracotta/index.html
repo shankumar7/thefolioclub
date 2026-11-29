@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+  Cardstack layout · Terracotta style · a preset from The Folio Club.
+  Everything about "Tomasz Wierzbicki" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tomasz Wierzbicki — Backend engineer</title>
+<meta name="description" content="I build the boring parts that keep payments moving." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-cardstack">
+<main class="stage">
+  <article class="card">
+    <header class="head">
+      <span class="badge" aria-hidden="true">TW</span>
+      <div><h1>Tomasz Wierzbicki</h1><p class="muted">Backend engineer · Kraków</p></div>
+    </header>
+    <div role="tablist" aria-label="Card sections" class="tabs">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">About</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Work</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Contact</button>
+    </div>
+    <section role="tabpanel" id="p1" aria-labelledby="t1" class="panel">
+      <p class="lede">I build the boring parts that keep payments moving.</p>
+      <p class="muted">Seven years on APIs, queues and databases. I like systems that page nobody at night and code reviews that teach something.</p>
+    </section>
+    <section role="tabpanel" id="p2" aria-labelledby="t2" class="panel" hidden>
+      <ul class="work"><li><a href="#"><strong>ledgerline</strong><span class="mono">4M/day</span></a></li><li><a href="#"><strong>queue-doctor</strong><span class="mono">2.1k stars</span></a></li><li><a href="#"><strong>pgdiff-safe</strong><span class="mono">0 outages</span></a></li><li><a href="#"><strong>trace-lite</strong><span class="mono">300 LOC</span></a></li></ul>
+    </section>
+    <section role="tabpanel" id="p3" aria-labelledby="t3" class="panel" hidden>
+      <a class="mail" href="mailto:tomasz@example.com">tomasz@example.com</a>
+      <p class="muted">Writing a book chapter on idempotency keys.</p>
+    </section>
+  </article>
+  <p class="preset-note">Preset from The Folio Club · Tomasz Wierzbicki is sample content · replace it with yours</p>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>

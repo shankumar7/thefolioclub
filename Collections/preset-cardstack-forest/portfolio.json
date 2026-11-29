@@ -1,0 +1,31 @@
+{
+  "name": "Lucía Ferrandis",
+  "title": "Cardstack in Forest",
+  "slug": "preset-cardstack-forest",
+  "type": "static",
+  "category": "data",
+  "description": "A single business card centred on the screen, with About, Work and Contact tabs that swap in place. Forest style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "cardstack",
+    "one-screen",
+    "tabs",
+    "minimal",
+    "green",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "cardstack",
+    "style": "forest",
+    "person": "lucia"
+  }
+}

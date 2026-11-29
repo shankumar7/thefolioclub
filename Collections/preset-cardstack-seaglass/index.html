@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+  Cardstack layout · Sea glass style · a preset from The Folio Club.
+  Everything about "Keala Kahananui" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Keala Kahananui — Data visualisation journalist</title>
+<meta name="description" content="Charts that explain the ocean, the weather and the rent." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Nunito+Sans:wght@400;600;700&family=Red+Hat+Mono&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-cardstack">
+<main class="stage">
+  <article class="card">
+    <header class="head">
+      <span class="badge" aria-hidden="true">KK</span>
+      <div><h1>Keala Kahananui</h1><p class="muted">Data visualisation journalist · Honolulu</p></div>
+    </header>
+    <div role="tablist" aria-label="Card sections" class="tabs">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">About</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Work</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Contact</button>
+    </div>
+    <section role="tabpanel" id="p1" aria-labelledby="t1" class="panel">
+      <p class="lede">Charts that explain the ocean, the weather and the rent.</p>
+      <p class="muted">Graphics reporter turning public data into stories people finish reading. Maps, scrollytelling and a lot of checking.</p>
+    </section>
+    <section role="tabpanel" id="p2" aria-labelledby="t2" class="panel" hidden>
+      <ul class="work"><li><a href="#"><strong>Reef heat</strong><span class="mono">1.1M readers</span></a></li><li><a href="#"><strong>Rent map</strong><span class="mono">6 islands</span></a></li><li><a href="#"><strong>Storm tracker</strong><span class="mono">40 KB</span></a></li><li><a href="#"><strong>Chart style guide</strong><span class="mono">12 reporters</span></a></li></ul>
+    </section>
+    <section role="tabpanel" id="p3" aria-labelledby="t3" class="panel" hidden>
+      <a class="mail" href="mailto:keala@example.com">keala@example.com</a>
+      <p class="muted">Mapping where the island&#39;s water comes from.</p>
+    </section>
+  </article>
+  <p class="preset-note">Preset from The Folio Club · Keala Kahananui is sample content · replace it with yours</p>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>

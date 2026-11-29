@@ -1,0 +1,49 @@
+/* Preset style: Terracotta. Change these variables to restyle the whole page. */
+:root {
+  --bg: #f3e9df;
+  --surface: #ead9c8;
+  --ink: #2a1a12;
+  --muted: #6a5244;
+  --line: #d9c2ad;
+  --accent: #b4471f;
+  --on-accent: #fff7f0;
+  --radius: 4px;
+  --font-display: "DM Serif Display", system-ui, sans-serif;
+  --font-text: "DM Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font-text); }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; margin: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 0.2em; transition: color 160ms var(--ease); }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+::selection { background: var(--accent); color: var(--on-accent); }
+img, svg { max-width: 100%; display: block; }
+ul { margin: 0; padding: 0; list-style: none; }
+.mono { font-family: var(--font-mono); }
+.muted { color: var(--muted); }
+.preset-note { font: 12px/1.5 var(--font-mono); color: var(--muted); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Cardstack layout */
+.stage { min-height: 100vh; display: grid; place-items: center; align-content: center; gap: 20px; padding: 24px; }
+.card { width: min(560px, 100%); background: var(--surface); border: 1px solid var(--line); border-radius: calc(var(--radius) + 6px); padding: clamp(24px, 5vw, 40px); box-shadow: 0 40px 80px -48px rgba(0,0,0,0.55); }
+.head { display: flex; gap: 18px; align-items: center; }
+.badge { flex: none; width: 64px; height: 64px; border-radius: var(--radius); background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font: 700 22px var(--font-display); }
+.head h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); letter-spacing: -0.02em; }
+.tabs { display: flex; gap: 4px; margin: 28px 0 20px; background: var(--bg); padding: 4px; border-radius: calc(var(--radius) + 2px); }
+.tabs button { flex: 1; border: 0; background: none; color: var(--muted); font: 600 14px var(--font-text); padding: 10px; border-radius: var(--radius); cursor: pointer; transition: background 200ms var(--ease), color 200ms var(--ease); }
+.tabs button[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,0.12); }
+.panel { min-height: 170px; animation: in 220ms var(--ease); }
+@keyframes in { from { opacity: 0; transform: translateY(4px); } }
+.lede { font-size: 1.2rem; margin-bottom: 12px; }
+.work li a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.work .mono { color: var(--accent); font-size: 13px; white-space: nowrap; }
+.mail { display: block; font: 600 clamp(1.3rem, 4.5vw, 1.8rem)/1.2 var(--font-display); margin-bottom: 12px; word-break: break-all; }
