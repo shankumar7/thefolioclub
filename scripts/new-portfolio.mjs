@@ -88,7 +88,8 @@ if (type === "prebuilt") {
   );
 }
 if (type === "source") {
-  for (const f of ["index.html", "style.css", "script.js"]) fs.rmSync(path.join(dest, f), { force: true });
+  // No placeholder preview: CI screenshots the built site.
+  for (const f of ["index.html", "style.css", "script.js", "preview.png"]) fs.rmSync(path.join(dest, f), { force: true });
   fs.mkdirSync(path.join(dest, "source"), { recursive: true });
   fs.writeFileSync(
     path.join(dest, "source", "README.md"),
