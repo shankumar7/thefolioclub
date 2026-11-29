@@ -25,7 +25,7 @@ export default function HeroDeck({ portfolios }: { portfolios: Portfolio[] }) {
           <Link
             key={p.slug}
             href={`/portfolio/${p.slug}/`}
-            className="deck-card group absolute left-[22%] top-[18%] block w-[56%] origin-bottom transition-[translate,box-shadow] duration-hover ease-out hover:z-20 hover:[translate:0_-10px] focus-visible:z-20"
+            className="deck-card group absolute left-[22%] top-[18%] block w-[56%] origin-bottom transition-[translate,box-shadow] duration-hover ease-out hover:z-20 motion-safe:hover:[translate:0_-10px] focus-visible:z-20"
             style={
               {
                 "--x": l.x,

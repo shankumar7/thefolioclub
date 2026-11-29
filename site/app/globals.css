@@ -83,7 +83,7 @@
   /* One button system: primary (ink), secondary (outlined), quiet (text). */
   .btn {
     @apply inline-flex h-10 select-none items-center justify-center gap-2 whitespace-nowrap rounded-md px-4 text-small font-medium
-      transition-[background-color,border-color,color,transform] duration-hover ease-out active:scale-[0.97] active:duration-press;
+      transition-[background-color,border-color,color,transform] duration-hover ease-out motion-safe:active:scale-[0.97] active:duration-press;
   }
   .btn-primary {
     @apply btn bg-ink text-paper hover:bg-ink/85;
@@ -99,7 +99,7 @@
   }
   .icon-btn {
     @apply inline-flex h-10 w-10 items-center justify-center rounded-md text-ink-soft
-      transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink active:scale-[0.94];
+      transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink motion-safe:active:scale-[0.94];
   }
 
   .chip {
@@ -150,13 +150,13 @@
   animation-delay: calc(var(--i) * 60ms + 120ms);
 }
 
+/* Reduced motion: nothing moves or scales, but colour and opacity feedback stays.
+   Hover/press transforms use Tailwind's motion-safe: variant; the deal is skipped. */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-delay: 0ms !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
+  html {
+    scroll-behavior: auto;
+  }
+  .deck-card {
+    animation: none;
   }
 }

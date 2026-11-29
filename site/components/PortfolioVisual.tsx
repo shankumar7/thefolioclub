@@ -27,7 +27,7 @@ export default function PortfolioVisual({
       loading={eager ? "eager" : "lazy"}
       decoding="async"
       className={`h-full w-full object-cover object-top ${
-        zoomOnHover ? "transition-transform duration-500 ease-out group-hover:scale-[1.025]" : ""
+        zoomOnHover ? "transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.025]" : ""
       }`}
     />
   );

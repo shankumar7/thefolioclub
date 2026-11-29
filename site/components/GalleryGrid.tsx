@@ -181,7 +181,7 @@ export default function GalleryGrid({
                 type="button"
                 onClick={() => update({ tag: on ? null : t.value })}
                 aria-pressed={on}
-                className={`inline-flex h-8 items-center gap-1.5 rounded-md border px-2.5 text-micro font-medium transition-[background-color,border-color,color,transform] duration-hover ease-out active:scale-[0.96] ${
+                className={`inline-flex h-8 items-center gap-1.5 rounded-md border px-2.5 text-micro font-medium transition-[background-color,border-color,color,transform] duration-hover ease-out motion-safe:active:scale-[0.96] ${
                   on ? "border-ink bg-ink text-paper" : "border-line text-ink-soft hover:border-ink/40 hover:text-ink"
                 }`}
               >

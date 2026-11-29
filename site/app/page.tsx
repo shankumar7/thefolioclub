@@ -68,7 +68,7 @@ export default function HomePage() {
               <h2 className="font-display text-h1 text-ink">Latest additions</h2>
               <Link href="/gallery/" className="group inline-flex items-center gap-1.5 text-small font-medium text-ink transition-colors duration-hover hover:text-accent">
                 All {portfolios.length} portfolios
-                <Icon name="arrow-right" size={16} className="transition-transform duration-hover ease-out group-hover:translate-x-0.5" />
+                <Icon name="arrow-right" size={16} className="transition-transform duration-hover ease-out motion-safe:group-hover:translate-x-0.5" />
               </Link>
             </div>
             <ul className="mt-12 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">

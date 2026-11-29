@@ -8,7 +8,7 @@ import type { Portfolio } from "@/lib/types";
 export default function PortfolioCard({ portfolio: p, eager = false }: { portfolio: Portfolio; eager?: boolean }) {
   const href = `/portfolio/${p.slug}/`;
   return (
-    <article className="folder-tab group relative flex flex-col rounded-lg border border-line bg-card transition-[transform,box-shadow,border-color] duration-hover ease-out hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-lift">
+    <article className="folder-tab group relative flex flex-col rounded-lg border border-line bg-card transition-[transform,box-shadow,border-color] duration-hover ease-out motion-safe:hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-lift">
       <div className="relative aspect-[16/10] overflow-hidden rounded-t-[11px] border-b border-line bg-sunk">
         <PortfolioVisual portfolio={p} eager={eager} zoomOnHover />
       </div>
@@ -36,7 +36,7 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
             <a
               href={asset(p.zipUrl)}
               download={`${p.slug}.zip`}
-              className="relative z-10 inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink active:scale-[0.95]"
+              className="relative z-10 inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink motion-safe:active:scale-[0.95]"
               aria-label={`Download ${p.title} as a ZIP (${formatBytes(p.zipBytes)})`}
             >
               <Icon name="download" size={14} />
@@ -47,7 +47,7 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
               href={p.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="relative z-10 inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink active:scale-[0.95]"
+              className="relative z-10 inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink motion-safe:active:scale-[0.95]"
               aria-label={`Visit ${p.host || "the site"} (opens in a new tab)`}
             >
               Visit

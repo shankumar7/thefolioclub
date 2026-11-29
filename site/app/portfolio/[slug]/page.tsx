@@ -214,9 +214,9 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
       {(prev || next) && (
         <nav className="mt-20 grid gap-4 sm:grid-cols-2" aria-label="Neighbouring portfolios">
           {prev ? (
-            <Link href={`/portfolio/${prev.slug}/`} className="group rounded-lg border border-line p-5 transition-[border-color,transform] duration-hover ease-out hover:-translate-y-0.5 hover:border-ink/30">
+            <Link href={`/portfolio/${prev.slug}/`} className="group rounded-lg border border-line p-5 transition-[border-color,transform] duration-hover ease-out motion-safe:hover:-translate-y-0.5 hover:border-ink/30">
               <span className="inline-flex items-center gap-1.5 text-small text-ink-soft">
-                <Icon name="arrow-left" size={14} className="transition-transform duration-hover ease-out group-hover:-translate-x-0.5" />
+                <Icon name="arrow-left" size={14} className="transition-transform duration-hover ease-out motion-safe:group-hover:-translate-x-0.5" />
                 Previous · <span className="font-mono text-micro">No. {prev.accession}</span>
               </span>
               <span className="mt-2 block font-display text-[1.25rem] text-ink">{prev.title}</span>
@@ -225,10 +225,10 @@ export default function PortfolioPage({ params }: { params: { slug: string } }) 
             <span className="hidden sm:block" />
           )}
           {next && (
-            <Link href={`/portfolio/${next.slug}/`} className="group rounded-lg border border-line p-5 text-right transition-[border-color,transform] duration-hover ease-out hover:-translate-y-0.5 hover:border-ink/30">
+            <Link href={`/portfolio/${next.slug}/`} className="group rounded-lg border border-line p-5 text-right transition-[border-color,transform] duration-hover ease-out motion-safe:hover:-translate-y-0.5 hover:border-ink/30">
               <span className="inline-flex items-center gap-1.5 text-small text-ink-soft">
                 <span className="font-mono text-micro">No. {next.accession}</span> · Next
-                <Icon name="arrow-right" size={14} className="transition-transform duration-hover ease-out group-hover:translate-x-0.5" />
+                <Icon name="arrow-right" size={14} className="transition-transform duration-hover ease-out motion-safe:group-hover:translate-x-0.5" />
               </span>
               <span className="mt-2 block font-display text-[1.25rem] text-ink">{next.title}</span>
             </Link>

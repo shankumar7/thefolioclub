@@ -41,7 +41,7 @@ export default function ContributorsPage() {
                 <li key={p.slug}>
                   <Link
                     href={`/portfolio/${p.slug}/`}
-                    className="inline-flex h-9 items-center gap-2 rounded-md border border-line bg-card px-3 text-small text-ink transition-[border-color,transform] duration-hover ease-out hover:-translate-y-0.5 hover:border-ink/30"
+                    className="inline-flex h-9 items-center gap-2 rounded-md border border-line bg-card px-3 text-small text-ink transition-[border-color,transform] duration-hover ease-out motion-safe:hover:-translate-y-0.5 hover:border-ink/30"
                   >
                     <span className="font-mono text-micro text-ink-soft">No. {p.accession}</span>
                     {p.title}
