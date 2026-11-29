@@ -35,7 +35,10 @@ export default function HomePage() {
   const portfolios = getPeoplePortfolios();
   const total = getAllPortfolios().length;
   const stats = getStats();
-  const latest = portfolios.slice(0, 3);
+  // Show the real thing: the newest submissions that have a preview image. A framework
+  // portfolio joins as soon as CI has built and screenshotted it on deploy.
+  const withPreview = portfolios.filter((p) => p.screenshotUrl);
+  const latest = withPreview.slice(0, 3);
 
   return (
     <>
@@ -67,7 +70,7 @@ export default function HomePage() {
               </p>
             </div>
             <div className="hero__media lg:col-span-6 lg:col-start-7">
-              <HeroDeck portfolios={portfolios.map(toSummary)} />
+              <HeroDeck portfolios={withPreview.map(toSummary)} />
             </div>
           </div>
         </div>
