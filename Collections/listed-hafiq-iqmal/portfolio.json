@@ -1,0 +1,17 @@
+{
+  "name": "Hafiq Iqmal",
+  "title": "Hafiq Iqmal, Software Engineer | Backend & API Engineering | DevSecOps",
+  "slug": "listed-hafiq-iqmal",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Backend & API Engineering | DevSecOps. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hafiq.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

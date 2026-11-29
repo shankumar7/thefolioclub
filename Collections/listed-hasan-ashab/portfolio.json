@@ -1,0 +1,17 @@
+{
+  "name": "Hasan Ashab",
+  "title": "Hasan Ashab, Cloud Architect | DevOps Engineer | Backend Developer",
+  "slug": "listed-hasan-ashab",
+  "type": "external",
+  "category": "developer",
+  "description": "Cloud Architect | DevOps Engineer | Backend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hasan-ashab.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

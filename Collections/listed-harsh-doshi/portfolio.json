@@ -1,0 +1,17 @@
+{
+  "name": "Harsh Doshi",
+  "title": "Harsh Doshi, Cloud Architect | Software Engineer | Agile Certified | Phot",
+  "slug": "listed-harsh-doshi",
+  "type": "external",
+  "category": "developer",
+  "description": "Cloud Architect | Software Engineer | Agile Certified | Phot. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://iamharshdoshi.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

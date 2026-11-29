@@ -1,0 +1,17 @@
+{
+  "name": "Hamza Naseem",
+  "title": "Hamza Naseem's portfolio",
+  "slug": "listed-hamza-naseem",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hamzanaseem.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

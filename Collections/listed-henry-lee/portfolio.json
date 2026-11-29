@@ -1,0 +1,17 @@
+{
+  "name": "Henry Lee",
+  "title": "Henry Lee's portfolio",
+  "slug": "listed-henry-lee",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dragonwarrior.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

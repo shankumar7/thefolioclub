@@ -1,0 +1,17 @@
+{
+  "name": "Hasan Aydoğdu",
+  "title": "Hasan Aydoğdu's portfolio",
+  "slug": "listed-hasan-aydogdu",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://haydogdu1990.github.io/resume-json-css",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

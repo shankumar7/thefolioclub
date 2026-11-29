@@ -1,0 +1,17 @@
+{
+  "name": "Hanzla Tauqeer",
+  "title": "Hanzla Tauqeer's portfolio",
+  "slug": "listed-hanzla-tauqeer",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://github.com/1hanzla100/developer-portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

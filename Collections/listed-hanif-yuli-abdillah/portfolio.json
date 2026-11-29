@@ -1,0 +1,17 @@
+{
+  "name": "Hanif Yuli Abdillah",
+  "title": "Hanif Yuli Abdillah, Ai Software Engineer And Data Science",
+  "slug": "listed-hanif-yuli-abdillah",
+  "type": "external",
+  "category": "developer",
+  "description": "Ai Software Engineer And Data Science. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hanifabdlh.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

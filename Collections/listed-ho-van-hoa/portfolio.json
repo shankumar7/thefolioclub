@@ -1,0 +1,17 @@
+{
+  "name": "Ho Van Hoa",
+  "title": "Ho Van Hoa, Software Engineer",
+  "slug": "listed-ho-van-hoa",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hovanhoa.net/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

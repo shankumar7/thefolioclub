@@ -1,0 +1,17 @@
+{
+  "name": "Himanshu Kumar Mishra",
+  "title": "Himanshu Kumar Mishra, Full Stack Developer | Web Developer",
+  "slug": "listed-himanshu-kumar-mishra",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Web Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hemanshu-mishra.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

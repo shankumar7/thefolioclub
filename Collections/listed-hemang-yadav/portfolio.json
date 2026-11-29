@@ -1,0 +1,17 @@
+{
+  "name": "Hemang Yadav",
+  "title": "Hemang Yadav, Passionate Developer",
+  "slug": "listed-hemang-yadav",
+  "type": "external",
+  "category": "developer",
+  "description": "Passionate Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zemerik.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

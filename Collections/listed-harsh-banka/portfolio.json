@@ -1,0 +1,17 @@
+{
+  "name": "Harsh Banka",
+  "title": "Harsh Banka, Ai/Ml & Software Engineer",
+  "slug": "listed-harsh-banka",
+  "type": "external",
+  "category": "developer",
+  "description": "Ai/Ml & Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://harshbanka.tech/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

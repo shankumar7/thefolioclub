@@ -1,0 +1,17 @@
+{
+  "name": "Hitesh Sahu",
+  "title": "Hitesh Sahu, Full Stack Developer | Frontend/Mobile | Backend | Cloud Inf",
+  "slug": "listed-hitesh-sahu",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Frontend/Mobile | Backend | Cloud Inf. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hiteshsahu.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

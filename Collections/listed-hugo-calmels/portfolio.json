@@ -1,0 +1,17 @@
+{
+  "name": "Hugo Calmels",
+  "title": "Hugo Calmels, Web Developper | React/Next.js/SpringBoot",
+  "slug": "listed-hugo-calmels",
+  "type": "external",
+  "category": "developer",
+  "description": "Web Developper | React/Next.js/SpringBoot. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://hugo-calmels.fr/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

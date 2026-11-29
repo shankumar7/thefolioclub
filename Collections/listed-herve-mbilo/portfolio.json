@@ -1,0 +1,17 @@
+{
+  "name": "Herve Mbilo",
+  "title": "Herve Mbilo, Cloud-Native Software Engineer",
+  "slug": "listed-herve-mbilo",
+  "type": "external",
+  "category": "developer",
+  "description": "Cloud-Native Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://diliwo.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

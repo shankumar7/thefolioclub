@@ -1,0 +1,17 @@
+{
+  "name": "Hafeez Mohamad",
+  "title": "Hafeez Mohamad, Software Engineer | Full Stack Developer | AI Engineer",
+  "slug": "listed-hafeez-mohamad",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Full Stack Developer | AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://haffee.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

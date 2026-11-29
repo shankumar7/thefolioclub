@@ -1,0 +1,17 @@
+{
+  "name": "Houssam Bouzid",
+  "title": "Houssam Bouzid, Software Engineer",
+  "slug": "listed-houssam-bouzid",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://houssambouzid.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

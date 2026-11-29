@@ -1,0 +1,17 @@
+{
+  "name": "Humanshu Jaglan",
+  "title": "Humanshu Jaglan's portfolio",
+  "slug": "listed-humanshu-jaglan",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://humanshu-jaglan.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

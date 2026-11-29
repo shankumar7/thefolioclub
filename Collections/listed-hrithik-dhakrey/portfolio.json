@@ -1,0 +1,17 @@
+{
+  "name": "Hrithik Dhakrey",
+  "title": "Hrithik Dhakrey, Backend Developer",
+  "slug": "listed-hrithik-dhakrey",
+  "type": "external",
+  "category": "developer",
+  "description": "Backend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://iamdhakrey.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
