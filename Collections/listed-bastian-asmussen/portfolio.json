@@ -1,0 +1,17 @@
+{
+  "name": "Bastian Asmussen",
+  "title": "Bastian Asmussen, Systems Programmer | Rust, Nix & Linux",
+  "slug": "listed-bastian-asmussen",
+  "type": "external",
+  "category": "developer",
+  "description": "Systems Programmer | Rust, Nix & Linux. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://asmussen.tech/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

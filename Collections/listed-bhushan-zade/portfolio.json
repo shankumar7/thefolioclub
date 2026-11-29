@@ -1,0 +1,17 @@
+{
+  "name": "Bhushan Zade",
+  "title": "Bhushan Zade, Senior Full Stack Developer (Angular, React, NodeJS)",
+  "slug": "listed-bhushan-zade",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Full Stack Developer (Angular, React, NodeJS). A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://bhushanz.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

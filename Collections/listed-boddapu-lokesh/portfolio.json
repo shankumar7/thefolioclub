@@ -1,0 +1,17 @@
+{
+  "name": "Boddapu Lokesh",
+  "title": "Boddapu Lokesh, Ai-Developer",
+  "slug": "listed-boddapu-lokesh",
+  "type": "external",
+  "category": "developer",
+  "description": "Ai-Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://boddapulokesh.github.io/portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

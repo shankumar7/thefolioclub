@@ -1,0 +1,17 @@
+{
+  "name": "Basil Suhail",
+  "title": "Basil Suhail, AI Driven Developer | Apps, Data & Finance",
+  "slug": "listed-basil-suhail",
+  "type": "external",
+  "category": "developer",
+  "description": "AI Driven Developer | Apps, Data & Finance. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://basilsuhail.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Brihadeesh",
+  "title": "Brihadeesh, Full Stack Developer",
+  "slug": "listed-brihadeesh",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://briha.xyz/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Bana Tawalbeh",
+  "title": "Bana Tawalbeh, Computer Engineer | Developer",
+  "slug": "listed-bana-tawalbeh",
+  "type": "external",
+  "category": "developer",
+  "description": "Computer Engineer | Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rknastenka.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

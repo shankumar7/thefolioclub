@@ -1,0 +1,17 @@
+{
+  "name": "Brhane Giday",
+  "title": "Brhane Giday, Software Engineer | AI Engineer",
+  "slug": "listed-brhane-giday",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://brhane.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

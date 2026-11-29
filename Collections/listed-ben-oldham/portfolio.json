@@ -1,0 +1,17 @@
+{
+  "name": "Ben Oldham",
+  "title": "Ben Oldham, Web Developer",
+  "slug": "listed-ben-oldham",
+  "type": "external",
+  "category": "developer",
+  "description": "Web Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.benoldham.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

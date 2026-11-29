@@ -1,0 +1,17 @@
+{
+  "name": "Brad Myrick",
+  "title": "Brad Myrick, Blockchain/Backend Engineer",
+  "slug": "listed-brad-myrick",
+  "type": "external",
+  "category": "developer",
+  "description": "Blockchain/Backend Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://kodr.pro/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

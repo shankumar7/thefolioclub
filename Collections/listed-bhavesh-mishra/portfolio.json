@@ -1,0 +1,17 @@
+{
+  "name": "Bhavesh Mishra",
+  "title": "Bhavesh Mishra's portfolio",
+  "slug": "listed-bhavesh-mishra",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://bhaveshmishra.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

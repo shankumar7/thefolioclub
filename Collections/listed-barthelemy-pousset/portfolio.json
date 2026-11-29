@@ -1,0 +1,17 @@
+{
+  "name": "Barthélémy Pousset",
+  "title": "Barthélémy Pousset, Full Stack Developer | DevOps",
+  "slug": "listed-barthelemy-pousset",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | DevOps. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://barthelemypousset.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

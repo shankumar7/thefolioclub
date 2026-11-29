@@ -1,0 +1,17 @@
+{
+  "name": "Bob Matyas",
+  "title": "Bob Matyas's portfolio",
+  "slug": "listed-bob-matyas",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.bobmatyas.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

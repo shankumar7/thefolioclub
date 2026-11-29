@@ -1,0 +1,17 @@
+{
+  "name": "Beatriz Neaime",
+  "title": "Beatriz Neaime, Full Stack Web Developer",
+  "slug": "listed-beatriz-neaime",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Web Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://beatrizneaime.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

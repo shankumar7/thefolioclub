@@ -1,0 +1,17 @@
+{
+  "name": "Blanc John Clayton",
+  "title": "Blanc John Clayton's portfolio",
+  "slug": "listed-blanc-john-clayton",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.johnclaytonblanc.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

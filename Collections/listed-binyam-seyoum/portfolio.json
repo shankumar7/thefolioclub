@@ -1,0 +1,17 @@
+{
+  "name": "Binyam Seyoum",
+  "title": "Binyam Seyoum, DevOps & Cloud Solutions Engineer",
+  "slug": "listed-binyam-seyoum",
+  "type": "external",
+  "category": "developer",
+  "description": "DevOps & Cloud Solutions Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://binyam.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

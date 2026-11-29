@@ -1,0 +1,17 @@
+{
+  "name": "Ben Zimmermann",
+  "title": "Ben Zimmermann, Security/OSINT Researcher",
+  "slug": "listed-ben-zimmermann",
+  "type": "external",
+  "category": "developer",
+  "description": "Security/OSINT Researcher. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://benzimmermann.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

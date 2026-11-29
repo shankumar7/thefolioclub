@@ -1,0 +1,17 @@
+{
+  "name": "Bryan Elliott",
+  "title": "Bryan Elliott, Senior/Staff Frontend Leaning Full Stack Software Engineer",
+  "slug": "listed-bryan-elliott",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior/Staff Frontend Leaning Full Stack Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://elliottprogrammer.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

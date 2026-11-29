@@ -1,0 +1,17 @@
+{
+  "name": "Binay Shaw",
+  "title": "Binay Shaw, Mobile Developer",
+  "slug": "listed-binay-shaw",
+  "type": "external",
+  "category": "developer",
+  "description": "Mobile Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://binay-shaw.onrender.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

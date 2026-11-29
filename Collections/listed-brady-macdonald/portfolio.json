@@ -1,0 +1,17 @@
+{
+  "name": "Brady Macdonald",
+  "title": "Brady Macdonald, Full Stack Developer",
+  "slug": "listed-brady-macdonald",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://bradymacdonald.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

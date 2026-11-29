@@ -1,0 +1,17 @@
+{
+  "name": "Bishnu Pokhrel",
+  "title": "Bishnu Pokhrel, Full Stack Laravel Vue Developer",
+  "slug": "listed-bishnu-pokhrel",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Laravel Vue Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://bishnupokhrel.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

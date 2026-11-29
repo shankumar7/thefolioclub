@@ -1,0 +1,17 @@
+{
+  "name": "Barnav Mitra Jos",
+  "title": "Barnav Mitra Jos, Software, Devops, & UGC Engineer",
+  "slug": "listed-barnav-mitra-jos",
+  "type": "external",
+  "category": "developer",
+  "description": "Software, Devops, & UGC Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://jos.gg/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

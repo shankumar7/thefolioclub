@@ -1,0 +1,17 @@
+{
+  "name": "Bekah Hawrot Weigel",
+  "title": "Bekah Hawrot Weigel's portfolio",
+  "slug": "listed-bekah-hawrot-weigel",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://bekahhw.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
