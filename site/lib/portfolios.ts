@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { Portfolio, PortfolioSummary } from "./types";
+import { CARD_FIELDS, type Portfolio, type PortfolioSummary } from "./types";
 
 const DATA_FILE = path.join(process.cwd(), "data", "portfolios.json");
 
@@ -35,7 +35,7 @@ export function getNeighbours(slug: string) {
 
 export function getRelated(p: Portfolio, limit = 3): Portfolio[] {
   return getAllPortfolios()
-    .filter((o) => o.slug !== p.slug && Boolean(o.preset) === Boolean(p.preset))
+    .filter((o) => o.slug !== p.slug && Boolean(o.preset) === Boolean(p.preset) && Boolean(o.listed) === Boolean(p.listed))
     .map((o) => ({
       o,
       score:
@@ -66,15 +66,15 @@ export interface Contributor {
 }
 
 /** Card data only: drops the per-file listing the gallery never shows. */
-export function toSummary({ files: _files, ...rest }: Portfolio): PortfolioSummary {
-  return rest;
+export function toSummary(p: Portfolio): PortfolioSummary {
+  return Object.fromEntries(CARD_FIELDS.map((k) => [k, p[k]])) as PortfolioSummary;
 }
 
 export const isPreset = (p: Pick<Portfolio, "preset">) => Boolean(p.preset);
 
-/** Portfolios made by people (presets left out). */
+/** Portfolios people submitted themselves (presets and imported listings left out). */
 export function getPeoplePortfolios(): Portfolio[] {
-  return getAllPortfolios().filter((p) => !p.preset);
+  return getAllPortfolios().filter((p) => !p.preset && !p.listed);
 }
 
 /** The same layout in other styles, and the same style in other layouts. */
@@ -102,7 +102,8 @@ export function getContributors(): Contributor[] {
 export function getStats() {
   const all = getPeoplePortfolios();
   return {
-    presets: getAllPortfolios().length - all.length,
+    presets: getAllPortfolios().filter((p) => p.preset).length,
+    listed: getAllPortfolios().filter((p) => p.listed).length,
     portfolios: all.length,
     contributors: new Set(all.map((p) => p.author || p.name)).size,
     technologies: new Set(all.flatMap((p) => p.tech.map((t) => t.toLowerCase()))).size,
