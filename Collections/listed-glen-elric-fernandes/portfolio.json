@@ -1,0 +1,17 @@
+{
+  "name": "Glen Elric Fernandes",
+  "title": "Glen Elric Fernandes, Full Stack SDE| Data Science Researcher| Student",
+  "slug": "listed-glen-elric-fernandes",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack SDE| Data Science Researcher| Student. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.glenelric.space/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Gabriel Machado",
+  "title": "Gabriel Machado's portfolio",
+  "slug": "listed-gabriel-machado",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://machado001.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

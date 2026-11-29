@@ -1,0 +1,17 @@
+{
+  "name": "Gaurav Rathva",
+  "title": "Gaurav Rathva, Full Stack Engineer | Mobile & Agentic AI Systems",
+  "slug": "listed-gaurav-rathva",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Engineer | Mobile & Agentic AI Systems. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://gauravrathva.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

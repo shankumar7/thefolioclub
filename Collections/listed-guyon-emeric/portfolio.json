@@ -1,0 +1,17 @@
+{
+  "name": "Guyon Emeric",
+  "title": "Guyon Emeric, Freelance Full Stack Developer",
+  "slug": "listed-guyon-emeric",
+  "type": "external",
+  "category": "developer",
+  "description": "Freelance Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://emericguyon.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

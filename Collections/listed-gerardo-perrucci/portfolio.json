@@ -1,0 +1,17 @@
+{
+  "name": "Gerardo Perrucci",
+  "title": "Gerardo Perrucci's portfolio",
+  "slug": "listed-gerardo-perrucci",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://gperrucci.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

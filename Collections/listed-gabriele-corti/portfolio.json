@@ -1,0 +1,17 @@
+{
+  "name": "Gabriele Corti",
+  "title": "Gabriele Corti's portfolio",
+  "slug": "listed-gabriele-corti",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://borntofrappe.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

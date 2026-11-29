@@ -1,0 +1,17 @@
+{
+  "name": "Gunasree",
+  "title": "Gunasree, AI Engineer | Technical Expertise",
+  "slug": "listed-gunasree",
+  "type": "external",
+  "category": "developer",
+  "description": "AI Engineer | Technical Expertise. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://gunasree-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

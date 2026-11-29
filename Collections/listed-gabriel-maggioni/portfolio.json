@@ -1,0 +1,17 @@
+{
+  "name": "Gabriel Maggioni",
+  "title": "Gabriel Maggioni, Programmer as a hobby - enjoys Linux, Blender, and GameDev.",
+  "slug": "listed-gabriel-maggioni",
+  "type": "external",
+  "category": "developer",
+  "description": "Programmer as a hobby - enjoys Linux, Blender, and GameDev.. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://maggioni.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

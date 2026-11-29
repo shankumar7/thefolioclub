@@ -1,0 +1,17 @@
+{
+  "name": "Ghom Krosmonaute",
+  "title": "Ghom Krosmonaute's portfolio",
+  "slug": "listed-ghom-krosmonaute",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ghomkrosmonaute.github.io/?game",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

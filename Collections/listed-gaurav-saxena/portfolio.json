@@ -1,0 +1,17 @@
+{
+  "name": "Gaurav Saxena",
+  "title": "Gaurav Saxena, Full Stack Engineer | AI Engineer",
+  "slug": "listed-gaurav-saxena",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Engineer | AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.gauravsaxena.site/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

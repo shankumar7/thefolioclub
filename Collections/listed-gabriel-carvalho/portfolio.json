@@ -1,0 +1,17 @@
+{
+  "name": "Gabriel Carvalho",
+  "title": "Gabriel Carvalho, 👨🏽‍💻 Computer Engineering Student",
+  "slug": "listed-gabriel-carvalho",
+  "type": "external",
+  "category": "developer",
+  "description": "👨🏽‍💻 Computer Engineering Student. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://gabrielcarvalho.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

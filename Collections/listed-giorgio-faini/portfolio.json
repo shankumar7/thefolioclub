@@ -1,0 +1,17 @@
+{
+  "name": "Giorgio Faini",
+  "title": "Giorgio Faini's portfolio",
+  "slug": "listed-giorgio-faini",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://giorgiofaini.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ghazi Khan",
+  "title": "Ghazi Khan's portfolio",
+  "slug": "listed-ghazi-khan",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ghazikhan.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
