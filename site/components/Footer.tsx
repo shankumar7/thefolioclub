@@ -31,7 +31,7 @@ const columns = [
 export default function Footer() {
   return (
     <footer className="border-t border-line">
-      <div className="mx-auto grid max-w-content gap-10 px-4 py-14 sm:px-8 md:grid-cols-[1.4fr_repeat(3,1fr)]">
+      <div className="wrap grid gap-10 py-14 md:grid-cols-[1.4fr_repeat(3,1fr)]">
         <div className="max-w-xs">
           <Wordmark />
           <p className="mt-4 text-small text-ink-soft">
@@ -40,7 +40,7 @@ export default function Footer() {
         </div>
         {columns.map((col) => (
           <div key={col.title}>
-            <h2 className="label">{col.title}</h2>
+            <p className="label">{col.title}</p>
             <ul className="mt-3 space-y-2 text-small">
               {col.links.map((l) =>
                 l.raw ? (
