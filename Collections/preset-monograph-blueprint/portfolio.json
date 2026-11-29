@@ -1,0 +1,29 @@
+{
+  "name": "Zainab Olatunji",
+  "title": "Monograph in Blueprint",
+  "slug": "preset-monograph-blueprint",
+  "type": "static",
+  "category": "student",
+  "description": "A typographic one-pager: the name set huge, a numbered index of projects and a plain experience table. Blueprint style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "monograph",
+    "typographic",
+    "single-page",
+    "blueprint",
+    "technical",
+    "monospace"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "monograph",
+    "style": "blueprint",
+    "person": "zainab"
+  }
+}

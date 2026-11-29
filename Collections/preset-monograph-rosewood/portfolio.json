@@ -1,0 +1,29 @@
+{
+  "name": "Lucía Ferrandis",
+  "title": "Monograph in Rosewood",
+  "slug": "preset-monograph-rosewood",
+  "type": "static",
+  "category": "data",
+  "description": "A typographic one-pager: the name set huge, a numbered index of projects and a plain experience table. Rosewood style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "monograph",
+    "typographic",
+    "single-page",
+    "elegant",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "monograph",
+    "style": "rosewood",
+    "person": "lucia"
+  }
+}

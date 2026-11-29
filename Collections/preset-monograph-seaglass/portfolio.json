@@ -1,0 +1,29 @@
+{
+  "name": "Dmitri Volkonsky",
+  "title": "Monograph in Sea glass",
+  "slug": "preset-monograph-seaglass",
+  "type": "static",
+  "category": "developer",
+  "description": "A typographic one-pager: the name set huge, a numbered index of projects and a plain experience table. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "monograph",
+    "typographic",
+    "single-page",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "monograph",
+    "style": "seaglass",
+    "person": "dmitri"
+  }
+}

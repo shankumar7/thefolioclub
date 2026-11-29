@@ -1,0 +1,29 @@
+{
+  "name": "Saoirse Kehoe",
+  "title": "Monograph in Nocturne",
+  "slug": "preset-monograph-nocturne",
+  "type": "static",
+  "category": "designer",
+  "description": "A typographic one-pager: the name set huge, a numbered index of projects and a plain experience table. Nocturne style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "monograph",
+    "typographic",
+    "single-page",
+    "dark-mode",
+    "mint",
+    "developer"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "monograph",
+    "style": "nocturne",
+    "person": "saoirse"
+  }
+}

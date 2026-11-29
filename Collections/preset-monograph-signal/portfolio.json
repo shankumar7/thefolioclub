@@ -1,0 +1,29 @@
+{
+  "name": "Ingrid Solheim",
+  "title": "Monograph in Signal",
+  "slug": "preset-monograph-signal",
+  "type": "static",
+  "category": "creative",
+  "description": "A typographic one-pager: the name set huge, a numbered index of projects and a plain experience table. Signal style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "monograph",
+    "typographic",
+    "single-page",
+    "brutalist",
+    "black",
+    "orange"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "monograph",
+    "style": "signal",
+    "person": "ingrid"
+  }
+}

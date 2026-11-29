@@ -1,0 +1,29 @@
+{
+  "name": "Teodor Ilić",
+  "title": "Monograph in Citrus",
+  "slug": "preset-monograph-citrus",
+  "type": "static",
+  "category": "developer",
+  "description": "A typographic one-pager: the name set huge, a numbered index of projects and a plain experience table. Citrus style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "monograph",
+    "typographic",
+    "single-page",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "monograph",
+    "style": "citrus",
+    "person": "teodor"
+  }
+}
