@@ -11,7 +11,10 @@ const links = [
 
 export default function Navbar() {
   return (
-    <header className="sticky top-0 z-30 border-b border-line/70 bg-paper/85 backdrop-blur-md">
+    <header className="nav sticky top-0 z-30 border-b border-line/70 bg-paper/85 backdrop-blur-md">
+      <a href="#main" className="btn-primary sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50">
+        Skip to content
+      </a>
       <div className="wrap flex h-16 items-center justify-between gap-2 sm:gap-4">
         <Wordmark />
         <nav aria-label="Main" className="flex items-center gap-1">
