@@ -1,0 +1,17 @@
+{
+  "name": "Parth Sharma",
+  "title": "Parth Sharma, Full Stack & Ui/Ux Designer • Founder @ Rune",
+  "slug": "listed-parth-sharma",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack & Ui/Ux Designer • Founder @ Rune. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://parthh.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

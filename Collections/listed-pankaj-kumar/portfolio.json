@@ -1,0 +1,17 @@
+{
+  "name": "Pankaj Kumar",
+  "title": "Pankaj Kumar, Software Engineer",
+  "slug": "listed-pankaj-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pankaj-kumar-techie.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

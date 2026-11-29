@@ -1,0 +1,17 @@
+{
+  "name": "Peter Kyale",
+  "title": "Peter Kyale, Blockchain Developer | Web3",
+  "slug": "listed-peter-kyale",
+  "type": "external",
+  "category": "developer",
+  "description": "Blockchain Developer | Web3. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://studio44.is-a.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

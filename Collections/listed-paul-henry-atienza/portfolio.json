@@ -1,0 +1,17 @@
+{
+  "name": "Paul Henry Atienza",
+  "title": "Paul Henry Atienza, Software Engineer | Enterprise Java Developer",
+  "slug": "listed-paul-henry-atienza",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Enterprise Java Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.paulatienza.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

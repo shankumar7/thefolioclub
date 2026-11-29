@@ -1,0 +1,17 @@
+{
+  "name": "Praveen Kumar Purushothaman",
+  "title": "Praveen Kumar Purushothaman's portfolio",
+  "slug": "listed-praveen-kumar-purushothaman",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack React Js Developer | Director Of Engineering. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://praveen.science/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

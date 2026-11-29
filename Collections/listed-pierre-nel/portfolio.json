@@ -1,0 +1,17 @@
+{
+  "name": "Pierre Nel",
+  "title": "Pierre Nel, Full Stack Developer | Ux/Ui Designer",
+  "slug": "listed-pierre-nel",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Ux/Ui Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pierre.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

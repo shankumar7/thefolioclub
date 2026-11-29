@@ -1,0 +1,17 @@
+{
+  "name": "Patrick Reid",
+  "title": "Patrick Reid's portfolio",
+  "slug": "listed-patrick-reid",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://iamreliq.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

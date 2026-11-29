@@ -1,0 +1,17 @@
+{
+  "name": "Puja Sridhar",
+  "title": "Puja Sridhar, Interactive Rag-Powered Terminal And Gui Portfolio.",
+  "slug": "listed-puja-sridhar",
+  "type": "external",
+  "category": "developer",
+  "description": "Interactive Rag-Powered Terminal And Gui Portfolio.. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pujasridhar.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

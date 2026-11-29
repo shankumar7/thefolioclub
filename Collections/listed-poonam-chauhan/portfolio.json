@@ -1,0 +1,17 @@
+{
+  "name": "Poonam Chauhan",
+  "title": "Poonam Chauhan's portfolio",
+  "slug": "listed-poonam-chauhan",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://poo17nam.github.io/profile",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

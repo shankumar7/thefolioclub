@@ -1,0 +1,17 @@
+{
+  "name": "Pushkar Patel",
+  "title": "Pushkar Patel's portfolio",
+  "slug": "listed-pushkar-patel",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://thepushkarp.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

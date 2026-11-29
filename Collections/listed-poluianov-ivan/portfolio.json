@@ -1,0 +1,17 @@
+{
+  "name": "Poluianov Ivan",
+  "title": "Poluianov Ivan, Senior Software Engineer",
+  "slug": "listed-poluianov-ivan",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://poluianov.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

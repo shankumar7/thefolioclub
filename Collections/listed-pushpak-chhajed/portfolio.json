@@ -1,0 +1,17 @@
+{
+  "name": "Pushpak Chhajed",
+  "title": "Pushpak Chhajed's portfolio",
+  "slug": "listed-pushpak-chhajed",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pushpak1300.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

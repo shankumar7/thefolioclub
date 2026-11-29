@@ -1,0 +1,17 @@
+{
+  "name": "Pranay Bandaru",
+  "title": "Pranay Bandaru, Data Science",
+  "slug": "listed-pranay-bandaru",
+  "type": "external",
+  "category": "developer",
+  "description": "Data Science. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pranaybandaru.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

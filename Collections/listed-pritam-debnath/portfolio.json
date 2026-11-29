@@ -1,0 +1,17 @@
+{
+  "name": "Pritam Debnath",
+  "title": "Pritam Debnath, Frontend Developer",
+  "slug": "listed-pritam-debnath",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pridebnath.github.io/portfolio-v2",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

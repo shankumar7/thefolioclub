@@ -1,0 +1,17 @@
+{
+  "name": "Phyo Min Thein",
+  "title": "Phyo Min Thein, Full Stack Developer | AI Engineer",
+  "slug": "listed-phyo-min-thein",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://phyominthein.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

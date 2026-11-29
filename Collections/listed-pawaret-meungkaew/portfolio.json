@@ -1,0 +1,17 @@
+{
+  "name": "Pawaret Meungkaew",
+  "title": "Pawaret Meungkaew's portfolio",
+  "slug": "listed-pawaret-meungkaew",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.pawaret.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

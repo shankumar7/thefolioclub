@@ -1,0 +1,17 @@
+{
+  "name": "Poorvaj Hinge",
+  "title": "Poorvaj Hinge, DevOps and AIOps Software Engineer",
+  "slug": "listed-poorvaj-hinge",
+  "type": "external",
+  "category": "developer",
+  "description": "DevOps and AIOps Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://poorvajhinge.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

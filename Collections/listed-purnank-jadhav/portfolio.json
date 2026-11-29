@@ -1,0 +1,17 @@
+{
+  "name": "Purnank Jadhav",
+  "title": "Purnank Jadhav, Front-End Engineer",
+  "slug": "listed-purnank-jadhav",
+  "type": "external",
+  "category": "developer",
+  "description": "Front-End Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://purnankjadhav-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

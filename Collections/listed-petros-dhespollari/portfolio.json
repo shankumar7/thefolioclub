@@ -1,0 +1,17 @@
+{
+  "name": "Petros Dhespollari",
+  "title": "Petros Dhespollari, iOS Engineer",
+  "slug": "listed-petros-dhespollari",
+  "type": "external",
+  "category": "developer",
+  "description": "iOS Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://peterdsp.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Philip Johnson",
+  "title": "Philip Johnson's portfolio",
+  "slug": "listed-philip-johnson",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://philipmjohnson.org/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

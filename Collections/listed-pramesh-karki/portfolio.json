@@ -1,0 +1,17 @@
+{
+  "name": "Pramesh Karki",
+  "title": "Pramesh Karki's portfolio",
+  "slug": "listed-pramesh-karki",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://karkipramesh.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

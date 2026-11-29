@@ -1,0 +1,17 @@
+{
+  "name": "Prajwol Karki",
+  "title": "Prajwol Karki's portfolio",
+  "slug": "listed-prajwol-karki",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://prajwolkarki.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

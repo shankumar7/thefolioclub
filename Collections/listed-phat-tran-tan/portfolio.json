@@ -1,0 +1,17 @@
+{
+  "name": "Phat Tran Tan",
+  "title": "Phat Tran Tan, Software Engineer | Frontend Developer",
+  "slug": "listed-phat-tran-tan",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-ttp.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
