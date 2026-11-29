@@ -11,6 +11,8 @@
 //   --report <file>  also write a JSON report
 //   --strict         exit 1 if any build fails (CI's PR check); otherwise a
 //                    failed portfolio is skipped so one bad build can't stop a deploy
+//   --previews       screenshot each built portfolio that has no preview image of
+//                    its own into <out>/<slug>.preview.png (needs Playwright)
 //
 // Each build runs on a throwaway copy of the project with:
 //   - the package manager the lockfile names, installing exactly the lockfile
@@ -26,6 +28,8 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import http from "node:http";
+import { createRequire } from "node:module";
 import { spawnSync } from "node:child_process";
 import {
   BUILD_CACHE_DIR,
@@ -36,6 +40,7 @@ import {
   buildSpec,
   listPortfolioFolders,
   readJSONSafe,
+  rebaseAbsolutePaths,
   servedBase,
   walkFolder,
 } from "./lib/portfolio.mjs";
@@ -48,6 +53,7 @@ const flag = (name) => {
 const OUT = path.resolve(flag("--out") || BUILD_CACHE_DIR);
 const REPORT = flag("--report");
 const STRICT = args.includes("--strict");
+const PREVIEWS = args.includes("--previews");
 const TIMEOUT_MS = Number(process.env.FOLIO_BUILD_TIMEOUT_MS || 10 * 60 * 1000);
 const SITE_BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
@@ -151,6 +157,7 @@ for (const { slug, m } of sources) {
       fs.mkdirSync(path.dirname(to), { recursive: true });
       fs.copyFileSync(f.abs, to);
     }
+    rebaseAbsolutePaths(dest, base);
     results.push({ slug, ok: true, seconds: Math.round((Date.now() - started) / 1000), files: out.files.length });
     console.log(`✔ ${COLLECTIONS_DIRNAME}/${slug}: built ${out.files.length} files in ${Math.round((Date.now() - started) / 1000)}s`);
   } catch (err) {
@@ -159,6 +166,65 @@ for (const { slug, m } of sources) {
     console.log(`✖ ${COLLECTIONS_DIRNAME}/${slug}: ${err.message}\n${log.join("\n")}\n`);
   } finally {
     fs.rmSync(work, { recursive: true, force: true });
+  }
+}
+
+// ---------- previews for portfolios without a screenshot ----------
+async function loadPlaywright() {
+  try {
+    return await import("playwright");
+  } catch {
+    try {
+      return createRequire(path.join(process.execPath, "..", "..", "lib", "node_modules", "x.js"))("playwright");
+    } catch {
+      return null;
+    }
+  }
+}
+
+/** Serve OUT at <SITE_BASE>/collections/<slug>/..., the URL shape the site uses. */
+function serveBuilds() {
+  const prefix = `${SITE_BASE.replace(/\/+$/, "")}/collections/`;
+  const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".woff2": "font/woff2", ".json": "application/json" };
+  const server = http.createServer((req, res) => {
+    let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
+    if (!p.startsWith(prefix)) return res.writeHead(404).end();
+    let file = path.join(OUT, p.slice(prefix.length));
+    if (!file.startsWith(OUT)) return res.writeHead(403).end();
+    if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, "index.html");
+    if (!fs.existsSync(file) && fs.existsSync(`${file}.html`)) file = `${file}.html`;
+    if (!fs.existsSync(file)) return res.writeHead(404).end();
+    res.writeHead(200, { "content-type": types[path.extname(file).toLowerCase()] || "application/octet-stream" });
+    fs.createReadStream(file).pipe(res);
+  });
+  return new Promise((resolve) => server.listen(0, "127.0.0.1", () => resolve(server)));
+}
+
+if (PREVIEWS) {
+  const need = results.filter((r) => r.ok).filter((r) => {
+    const m = sources.find((x) => x.slug === r.slug).m;
+    return !(m.screenshot && fs.existsSync(path.join(COLLECTIONS_DIR, r.slug, m.screenshot)));
+  });
+  const pw = need.length ? await loadPlaywright() : null;
+  if (need.length && !pw) console.log("Playwright not found: skipping previews.");
+  if (need.length && pw) {
+    const server = await serveBuilds();
+    const { port } = server.address();
+    const browser = await pw.chromium.launch();
+    const page = await browser.newPage({ viewport: { width: 1200, height: 750 }, deviceScaleFactor: 1 });
+    for (const r of need) {
+      try {
+        await page.goto(`http://127.0.0.1:${port}${servedBase(r.slug, SITE_BASE)}/`, { waitUntil: "networkidle", timeout: 30000 });
+        await page.waitForTimeout(1500);
+        await page.screenshot({ path: path.join(OUT, `${r.slug}.preview.png`) });
+        r.preview = true;
+        console.log(`✔ preview for ${r.slug}`);
+      } catch (err) {
+        console.log(`✖ preview for ${r.slug}: ${err.message}`);
+      }
+    }
+    await browser.close();
+    server.close();
   }
 }
 

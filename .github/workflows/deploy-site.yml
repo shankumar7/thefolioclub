@@ -54,7 +54,10 @@ jobs:
       - name: Build source portfolios
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.base.outputs.path }}
-        run: node scripts/build-sources.mjs --all --report build-report.json
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+          node scripts/build-sources.mjs --all --previews --report build-report.json
       - uses: actions/upload-artifact@v4
         with:
           name: folio-build
