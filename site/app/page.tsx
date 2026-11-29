@@ -38,31 +38,35 @@ export default function HomePage() {
   return (
     <>
       {/* Hero: the first screen, alone */}
-      <section id="home" className="sec hero">
-        <div className="wrap grid items-start gap-12 lg:grid-cols-12 lg:gap-x-6">
-          <div className="hero-text lg:col-span-6">
-            <h1 className="font-display text-display font-normal text-ink">Portfolios worth stealing.</h1>
-            <p className="mt-6 max-w-[34rem] text-[1.125rem] leading-relaxed text-ink-soft">
-              An open collection of personal sites built by developers and designers. Try any of them live,
-              download the code, and start yours from something real.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/gallery/" className="btn-primary !h-11 !px-5">
-                Browse the gallery
-                <Icon name="arrow-right" size={16} />
-              </Link>
-              <Link href="/submit/#link" className="btn-secondary !h-11 !px-5">
-                <Icon name="link" size={16} />
-                Add just a link
-              </Link>
+      <section id="home" className="sec hero hero--split" data-enter aria-labelledby="hero-h">
+        <div className="wrap">
+          <div className="hero-text hero__grid grid items-start gap-12 lg:grid-cols-12 lg:gap-x-6">
+            <div className="hero__text lg:col-span-5">
+              <h1 id="hero-h" className="font-display text-display font-normal text-ink">
+                Portfolios worth stealing.
+              </h1>
+              <p className="mt-6 max-w-[34rem] text-[1.125rem] leading-relaxed text-ink-soft">
+                An open collection of personal sites built by developers and designers. Try any of them live,
+                download the code, and start yours from something real.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link href="/gallery/" className="btn-primary !h-11 !px-5">
+                  Browse the gallery
+                  <Icon name="arrow-right" size={16} />
+                </Link>
+                <Link href="/submit/#link" className="btn-secondary !h-11 !px-5">
+                  <Icon name="link" size={16} />
+                  Add just a link
+                </Link>
+              </div>
+              <p className="mt-8 hidden text-small text-ink-soft sm:block">
+                {plural(stats.portfolios, "portfolio", "portfolios")} from {plural(stats.contributors, "person", "people")}.{" "}
+                {stats.live} run live in your browser.
+              </p>
             </div>
-            <p className="mt-8 hidden text-small text-ink-soft sm:block">
-              {plural(stats.portfolios, "portfolio", "portfolios")} from {plural(stats.contributors, "person", "people")}.{" "}
-              {stats.live} run live in your browser.
-            </p>
-          </div>
-          <div className="lg:col-span-6">
-            <HeroDeck portfolios={portfolios} />
+            <div className="hero__media lg:col-span-6 lg:col-start-7">
+              <HeroDeck portfolios={portfolios} />
+            </div>
           </div>
         </div>
       </section>
@@ -91,7 +95,7 @@ export default function HomePage() {
 
       {/* How it works: one screen on its own ground, opened by the dealt moment */}
       <section
-        className="sec bg-sunk"
+        className="sec g2m bg-sunk"
         style={{ "--hm": 2 } as React.CSSProperties}
         data-moment="iris-opens"
         data-moment-opts='{"from": "base"}'
@@ -148,6 +152,9 @@ export default function HomePage() {
 
       {/* The kit's moment loader (MIT, tasteskill). Without it, or under reduced motion, the section simply stands. */}
       <Script id="moments" type="module" src={`${BASE_PATH}/assets/moments/moments.js`} strategy="afterInteractive" />
+      {/* The kit's motion layer: the hero's entrance (h1 line by line, then the lead and buttons, the picture settling). */}
+      <link rel="stylesheet" href={`${BASE_PATH}/assets/motion/motion.css`} />
+      <Script id="motion" type="module" src={`${BASE_PATH}/assets/motion/motion.js`} strategy="afterInteractive" />
     </>
   );
 }

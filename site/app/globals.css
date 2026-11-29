@@ -186,6 +186,12 @@ body:has(#home) footer.closing > .wrap {
   .sec.hero {
     height: 100svh;
   }
+  /* .g2m: a two-screen phone section as two rows, each starting on its own screen. */
+  .sec.g2m > .wrap {
+    height: 100%;
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+    row-gap: 144px;
+  }
 }
 /* Small phones (under 375px): grow rather than let content run into the next section. */
 @media (max-width: 374px) {
@@ -209,19 +215,6 @@ main {
 }
 body:has(#home) main {
   padding-top: 0;
-}
-
-/* --- The hero entrance: three folios dealt out from under the lead card. ---
-   At rest nothing is tilted or overlapping; each card starts where the lead
-   card sits (--fx/--fy) and slides to its own place once. */
-@keyframes deal {
-  from {
-    transform: translate(var(--fx, 0), var(--fy, 0)) scale(0.96);
-  }
-}
-.deck-card {
-  animation: deal 640ms var(--ease-out) both;
-  animation-delay: calc(var(--i) * 70ms + 100ms);
 }
 
 /* State changes: one motion language (expo out, transform + opacity only). */
@@ -254,9 +247,6 @@ body:has(#home) main {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .deck-card {
-    animation: none;
   }
   .results-in,
   .icon-in {
