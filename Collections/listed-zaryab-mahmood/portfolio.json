@@ -1,0 +1,17 @@
+{
+  "name": "Zaryab Mahmood",
+  "title": "Zaryab Mahmood, Full Stack Developer",
+  "slug": "listed-zaryab-mahmood",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zubbihawk.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

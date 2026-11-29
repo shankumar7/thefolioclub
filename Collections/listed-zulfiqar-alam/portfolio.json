@@ -1,0 +1,17 @@
+{
+  "name": "Zulfiqar Alam",
+  "title": "Zulfiqar Alam's portfolio",
+  "slug": "listed-zulfiqar-alam",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zulfiqaralam18.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

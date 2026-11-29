@@ -1,0 +1,17 @@
+{
+  "name": "Zobaidul Kazi",
+  "title": "Zobaidul Kazi's portfolio",
+  "slug": "listed-zobaidul-kazi",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zobkazi.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

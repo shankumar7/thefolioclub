@@ -1,0 +1,17 @@
+{
+  "name": "Zuned Aalim",
+  "title": "Zuned Aalim, Full Stack Web Developer",
+  "slug": "listed-zuned-aalim",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Web Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zunedaalim.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Zubayer Hossain Patowari",
+  "title": "Zubayer Hossain Patowari, Ai Engineer",
+  "slug": "listed-zubayer-hossain-patowari",
+  "type": "external",
+  "category": "developer",
+  "description": "Ai Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zubayer-sigma.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

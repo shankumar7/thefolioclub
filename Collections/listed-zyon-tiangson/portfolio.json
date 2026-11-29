@@ -1,0 +1,17 @@
+{
+  "name": "Zyon Tiangson",
+  "title": "Zyon Tiangson, .Net Developer",
+  "slug": "listed-zyon-tiangson",
+  "type": "external",
+  "category": "developer",
+  "description": ".Net Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zyon-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

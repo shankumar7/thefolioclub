@@ -1,0 +1,17 @@
+{
+  "name": "Zangwei Zheng",
+  "title": "Zangwei Zheng, Full Stack Developer | Ai Researcher",
+  "slug": "listed-zangwei-zheng",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Ai Researcher. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://zangwei.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
