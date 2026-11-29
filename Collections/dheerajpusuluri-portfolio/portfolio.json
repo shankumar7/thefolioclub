@@ -1,0 +1,13 @@
+{
+  "name": "Dheeraj Pusuluri",
+  "title": "Engineer, builder and leader portfolio",
+  "slug": "dheerajpusuluri-portfolio",
+  "type": "source",
+  "category": "developer",
+  "description": "A developer portfolio with animated sections for experience, projects like SecureNodeX and ClassCom, achievements and a resume download.",
+  "tech": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
+  "tags": ["developer", "animated", "projects"],
+  "github": "https://github.com/DheerajPusuluri",
+  "repository": "https://github.com/DheerajPusuluri/Portfolio",
+  "build": { "script": "build", "output": "out" }
+}
