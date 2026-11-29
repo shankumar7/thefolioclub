@@ -28,11 +28,11 @@ export default function Navbar() {
             </Link>
           ))}
           <ThemeToggle />
-          <a href={REPO_URL} target="_blank" rel="noopener noreferrer" className="icon-btn max-[359px]:hidden" aria-label="Source on GitHub">
+          <a href={REPO_URL} target="_blank" rel="noopener noreferrer" className="icon-btn max-sm:hidden" aria-label="Source on GitHub">
             <Icon name="github" size={18} />
           </a>
-          <Link href="/submit/" className="btn-primary btn-sm ml-1 !h-9 !px-3 !text-small sm:ml-2">
-            Add yours
+          <Link href="/submit/" className="btn-primary btn-sm ml-1 !h-11 !px-4 !text-small sm:ml-2">
+            Add your portfolio
           </Link>
         </nav>
       </div>

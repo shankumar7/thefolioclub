@@ -36,7 +36,7 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
             <a
               href={asset(p.zipUrl)}
               download={`${p.slug}.zip`}
-              className="relative z-10 inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink motion-safe:active:scale-[0.95]"
+              className="relative z-10 inline-flex h-11 items-center gap-1.5 rounded-md px-3 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink motion-safe:active:scale-[0.95]"
               aria-label={`Download ${p.title} as a ZIP (${formatBytes(p.zipBytes)})`}
             >
               <Icon name="download" size={14} />
@@ -47,7 +47,7 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
               href={p.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="relative z-10 inline-flex h-8 items-center gap-1.5 rounded-md px-2 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink motion-safe:active:scale-[0.95]"
+              className="relative z-10 inline-flex h-11 items-center gap-1.5 rounded-md px-3 text-micro font-medium text-ink-soft transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink motion-safe:active:scale-[0.95]"
               aria-label={`Visit ${p.host || "the site"} (opens in a new tab)`}
             >
               Visit

@@ -118,7 +118,7 @@
     @apply h-8 px-3 text-micro;
   }
   .icon-btn {
-    @apply inline-flex h-10 w-10 items-center justify-center rounded-md text-ink-soft
+    @apply inline-flex h-11 w-11 items-center justify-center rounded-md text-ink-soft
       transition-[background-color,color,transform] duration-hover ease-out hover:bg-sunk hover:text-ink motion-safe:active:scale-[0.94];
   }
 
