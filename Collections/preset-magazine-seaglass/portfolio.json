@@ -1,0 +1,29 @@
+{
+  "name": "Elif Demirci",
+  "title": "Magazine in Sea glass",
+  "slug": "preset-magazine-seaglass",
+  "type": "static",
+  "category": "developer",
+  "description": "An editorial front page: masthead, a lead story about the person, a pull quote and the projects as articles. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "magazine",
+    "editorial",
+    "columns",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "magazine",
+    "style": "seaglass",
+    "person": "elif"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Keala Kahananui",
+  "title": "Magazine in Nocturne",
+  "slug": "preset-magazine-nocturne",
+  "type": "static",
+  "category": "data",
+  "description": "An editorial front page: masthead, a lead story about the person, a pull quote and the projects as articles. Nocturne style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "magazine",
+    "editorial",
+    "columns",
+    "dark-mode",
+    "mint",
+    "developer"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "magazine",
+    "style": "nocturne",
+    "person": "keala"
+  }
+}

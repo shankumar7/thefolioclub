@@ -1,0 +1,29 @@
+{
+  "name": "Ifeoluwa Bankole",
+  "title": "Magazine in Terracotta",
+  "slug": "preset-magazine-terracotta",
+  "type": "static",
+  "category": "designer",
+  "description": "An editorial front page: masthead, a lead story about the person, a pull quote and the projects as articles. Terracotta style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "magazine",
+    "editorial",
+    "columns",
+    "warm",
+    "serif",
+    "earthy"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "magazine",
+    "style": "terracotta",
+    "person": "ifeoluwa"
+  }
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<!--
+  Magazine layout · Blueprint style · a preset from The Folio Club.
+  Everything about "Nalini Rajapaksa" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nalini Rajapaksa — Machine learning engineer</title>
+<meta name="description" content="Small models, shipped, measured." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-magazine">
+<header class="mast">
+  <p class="issue mono">Issue 2026 · Colombo</p>
+  <h1>Nalini Rajapaksa</h1>
+  <nav aria-label="Sections"><a href="#lead">Profile</a><a href="#work">Work</a><a href="#cv">Record</a><a href="mailto:nalini@example.com">Write</a></nav>
+</header>
+<main>
+  <article id="lead" class="lead">
+    <h2>Small models, shipped, measured.</h2>
+    <p class="standfirst">Machine learning engineer. I take models from notebooks to phones and servers, with evaluation that survives contact with real users.</p>
+    <blockquote>“Distilling a speech model to run on a $40 phone.”</blockquote>
+  </article>
+  <section id="work" class="work">
+    <h2 class="sec">Work</h2>
+    <div class="cols">
+      <article class="story first">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="10" height="80" fill="currentColor" opacity="0.25"/><rect x="20" y="0" width="10" height="80" fill="currentColor" opacity="0.5"/><rect x="40" y="0" width="10" height="80" fill="currentColor" opacity="0.75"/><rect x="60" y="0" width="10" height="80" fill="currentColor" opacity="0.25"/><rect x="80" y="0" width="10" height="80" fill="currentColor" opacity="0.5"/><rect x="100" y="0" width="10" height="80" fill="currentColor" opacity="0.75"/></svg></a>
+        <p class="kicker mono">2026 · 11% WER</p>
+        <h3><a href="#">Sinhala ASR</a></h3>
+        <p>On-device speech recognition for Sinhala and Tamil, 40 MB, works offline.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="10" cy="10" r="5" fill="currentColor"/><circle cx="30" cy="10" r="5" fill="currentColor"/><circle cx="50" cy="10" r="5" fill="currentColor"/><circle cx="70" cy="10" r="5" fill="currentColor"/><circle cx="90" cy="10" r="5" fill="currentColor"/><circle cx="110" cy="10" r="3" fill="currentColor"/><circle cx="10" cy="30" r="5" fill="currentColor"/><circle cx="30" cy="30" r="5" fill="currentColor"/><circle cx="50" cy="30" r="5" fill="currentColor"/><circle cx="70" cy="30" r="5" fill="currentColor"/><circle cx="90" cy="30" r="3" fill="currentColor"/><circle cx="110" cy="30" r="2" fill="currentColor"/><circle cx="10" cy="50" r="5" fill="currentColor"/><circle cx="30" cy="50" r="5" fill="currentColor"/><circle cx="50" cy="50" r="5" fill="currentColor"/><circle cx="70" cy="50" r="3" fill="currentColor"/><circle cx="90" cy="50" r="2" fill="currentColor"/><circle cx="110" cy="50" r="2" fill="currentColor"/><circle cx="10" cy="70" r="5" fill="currentColor"/><circle cx="30" cy="70" r="5" fill="currentColor"/><circle cx="50" cy="70" r="3" fill="currentColor"/><circle cx="70" cy="70" r="2" fill="currentColor"/><circle cx="90" cy="70" r="2" fill="currentColor"/><circle cx="110" cy="70" r="2" fill="currentColor"/></svg></a>
+        <p class="kicker mono">2025 · 30 slices</p>
+        <h3><a href="#">eval-harness</a></h3>
+        <p>A regression suite for models: every release compared on 30 real-world slices.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 60 L20 -11 L40 4 L60 -11 L80 4 L100 12 L120 16 L120 80 L0 80 Z" fill="currentColor" opacity="0.35"/><path d="M0 60 L20 -11 L40 4 L60 -11 L80 4 L100 12 L120 16" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <p class="kicker mono">2024 · 92% top-1</p>
+        <h3><a href="#">Crop doctor</a></h3>
+        <p>Leaf-disease classifier for tea and rice farmers, running on budget phones.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="7.5" height="80" fill="currentColor" opacity="0.25"/><rect x="15" y="0" width="7.5" height="80" fill="currentColor" opacity="0.5"/><rect x="30" y="0" width="7.5" height="80" fill="currentColor" opacity="0.75"/><rect x="45" y="0" width="7.5" height="80" fill="currentColor" opacity="0.25"/><rect x="60" y="0" width="7.5" height="80" fill="currentColor" opacity="0.5"/><rect x="75" y="0" width="7.5" height="80" fill="currentColor" opacity="0.75"/><rect x="90" y="0" width="7.5" height="80" fill="currentColor" opacity="0.25"/><rect x="105" y="0" width="7.5" height="80" fill="currentColor" opacity="0.5"/></svg></a>
+        <p class="kicker mono">2023 · 3 incidents caught</p>
+        <h3><a href="#">drift-watch</a></h3>
+        <p>Alerts when production inputs stop looking like training data.</p>
+      </article>
+    </div>
+  </section>
+  <section id="cv" class="cv">
+    <h2 class="sec">Record</h2>
+    <div class="cv-grid">
+      <div><p class="mono muted">2023 — now</p><h3>Lanka Voice AI</h3><p>ML engineer. Speech models for local languages.</p></div><div><p class="mono muted">2021 — 2023</p><h3>AgriSense</h3><p>ML engineer. Computer vision for agriculture.</p></div><div><p class="mono muted">2019 — 2021</p><h3>University of Moratuwa</h3><p>Teaching assistant. Machine learning course labs.</p></div>
+      <div><p class="mono muted">Education</p><h3>B.Sc. Computer Science and Engineering, University of Moratuwa</h3><p class="muted">PyTorch, ONNX, Python, MLOps, Evaluation</p></div>
+    </div>
+  </section>
+</main>
+<footer class="colophon"><a href="mailto:nalini@example.com">nalini@example.com</a><p class="preset-note">Preset from The Folio Club · Nalini Rajapaksa is sample content · replace it with yours</p></footer>
+
+</body>
+</html>

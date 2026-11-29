@@ -1,0 +1,29 @@
+{
+  "name": "Vikrant Sahni",
+  "title": "Magazine in Swiss",
+  "slug": "preset-magazine-swiss",
+  "type": "static",
+  "category": "student",
+  "description": "An editorial front page: masthead, a lead story about the person, a pull quote and the projects as articles. Swiss style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "magazine",
+    "editorial",
+    "columns",
+    "swiss",
+    "grid",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "magazine",
+    "style": "swiss",
+    "person": "vikrant"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Marguerite Delaunay",
+  "title": "Magazine in Rosewood",
+  "slug": "preset-magazine-rosewood",
+  "type": "static",
+  "category": "creative",
+  "description": "An editorial front page: masthead, a lead story about the person, a pull quote and the projects as articles. Rosewood style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "magazine",
+    "editorial",
+    "columns",
+    "elegant",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "magazine",
+    "style": "rosewood",
+    "person": "marguerite"
+  }
+}

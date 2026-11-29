@@ -1,0 +1,66 @@
+<!doctype html>
+<!--
+  Magazine layout · Graphite style · a preset from The Folio Club.
+  Everything about "Felix Brandauer" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Felix Brandauer — Site reliability engineer</title>
+<meta name="description" content="Fewer pages, faster recoveries." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Karla:wght@400;500;700&family=Fira+Code:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-magazine">
+<header class="mast">
+  <p class="issue mono">Issue 2026 · Graz</p>
+  <h1>Felix Brandauer</h1>
+  <nav aria-label="Sections"><a href="#lead">Profile</a><a href="#work">Work</a><a href="#cv">Record</a><a href="mailto:felix@example.com">Write</a></nav>
+</header>
+<main>
+  <article id="lead" class="lead">
+    <h2>Fewer pages, faster recoveries.</h2>
+    <p class="standfirst">Site reliability engineer. SRE who prefers boring infrastructure, honest dashboards and blameless post-mortems that actually change something.</p>
+    <blockquote>“Replacing a 900-line bash deploy script with 90 lines of Go.”</blockquote>
+  </article>
+  <section id="work" class="work">
+    <h2 class="sec">Work</h2>
+    <div class="cols">
+      <article class="story first">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="6" height="80" fill="currentColor" opacity="0.25"/><rect x="12" y="0" width="6" height="80" fill="currentColor" opacity="0.5"/><rect x="24" y="0" width="6" height="80" fill="currentColor" opacity="0.75"/><rect x="36" y="0" width="6" height="80" fill="currentColor" opacity="0.25"/><rect x="48" y="0" width="6" height="80" fill="currentColor" opacity="0.5"/><rect x="60" y="0" width="6" height="80" fill="currentColor" opacity="0.75"/><rect x="72" y="0" width="6" height="80" fill="currentColor" opacity="0.25"/><rect x="84" y="0" width="6" height="80" fill="currentColor" opacity="0.5"/><rect x="96" y="0" width="6" height="80" fill="currentColor" opacity="0.75"/><rect x="108" y="0" width="6" height="80" fill="currentColor" opacity="0.25"/></svg></a>
+        <p class="kicker mono">2026 · −80% pages</p>
+        <h3><a href="#">pager-diet</a></h3>
+        <p>Cut on-call pages by 80% by deleting alerts nobody acted on.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="60" cy="40" r="4.222222222222222" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.9090909090909091"/><circle cx="60" cy="40" r="8.444444444444445" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.8181818181818181"/><circle cx="60" cy="40" r="12.666666666666668" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.7272727272727273"/><circle cx="60" cy="40" r="16.88888888888889" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6363636363636364"/><circle cx="60" cy="40" r="21.11111111111111" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5454545454545454"/><circle cx="60" cy="40" r="25.333333333333336" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.4545454545454546"/><circle cx="60" cy="40" r="29.555555555555557" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.36363636363636365"/><circle cx="60" cy="40" r="33.77777777777778" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.2727272727272727"/><circle cx="60" cy="40" r="38" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.18181818181818177"/></svg></a>
+        <p class="kicker mono">2025 · 4 min setup</p>
+        <h3><a href="#">cluster-in-a-box</a></h3>
+        <p>Reproducible dev clusters from one Nix file.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="60" cy="40" r="4.75" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.9"/><circle cx="60" cy="40" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.8"/><circle cx="60" cy="40" r="14.25" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.7"/><circle cx="60" cy="40" r="19" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6"/><circle cx="60" cy="40" r="23.75" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><circle cx="60" cy="40" r="28.5" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.4"/><circle cx="60" cy="40" r="33.25" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.30000000000000004"/><circle cx="60" cy="40" r="38" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.19999999999999996"/></svg></a>
+        <p class="kicker mono">2024 · 70 reviews</p>
+        <h3><a href="#">postmortem-kit</a></h3>
+        <p>Templates and a facilitation guide for blameless reviews.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 60 L17.142857142857142 -20 L34.285714285714285 -23 L51.42857142857143 -2 L68.57142857142857 -14 L85.71428571428571 -20 L102.85714285714286 -23 L120 -2 L120 80 L0 80 Z" fill="currentColor" opacity="0.35"/><path d="M0 60 L17.142857142857142 -20 L34.285714285714285 -23 L51.42857142857143 -2 L68.57142857142857 -14 L85.71428571428571 -20 L102.85714285714286 -23 L120 -2" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <p class="kicker mono">2023 · −22% spend</p>
+        <h3><a href="#">cost-lens</a></h3>
+        <p>Per-team cloud cost reports that people actually read.</p>
+      </article>
+    </div>
+  </section>
+  <section id="cv" class="cv">
+    <h2 class="sec">Record</h2>
+    <div class="cv-grid">
+      <div><p class="mono muted">2022 — now</p><h3>Alpine Cloud</h3><p>Senior SRE. Platform reliability for 300 services.</p></div><div><p class="mono muted">2019 — 2022</p><h3>Murtal Media</h3><p>Systems engineer. Moved everything off one big server.</p></div><div><p class="mono muted">2016 — 2019</p><h3>TU Graz</h3><p>Student sysadmin. Campus Linux labs.</p></div>
+      <div><p class="mono muted">Education</p><h3>B.Sc. Software Engineering, TU Graz</h3><p class="muted">Kubernetes, Terraform, Prometheus, Go, Linux</p></div>
+    </div>
+  </section>
+</main>
+<footer class="colophon"><a href="mailto:felix@example.com">felix@example.com</a><p class="preset-note">Preset from The Folio Club · Felix Brandauer is sample content · replace it with yours</p></footer>
+
+</body>
+</html>

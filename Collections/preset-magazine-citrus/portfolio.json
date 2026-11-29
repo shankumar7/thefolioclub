@@ -1,0 +1,29 @@
+{
+  "name": "Rafael Montoya",
+  "title": "Magazine in Citrus",
+  "slug": "preset-magazine-citrus",
+  "type": "static",
+  "category": "creative",
+  "description": "An editorial front page: masthead, a lead story about the person, a pull quote and the projects as articles. Citrus style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "magazine",
+    "editorial",
+    "columns",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "magazine",
+    "style": "citrus",
+    "person": "rafael"
+  }
+}

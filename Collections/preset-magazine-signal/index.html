@@ -1,0 +1,66 @@
+<!doctype html>
+<!--
+  Magazine layout · Signal style · a preset from The Folio Club.
+  Everything about "Hiroshi Tanabe" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hiroshi Tanabe — Embedded systems engineer</title>
+<meta name="description" content="Firmware for machines that can&#39;t be rebooted." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Inter+Tight:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-magazine">
+<header class="mast">
+  <p class="issue mono">Issue 2026 · Nagoya</p>
+  <h1>Hiroshi Tanabe</h1>
+  <nav aria-label="Sections"><a href="#lead">Profile</a><a href="#work">Work</a><a href="#cv">Record</a><a href="mailto:hiroshi@example.com">Write</a></nav>
+</header>
+<main>
+  <article id="lead" class="lead">
+    <h2>Firmware for machines that can&#39;t be rebooted.</h2>
+    <p class="standfirst">Embedded systems engineer. I write C and Rust for factory robots and sensors. Most of my bugs are measured in microseconds and found with an oscilloscope.</p>
+    <blockquote>“Porting a motor driver from C to Rust, one ISR at a time.”</blockquote>
+  </article>
+  <section id="work" class="work">
+    <h2 class="sec">Work</h2>
+    <div class="cols">
+      <article class="story first">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="8.571428571428571" height="80" fill="currentColor" opacity="0.25"/><rect x="17.142857142857142" y="0" width="8.571428571428571" height="80" fill="currentColor" opacity="0.5"/><rect x="34.285714285714285" y="0" width="8.571428571428571" height="80" fill="currentColor" opacity="0.75"/><rect x="51.42857142857143" y="0" width="8.571428571428571" height="80" fill="currentColor" opacity="0.25"/><rect x="68.57142857142857" y="0" width="8.571428571428571" height="80" fill="currentColor" opacity="0.5"/><rect x="85.71428571428571" y="0" width="8.571428571428571" height="80" fill="currentColor" opacity="0.75"/><rect x="102.85714285714286" y="0" width="8.571428571428571" height="80" fill="currentColor" opacity="0.25"/></svg></a>
+        <p class="kicker mono">2026 · 4 ms</p>
+        <h3><a href="#">torque-guard</a></h3>
+        <p>Motor-current watchdog that stops a robot arm within 4 ms of a collision.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 60 L13.333333333333334 -4 L26.666666666666668 8 L40 -9 L53.333333333333336 -17 L66.66666666666667 1 L80 10 L93.33333333333334 -8 L106.66666666666667 6 L120 -10 L120 80 L0 80 Z" fill="currentColor" opacity="0.35"/><path d="M0 60 L13.333333333333334 -4 L26.666666666666668 8 L40 -9 L53.333333333333336 -17 L66.66666666666667 1 L80 10 L93.33333333333334 -8 L106.66666666666667 6 L120 -10" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <p class="kicker mono">2025 · $6 BOM</p>
+        <h3><a href="#">canlog</a></h3>
+        <p>A pocket CAN-bus logger with a web UI, running on a $6 board.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="10" cy="10" r="0" fill="currentColor"/><circle cx="30" cy="10" r="1" fill="currentColor"/><circle cx="50" cy="10" r="1" fill="currentColor"/><circle cx="70" cy="10" r="1" fill="currentColor"/><circle cx="90" cy="10" r="-1" fill="currentColor"/><circle cx="110" cy="10" r="2" fill="currentColor"/><circle cx="10" cy="30" r="1" fill="currentColor"/><circle cx="30" cy="30" r="1" fill="currentColor"/><circle cx="50" cy="30" r="1" fill="currentColor"/><circle cx="70" cy="30" r="-1" fill="currentColor"/><circle cx="90" cy="30" r="2" fill="currentColor"/><circle cx="110" cy="30" r="0" fill="currentColor"/><circle cx="10" cy="50" r="1" fill="currentColor"/><circle cx="30" cy="50" r="1" fill="currentColor"/><circle cx="50" cy="50" r="-1" fill="currentColor"/><circle cx="70" cy="50" r="2" fill="currentColor"/><circle cx="90" cy="50" r="0" fill="currentColor"/><circle cx="110" cy="50" r="1" fill="currentColor"/><circle cx="10" cy="70" r="1" fill="currentColor"/><circle cx="30" cy="70" r="-1" fill="currentColor"/><circle cx="50" cy="70" r="2" fill="currentColor"/><circle cx="70" cy="70" r="0" fill="currentColor"/><circle cx="90" cy="70" r="1" fill="currentColor"/><circle cx="110" cy="70" r="-1" fill="currentColor"/></svg></a>
+        <p class="kicker mono">2024 · 9 countries</p>
+        <h3><a href="#">kiln-pid</a></h3>
+        <p>Open-source kiln controller used by ceramic studios in nine countries.</p>
+      </article><article class="story ">
+        <a href="#" class="pic"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="7.5" height="80" fill="currentColor" opacity="0.25"/><rect x="15" y="0" width="7.5" height="80" fill="currentColor" opacity="0.5"/><rect x="30" y="0" width="7.5" height="80" fill="currentColor" opacity="0.75"/><rect x="45" y="0" width="7.5" height="80" fill="currentColor" opacity="0.25"/><rect x="60" y="0" width="7.5" height="80" fill="currentColor" opacity="0.5"/><rect x="75" y="0" width="7.5" height="80" fill="currentColor" opacity="0.75"/><rect x="90" y="0" width="7.5" height="80" fill="currentColor" opacity="0.25"/><rect x="105" y="0" width="7.5" height="80" fill="currentColor" opacity="0.5"/></svg></a>
+        <p class="kicker mono">2023 · 10k cuts</p>
+        <h3><a href="#">bootfix</a></h3>
+        <p>A bootloader that survives power loss mid-update, verified with fault injection.</p>
+      </article>
+    </div>
+  </section>
+  <section id="cv" class="cv">
+    <h2 class="sec">Record</h2>
+    <div class="cv-grid">
+      <div><p class="mono muted">2022 — now</p><h3>Asahi Motion</h3><p>Firmware engineer. Safety firmware for collaborative robots.</p></div><div><p class="mono muted">2019 — 2022</p><h3>Tokai Sensors</h3><p>Embedded developer. Low-power sensor nodes on coin cells.</p></div><div><p class="mono muted">2017 — 2019</p><h3>Nagoya Institute of Technology</h3><p>Research assistant. Motor control for small legged robots.</p></div>
+      <div><p class="mono muted">Education</p><h3>M.Eng. Mechatronics, Nagoya Institute of Technology</h3><p class="muted">C, Rust, RTOS, STM32, CAN bus</p></div>
+    </div>
+  </section>
+</main>
+<footer class="colophon"><a href="mailto:hiroshi@example.com">hiroshi@example.com</a><p class="preset-note">Preset from The Folio Club · Hiroshi Tanabe is sample content · replace it with yours</p></footer>
+
+</body>
+</html>
