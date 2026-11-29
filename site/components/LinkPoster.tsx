@@ -1,6 +1,7 @@
 // The generated preview for a link-only portfolio without a screenshot:
-// a library index card, typed with the site's address and the author's name.
-// The address is sized to fit the card (container query units), never cut off.
+// a filled-in index card. Header band, the coloured rule, then the site's
+// address and the author's name written on two lines. The address is sized to
+// fit the card (container query units), never cut off.
 
 export default function LinkPoster({
   host,
@@ -16,31 +17,26 @@ export default function LinkPoster({
   const large = size === "large";
   const text = host || "website";
   const maxRem = large ? 4.5 : 2.5;
-  // Newsreader averages ~0.5em per character; keep the line inside ~86% of the card.
-  const fontSize = `min(${maxRem}rem, calc(170cqw / ${Math.max(text.length, 6)}))`;
-  const band = large ? "3.5rem" : "2.5rem";
-  const rule = large ? "2rem" : "1.5rem";
+  // Familjen Grotesk averages ~0.52em per character; keep the line inside ~86% of the card.
+  const fontSize = `min(${maxRem}rem, calc(165cqw / ${Math.max(text.length, 6)}))`;
 
   return (
-    <div
-      className="relative h-full w-full overflow-hidden bg-card text-ink [container-type:inline-size]"
-      style={{
-        backgroundImage: `repeating-linear-gradient(to bottom, transparent 0, transparent calc(${rule} - 1px), rgb(var(--c-line) / 0.65) calc(${rule} - 1px), rgb(var(--c-line) / 0.65) ${rule})`,
-        backgroundPosition: `0 ${band}`,
-      }}
-      aria-hidden="true"
-    >
-      {/* Header band, then the red rule under it, as on a real index card. */}
-      <div className="flex items-center justify-between bg-card px-[7%] font-mono text-micro text-ink-soft" style={{ height: band }}>
+    <div className="relative flex h-full w-full flex-col bg-card text-ink [container-type:inline-size]" aria-hidden="true">
+      <div className={`flex items-center justify-between px-[7%] font-mono text-micro text-ink-soft ${large ? "h-14" : "h-10"}`}>
         <span>No. {accession}</span>
-        <span className="rounded-sm border border-accent/60 px-1.5 py-px uppercase tracking-[0.08em] text-accent">link</span>
+        <span className="rounded-sm border border-accent/50 px-1.5 py-px uppercase tracking-[0.08em] text-accent">link</span>
       </div>
       <div className="h-px bg-accent/70" />
-      <div className="absolute inset-x-[7%] bottom-[12%]">
-        <p className="whitespace-nowrap font-display font-medium leading-none tracking-[-0.02em]" style={{ fontSize }}>
+      <div className="mt-auto px-[7%] pb-[9%]">
+        <p
+          className="whitespace-nowrap border-b border-line pb-[0.18em] font-display font-medium leading-none tracking-[-0.03em]"
+          style={{ fontSize }}
+        >
           {text}
         </p>
-        <p className={`mt-2 truncate font-display text-ink-soft ${large ? "text-h2" : "text-title"}`}>{name}</p>
+        <p className={`truncate border-b border-line font-display text-ink-soft ${large ? "pb-2 pt-3 text-h2" : "pb-1.5 pt-2 text-title"}`}>
+          {name}
+        </p>
       </div>
     </div>
   );
