@@ -1,12 +1,12 @@
 /* Preset style: Terracotta. Change these variables to restyle the whole page. */
 :root {
-  --bg: #f3e9df;
-  --surface: #ead9c8;
-  --ink: #2a1a12;
-  --muted: #6a5244;
-  --line: #d9c2ad;
-  --accent: #b4471f;
-  --on-accent: #fff7f0;
+  --bg: #e9c2a2;
+  --surface: #f2d6bf;
+  --ink: #2a160c;
+  --muted: #5a3624;
+  --line: #d4a583;
+  --accent: #8a2b0d;
+  --on-accent: #fff3ea;
   --radius: 4px;
   --font-display: "DM Serif Display", system-ui, sans-serif;
   --font-text: "DM Sans", system-ui, sans-serif;
@@ -41,6 +41,7 @@ body { padding: 0 clamp(16px, 4vw, 48px); }
 .btn:active { transform: scale(0.97); }
 .hero { max-width: 1200px; margin: 0 auto; padding: 10vh 0 8vh; }
 .hero h1 { font-size: clamp(2.4rem, 6.5vw, 5.4rem); letter-spacing: -0.035em; max-width: 16ch; margin-top: 20px; }
+.hero h1.long { font-size: clamp(2rem, 4.6vw, 3.8rem); max-width: 22ch; }
 .cases { max-width: 1200px; margin: 0 auto; display: grid; gap: 24px; }
 .case { display: grid; grid-template-columns: 1.2fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .case.flip .art { order: 2; }
