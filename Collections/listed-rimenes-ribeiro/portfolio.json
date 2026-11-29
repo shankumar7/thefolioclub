@@ -1,0 +1,17 @@
+{
+  "name": "Rimenes Ribeiro",
+  "title": "Rimenes Ribeiro's portfolio",
+  "slug": "listed-rimenes-ribeiro",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rimenesribeiro.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

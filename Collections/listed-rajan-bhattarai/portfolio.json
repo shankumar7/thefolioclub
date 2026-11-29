@@ -1,0 +1,17 @@
+{
+  "name": "Rajan Bhattarai",
+  "title": "Rajan Bhattarai's portfolio",
+  "slug": "listed-rajan-bhattarai",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://cdrrazan.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

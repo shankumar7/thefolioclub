@@ -1,0 +1,17 @@
+{
+  "name": "Raman Ramanouski",
+  "title": "Raman Ramanouski's portfolio",
+  "slug": "listed-raman-ramanouski",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ratu.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

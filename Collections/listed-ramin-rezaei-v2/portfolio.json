@@ -1,0 +1,17 @@
+{
+  "name": "Ramin Rezaei V2",
+  "title": "Ramin Rezaei V2's portfolio",
+  "slug": "listed-ramin-rezaei-v2",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://raminr77.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

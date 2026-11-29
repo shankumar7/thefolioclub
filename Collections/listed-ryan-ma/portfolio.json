@@ -1,0 +1,17 @@
+{
+  "name": "Ryan Ma",
+  "title": "Ryan Ma, SoC Power Engineer At Apple",
+  "slug": "listed-ryan-ma",
+  "type": "external",
+  "category": "developer",
+  "description": "SoC Power Engineer At Apple. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://yutengma.me/work-experience",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

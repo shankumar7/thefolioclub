@@ -1,0 +1,17 @@
+{
+  "name": "Revan Azra",
+  "title": "Revan Azra, Frontend Dev",
+  "slug": "listed-revan-azra",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Dev. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portoku0091.dpdns.org/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

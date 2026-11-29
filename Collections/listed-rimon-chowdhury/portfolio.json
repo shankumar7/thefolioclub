@@ -1,0 +1,17 @@
+{
+  "name": "Rimon Chowdhury",
+  "title": "Rimon Chowdhury's portfolio",
+  "slug": "listed-rimon-chowdhury",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rimonchowdhury.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

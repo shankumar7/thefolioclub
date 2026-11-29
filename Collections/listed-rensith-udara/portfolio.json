@@ -1,0 +1,17 @@
+{
+  "name": "Rensith Udara",
+  "title": "Rensith Udara's portfolio",
+  "slug": "listed-rensith-udara",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rensithudara.github.io/portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ryan Chen",
+  "title": "Ryan Chen, Student",
+  "slug": "listed-ryan-chen",
+  "type": "external",
+  "category": "developer",
+  "description": "Student. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ryanyychen.github.io/portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

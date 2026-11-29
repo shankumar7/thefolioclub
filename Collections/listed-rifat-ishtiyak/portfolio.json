@@ -1,0 +1,17 @@
+{
+  "name": "Rifat Ishtiyak",
+  "title": "Rifat Ishtiyak's portfolio",
+  "slug": "listed-rifat-ishtiyak",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rifat-ishtiyak.web.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

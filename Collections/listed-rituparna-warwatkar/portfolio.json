@@ -1,0 +1,17 @@
+{
+  "name": "Rituparna Warwatkar",
+  "title": "Rituparna Warwatkar, Sde@Aws Ec2, Berlin",
+  "slug": "listed-rituparna-warwatkar",
+  "type": "external",
+  "category": "developer",
+  "description": "Sde@Aws Ec2, Berlin. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rituparnawarwatkar.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

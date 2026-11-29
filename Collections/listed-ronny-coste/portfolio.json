@@ -1,0 +1,17 @@
+{
+  "name": "Ronny Coste",
+  "title": "Ronny Coste's portfolio",
+  "slug": "listed-ronny-coste",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ronnycoste.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

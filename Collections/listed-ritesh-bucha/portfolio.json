@@ -1,0 +1,17 @@
+{
+  "name": "Ritesh Bucha",
+  "title": "Ritesh Bucha, Full Stack Developer",
+  "slug": "listed-ritesh-bucha",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://bucharitesh.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Rutansh Chawla",
+  "title": "Rutansh Chawla, Software Engineer",
+  "slug": "listed-rutansh-chawla",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rutansh.is-a.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

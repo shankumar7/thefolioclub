@@ -1,0 +1,17 @@
+{
+  "name": "Remco Stoeten",
+  "title": "Remco Stoeten, Frontend Engineer | Graphic Design Degree",
+  "slug": "listed-remco-stoeten",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Engineer | Graphic Design Degree. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://remcostoeten.nl/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

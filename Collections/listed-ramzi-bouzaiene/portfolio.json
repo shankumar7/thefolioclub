@@ -1,0 +1,17 @@
+{
+  "name": "Ramzi Bouzaiene",
+  "title": "Ramzi Bouzaiene, Software Engineer | Full Stack Developer",
+  "slug": "listed-ramzi-bouzaiene",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ramzibouzaiene.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Raj Sharma",
+  "title": "Raj Sharma, Software Engineer",
+  "slug": "listed-raj-sharma",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.rajsh.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

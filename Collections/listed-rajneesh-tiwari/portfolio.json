@@ -1,0 +1,17 @@
+{
+  "name": "Rajneesh Tiwari",
+  "title": "Rajneesh Tiwari, Software Developer | Creative Technologist & AI Engineer",
+  "slug": "listed-rajneesh-tiwari",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Creative Technologist & AI Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://myselfraj.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

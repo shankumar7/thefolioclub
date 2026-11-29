@@ -1,0 +1,17 @@
+{
+  "name": "Raymond Valdepeñas",
+  "title": "Raymond Valdepeñas, Full Stack Developer | Aiot & Embedded Systems | Junior Soft",
+  "slug": "listed-raymond-valdepenas",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Aiot & Embedded Systems | Junior Soft. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://raymondvaldepenas-dev.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

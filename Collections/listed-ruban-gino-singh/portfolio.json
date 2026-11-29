@@ -1,0 +1,17 @@
+{
+  "name": "Ruban Gino Singh",
+  "title": "Ruban Gino Singh, AI Engineer | AI Systems Builder | Full Stack AI Developer",
+  "slug": "listed-ruban-gino-singh",
+  "type": "external",
+  "category": "developer",
+  "description": "AI Engineer | AI Systems Builder | Full Stack AI Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.rubangino.ca/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

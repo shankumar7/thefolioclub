@@ -1,0 +1,17 @@
+{
+  "name": "Richard Hill",
+  "title": "Richard Hill, Digital Designer",
+  "slug": "listed-richard-hill",
+  "type": "external",
+  "category": "developer",
+  "description": "Digital Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.rhdigital.co.uk/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

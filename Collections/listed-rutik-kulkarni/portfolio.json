@@ -1,0 +1,17 @@
+{
+  "name": "Rutik Kulkarni",
+  "title": "Rutik Kulkarni's portfolio",
+  "slug": "listed-rutik-kulkarni",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.crio.do/learn/portfolio/rutikkulkarni2001",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

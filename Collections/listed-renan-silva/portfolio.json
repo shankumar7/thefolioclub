@@ -1,0 +1,17 @@
+{
+  "name": "Renan Silva",
+  "title": "Renan Silva, Full Stack Developer",
+  "slug": "listed-renan-silva",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://devrenansilva.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

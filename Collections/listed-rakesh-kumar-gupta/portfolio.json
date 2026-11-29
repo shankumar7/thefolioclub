@@ -1,0 +1,17 @@
+{
+  "name": "Rakesh Kumar Gupta",
+  "title": "Rakesh Kumar Gupta's portfolio",
+  "slug": "listed-rakesh-kumar-gupta",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rakesh.arcavio.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

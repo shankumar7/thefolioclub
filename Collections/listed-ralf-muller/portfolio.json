@@ -1,0 +1,17 @@
+{
+  "name": "Ralf Müller",
+  "title": "Ralf Müller's portfolio",
+  "slug": "listed-ralf-muller",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://fiveandahalfstars.ninja/rdmueller.html",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

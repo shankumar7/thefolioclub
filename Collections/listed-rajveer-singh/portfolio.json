@@ -1,0 +1,17 @@
+{
+  "name": "Rajveer Singh",
+  "title": "Rajveer Singh, AI/ML Engineer",
+  "slug": "listed-rajveer-singh",
+  "type": "external",
+  "category": "developer",
+  "description": "AI/ML Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rajveersingh24.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

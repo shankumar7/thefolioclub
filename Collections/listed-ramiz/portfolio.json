@@ -1,0 +1,17 @@
+{
+  "name": "Ramiz",
+  "title": "Ramiz's portfolio",
+  "slug": "listed-ramiz",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://my-portfolio-pied-xi.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

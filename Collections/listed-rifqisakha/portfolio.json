@@ -1,0 +1,17 @@
+{
+  "name": "Rifqisakha",
+  "title": "Rifqisakha, Frontend Developer, Designer, Ui/Ux",
+  "slug": "listed-rifqisakha",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer, Designer, Ui/Ux. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.rifqisakha.my.id/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

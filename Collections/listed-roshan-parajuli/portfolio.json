@@ -1,0 +1,17 @@
+{
+  "name": "Roshan Parajuli",
+  "title": "Roshan Parajuli, Senior Engineer | Technical Project Manager",
+  "slug": "listed-roshan-parajuli",
+  "type": "external",
+  "category": "developer",
+  "description": "Senior Engineer | Technical Project Manager. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://roshanparajuli.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

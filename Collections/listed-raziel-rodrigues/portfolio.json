@@ -1,0 +1,17 @@
+{
+  "name": "Raziel Rodrigues",
+  "title": "Raziel Rodrigues's portfolio",
+  "slug": "listed-raziel-rodrigues",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.razielrodrigues.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

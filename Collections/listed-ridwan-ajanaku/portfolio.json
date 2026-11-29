@@ -1,0 +1,17 @@
+{
+  "name": "Ridwan Ajanaku",
+  "title": "Ridwan Ajanaku, Frontend Software Engineer",
+  "slug": "listed-ridwan-ajanaku",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://olakunle.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

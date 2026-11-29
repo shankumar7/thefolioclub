@@ -1,0 +1,17 @@
+{
+  "name": "Raymond Valencia",
+  "title": "Raymond Valencia's portfolio",
+  "slug": "listed-raymond-valencia",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://paolo1231.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

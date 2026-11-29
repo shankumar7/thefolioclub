@@ -1,0 +1,17 @@
+{
+  "name": "Richard Porter",
+  "title": "Richard Porter, Full Stack Developer | Laravel | Vue | React",
+  "slug": "listed-richard-porter",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Laravel | Vue | React. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://richardporter.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

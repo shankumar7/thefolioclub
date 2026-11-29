@@ -1,0 +1,17 @@
+{
+  "name": "Roshan Kunwar",
+  "title": "Roshan Kunwar, Researcher | Engineer",
+  "slug": "listed-roshan-kunwar",
+  "type": "external",
+  "category": "developer",
+  "description": "Researcher | Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://roshankunwar.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

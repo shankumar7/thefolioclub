@@ -1,0 +1,17 @@
+{
+  "name": "Rabin Thami",
+  "title": "Rabin Thami's portfolio",
+  "slug": "listed-rabin-thami",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.rabinthami.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

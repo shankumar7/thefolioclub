@@ -1,0 +1,17 @@
+{
+  "name": "Ratnesh Patil",
+  "title": "Ratnesh Patil's portfolio",
+  "slug": "listed-ratnesh-patil",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ratanesh-patil.github.io/portfolioratnesh",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

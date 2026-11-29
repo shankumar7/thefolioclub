@@ -1,0 +1,17 @@
+{
+  "name": "Ronak Bokaria",
+  "title": "Ronak Bokaria's portfolio",
+  "slug": "listed-ronak-bokaria",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ronakjain2012.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

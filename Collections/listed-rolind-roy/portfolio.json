@@ -1,0 +1,17 @@
+{
+  "name": "Rolind Roy",
+  "title": "Rolind Roy, DevOps",
+  "slug": "listed-rolind-roy",
+  "type": "external",
+  "category": "developer",
+  "description": "DevOps. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://rolind.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
