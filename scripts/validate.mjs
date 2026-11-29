@@ -22,6 +22,11 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   BLOCKED_EXTENSIONS,
+  BUILD_OUTPUT_PATTERN,
+  BUILD_SCRIPT_PATTERN,
+  LOCKFILES,
+  SOURCE_DIRNAME,
+  buildSpec,
   COLLECTIONS_DIRNAME,
   MAX_DESCRIPTION_CHARS,
   MAX_FILE_BYTES,
@@ -185,6 +190,75 @@ function htmlChecks(file, s) {
   }
 }
 
+// type "source": a framework project in source/ that CI builds (scripts/build-sources.mjs)
+function checkSource(folder, m, s) {
+  const src = path.join(folder, SOURCE_DIRNAME);
+  if (!fs.existsSync(src) || !fs.statSync(src).isDirectory()) {
+    s.error('`type` is "source" but there is no `source/` folder. Put your project (with its package.json) in `source/`.');
+    return;
+  }
+  if (m.build !== undefined && (typeof m.build !== "object" || m.build === null || Array.isArray(m.build))) {
+    s.error('`build` must be an object like `{ "script": "build", "output": "dist" }`.');
+    return;
+  }
+  const spec = buildSpec(m);
+  if (!BUILD_SCRIPT_PATTERN.test(spec.script)) {
+    s.error("`build.script` must be the name of a script in your package.json, like `build`.");
+  }
+  if (!BUILD_OUTPUT_PATTERN.test(spec.output) || spec.output.split("/").includes("..")) {
+    s.error("`build.output` must be a folder inside your project, like `dist` or `out`.");
+  }
+
+  const pkgPath = path.join(src, "package.json");
+  const { value: pkg } = fs.existsSync(pkgPath) ? readJSONSafe(pkgPath) : { value: null };
+  if (!pkg) {
+    s.error("`source/package.json` is missing or is not valid JSON.");
+    return;
+  }
+  if (!pkg.scripts || typeof pkg.scripts[spec.script] !== "string") {
+    s.error(`\`source/package.json\` has no \`${spec.script}\` script for CI to run.`);
+  }
+  const locks = Object.keys(LOCKFILES).filter((f) => fs.existsSync(path.join(src, f)));
+  if (locks.length === 0) {
+    s.error("Commit a lockfile in `source/` (package-lock.json, pnpm-lock.yaml or yarn.lock) so the build is reproducible.");
+  } else if (locks.length > 1) {
+    s.error(`Keep exactly one lockfile in \`source/\` (found ${locks.join(", ")}).`);
+  }
+  for (const built of [spec.output, ".next", "dist", "out", "build"]) {
+    if (fs.existsSync(path.join(src, built)) && fs.statSync(path.join(src, built)).isDirectory()) {
+      s.warn(`\`source/${built}/\` is build output. CI builds it for you, so it can be left out of the commit.`);
+      break;
+    }
+  }
+
+  const deps = { ...(pkg.dependencies || {}), ...(pkg.devDependencies || {}) };
+  const cfg = (names) => {
+    for (const n of names) {
+      const f = path.join(src, n);
+      if (fs.existsSync(f)) return fs.readFileSync(f, "utf8");
+    }
+    return null;
+  };
+  if (deps.next) {
+    const conf = cfg(["next.config.ts", "next.config.mjs", "next.config.js"]) || "";
+    if (!/output\s*:\s*["']export["']/.test(conf)) {
+      s.error(
+        'Next.js portfolios need a static export: add `output: "export"` and `images: { unoptimized: true }` ' +
+          "to next.config (see CONTRIBUTING.md, Framework portfolios)."
+      );
+    } else if (!conf.includes("FOLIO_BASE_PATH")) {
+      s.warn("Add `basePath: process.env.FOLIO_BASE_PATH || \"\"` to next.config so links and assets work under the gallery's sub-path.");
+    }
+  }
+  if (deps.vite || deps.astro) {
+    const conf = cfg(["vite.config.ts", "vite.config.js", "vite.config.mjs", "astro.config.mjs", "astro.config.ts"]) || "";
+    if (!/\bbase\s*:/.test(conf)) {
+      s.warn("Set `base` in your Vite/Astro config (`process.env.FOLIO_BASE_PATH` or `\"./\"`) so assets load under the gallery's sub-path.");
+    }
+  }
+  s.note(`Built by CI: \`${pkg.scripts?.[spec.script] ? `${LOCKFILES[locks[0]] || "npm"} run ${spec.script}` : "?"}\` → \`source/${spec.output}/\`.`);
+}
+
 function validateFolder(folderName) {
   const folder = path.join(COLLECTIONS, folderName);
   const label = `${COLLECTIONS_DIRNAME}/${folderName}`;
@@ -333,6 +407,7 @@ function validateFolder(folderName) {
       }
     }
   }
+  if (m.type === "source") checkSource(folder, m, s);
   if (embedRoot !== null) {
     const entry = path.join(folder, embedRoot, "index.html");
     if (fs.existsSync(entry)) htmlChecks(entry, s);
