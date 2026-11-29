@@ -6,6 +6,33 @@
   --font-display: "IBM Plex Mono", ui-monospace, monospace;
   --font-sans: "IBM Plex Sans", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Light theme (space-separated RGB so Tailwind can apply opacity) */
+  --c-paper: 238 240 232;
+  --c-card: 248 248 242;
+  --c-ink: 24 26 21;
+  --c-ink-soft: 92 95 82;
+  --c-line: 214 216 201;
+  --c-signal: 47 61 203;
+  --c-signal-ink: 31 42 153;
+  --c-signal-tint: 227 230 251;
+  --c-amber: 168 104 6;
+  --c-amber-tint: 252 233 201;
+  color-scheme: light;
+}
+
+.dark {
+  --c-paper: 19 21 17;
+  --c-card: 28 31 25;
+  --c-ink: 236 238 228;
+  --c-ink-soft: 160 163 146;
+  --c-line: 50 54 44;
+  --c-signal: 143 153 255;
+  --c-signal-ink: 186 193 255;
+  --c-signal-tint: 36 41 92;
+  --c-amber: 230 165 62;
+  --c-amber-tint: 74 54 19;
+  color-scheme: dark;
 }
 
 html {
@@ -13,25 +40,24 @@ html {
 }
 
 body {
-  background-color: #eef0e8;
-  color: #181a15;
+  background-color: rgb(var(--c-paper));
+  color: rgb(var(--c-ink));
   font-family: var(--font-sans);
 }
 
 ::selection {
-  background-color: #fce9c9;
-  color: #181a15;
+  background-color: rgb(var(--c-amber-tint));
+  color: rgb(var(--c-ink));
 }
 
 :focus-visible {
-  outline: 2px solid #2f3dcb;
+  outline: 2px solid rgb(var(--c-signal));
   outline-offset: 2px;
   border-radius: 2px;
 }
 
 /* Folder-tab: the recurring signature element. A small manila-coloured tab
-   poking above a card, like a real folder in a drawer. Used on gallery
-   cards and section headers throughout the site. */
+   poking above a card, like a real folder in a drawer. */
 .folder-tab {
   position: relative;
 }
@@ -43,7 +69,7 @@ body {
   left: 1.25rem;
   width: 3.25rem;
   height: 0.65rem;
-  background-color: #c97f0a;
+  background-color: rgb(var(--c-amber));
   border-radius: 0.3rem 0.3rem 0 0;
   transform: translateY(-100%);
 }
@@ -54,14 +80,34 @@ body {
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 @keyframes blink {
   50% {
     opacity: 0;
   }
 }
 
-/* Tree connector lines for the directory-listing hero/visuals */
-.tree-line {
-  color: #5c5f52;
-  font-family: var(--font-mono);
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border border-ink bg-ink px-4 py-2 font-display text-sm text-paper transition-opacity hover:opacity-85;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border border-line bg-card px-4 py-2 font-display text-sm text-ink transition-colors hover:border-amber;
+}
+
+.chip {
+  @apply rounded border border-line bg-paper px-1.5 py-0.5 font-mono text-[11px] text-ink-soft;
+}
+
+.field-label {
+  @apply font-mono text-[11px] uppercase tracking-wide text-ink-soft;
 }

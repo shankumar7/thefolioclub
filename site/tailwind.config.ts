@@ -1,23 +1,28 @@
 import type { Config } from "tailwindcss";
 
+// Colours are CSS variables (see app/globals.css) so light and dark themes
+// share the same class names.
+const token = (name: string) => `rgb(var(--c-${name}) / <alpha-value>)`;
+
 const config: Config = {
-  content: [
-    "./app/**/*.{ts,tsx}",
-    "./components/**/*.{ts,tsx}",
-  ],
+  darkMode: "class",
+  content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {
     extend: {
       colors: {
-        paper: "#EEF0E8",
-        card: "#F8F8F2",
-        ink: "#181A15",
-        "ink-soft": "#5C5F52",
-        line: "#D6D8C9",
-        signal: "#2F3DCB",
-        "signal-ink": "#1F2A99",
-        "signal-tint": "#E3E6FB",
-        amber: "#C97F0A",
-        "amber-tint": "#FCE9C9",
+        paper: token("paper"),
+        card: token("card"),
+        ink: token("ink"),
+        "ink-soft": token("ink-soft"),
+        line: token("line"),
+        signal: token("signal"),
+        "signal-ink": token("signal-ink"),
+        "signal-tint": token("signal-tint"),
+        amber: token("amber"),
+        "amber-tint": token("amber-tint"),
+        terminal: "#181A15",
+        "terminal-text": "#EEF0E8",
+        "terminal-dim": "#8C8F80",
       },
       fontFamily: {
         display: ["var(--font-display)", "sans-serif"],
@@ -26,6 +31,15 @@ const config: Config = {
       },
       maxWidth: {
         content: "1180px",
+      },
+      keyframes: {
+        "fade-up": {
+          from: { opacity: "0", transform: "translateY(6px)" },
+          to: { opacity: "1", transform: "translateY(0)" },
+        },
+      },
+      animation: {
+        "fade-up": "fade-up 0.35s ease-out both",
       },
     },
   },

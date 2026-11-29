@@ -3,38 +3,75 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Alex Rivera — Portfolio</title>
+<title>Alex Rivera — Backend Engineer</title>
+<meta name="description" content="Alex Rivera builds small, fast tools and writes about distributed systems." />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 <main>
   <header>
-    <p class="eyebrow">portfolio / 2026</p>
-    <h1>Alex Rivera</h1>
-    <p class="lede">Backend engineer. I build small, fast tools and write about distributed systems.</p>
+    <p class="eyebrow">portfolio / <span id="year">2026</span> · <span id="clock">--:--</span> local</p>
+    <h1>Alex Rivera<span class="caret">_</span></h1>
+    <p class="lede">Backend engineer. I build small, fast tools and write about distributed systems — mostly the parts that break at 3am.</p>
+    <p class="status"><span class="dot"></span> open to staff-level infra roles</p>
   </header>
 
   <section>
-    <h2>Projects</h2>
+    <h2>Selected projects</h2>
     <ul class="list">
       <li>
-        <span class="name">queue-lite</span>
-        <span class="desc">A 600-line message queue in Go, built to understand the real ones.</span>
+        <a class="row" href="#">
+          <span class="name">queue-lite <span class="arrow">→</span></span>
+          <span class="desc">A 600-line message queue in Go, built to understand the real ones. At-least-once delivery, WAL-backed.</span>
+          <span class="meta">go · 1.2k ★</span>
+        </a>
       </li>
       <li>
-        <span class="name">cold-start</span>
-        <span class="desc">Benchmarking serverless cold starts across three cloud providers.</span>
+        <a class="row" href="#">
+          <span class="name">cold-start <span class="arrow">→</span></span>
+          <span class="desc">Benchmarking serverless cold starts across three cloud providers, every night, for a year.</span>
+          <span class="meta">rust · terraform</span>
+        </a>
       </li>
       <li>
-        <span class="name">notes.sh</span>
-        <span class="desc">A terminal note-taking tool with full-text search, no dependencies.</span>
+        <a class="row" href="#">
+          <span class="name">notes.sh <span class="arrow">→</span></span>
+          <span class="desc">A terminal note-taking tool with full-text search and zero dependencies.</span>
+          <span class="meta">bash · sqlite</span>
+        </a>
+      </li>
+      <li>
+        <a class="row" href="#">
+          <span class="name">raft-viz <span class="arrow">→</span></span>
+          <span class="desc">An interactive Raft visualiser used in two university distributed-systems courses.</span>
+          <span class="meta">typescript · canvas</span>
+        </a>
       </li>
     </ul>
   </section>
 
+  <section>
+    <h2>Writing</h2>
+    <ul class="writing">
+      <li><span class="date">2026-09</span> <a href="#">Idempotency keys are a product decision</a></li>
+      <li><span class="date">2026-04</span> <a href="#">What I learned running Postgres on spot instances</a></li>
+      <li><span class="date">2025-11</span> <a href="#">Backpressure, explained with a kitchen</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <dl class="xp">
+      <dt>2023 — now</dt><dd>Senior engineer, payments infra @ Ledgerly</dd>
+      <dt>2020 — 2023</dt><dd>Backend engineer @ Parcelpoint</dd>
+      <dt>2018 — 2020</dt><dd>SRE intern → engineer @ Northwind Cloud</dd>
+    </dl>
+  </section>
+
   <footer>
+    <button type="button" id="copy" class="link">alex@example.dev <span id="copied"></span></button>
     <a href="#">github</a>
-    <a href="#">email</a>
+    <a href="#">résumé.pdf</a>
   </footer>
 </main>
 <script src="script.js"></script>

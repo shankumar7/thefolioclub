@@ -10,7 +10,7 @@ Treat that generosity with respect.
 - Give feedback on the work, not the person. "This grid breaks on mobile" is
   useful; comments about someone's ability are not.
 - Assume good faith. Most mistakes in a submission are mistakes, not malice.
-- Respect that every portfolio in `f1/` belongs to its author. Don't copy,
+- Respect that every portfolio in `Collections/` belongs to its author. Don't copy,
   rebrand, or repurpose someone else's submitted work outside this project.
 
 ## Not okay

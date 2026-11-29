@@ -1,0 +1,14 @@
+{
+  "name": "Sam Okafor",
+  "title": "Interactive terminal portfolio",
+  "slug": "demo-sam-okafor-terminal",
+  "type": "static",
+  "category": "developer",
+  "description": "A fake zsh session in the browser: type commands like projects or skills, with history, tab-complete and clickable hints.",
+  "tech": ["HTML", "CSS", "JavaScript"],
+  "tags": ["terminal", "interactive", "dark-mode", "playful"],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "",
+  "screenshot": "preview.png",
+  "license": "MIT"
+}

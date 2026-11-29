@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mei Lin — Photographer & Art Director</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="masthead">
+  <p class="issue">Vol. 07 — Autumn</p>
+  <h1>Mei <em>Lin</em></h1>
+  <p class="role">Photographer &amp; art director. Light, texture, and the quiet moment just before something happens.</p>
+</header>
+
+<nav class="filters" aria-label="Filter work">
+  <button class="active" data-filter="all">All</button>
+  <button data-filter="editorial">Editorial</button>
+  <button data-filter="portrait">Portrait</button>
+  <button data-filter="still">Still life</button>
+</nav>
+
+<main class="grid" id="grid">
+  <figure class="tall" data-kind="editorial" style="--a:#d9b48f;--b:#6b4a35"><div class="ph"></div><figcaption><b>Harvest</b> · Kinfolk, 2026</figcaption></figure>
+  <figure data-kind="still" style="--a:#e8e0cf;--b:#9aa58f"><div class="ph"></div><figcaption><b>Pears, morning</b> · personal</figcaption></figure>
+  <figure data-kind="portrait" style="--a:#c9a7a0;--b:#3b2b2e"><div class="ph"></div><figcaption><b>Ines</b> · Apartamento</figcaption></figure>
+  <figure class="wide" data-kind="editorial" style="--a:#a8b8c4;--b:#2e3c48"><div class="ph"></div><figcaption><b>Low tide</b> · Cereal Magazine</figcaption></figure>
+  <figure data-kind="portrait" style="--a:#e1c59a;--b:#7a5426"><div class="ph"></div><figcaption><b>The baker</b> · NYT Food</figcaption></figure>
+  <figure class="tall" data-kind="still" style="--a:#d4d0c4;--b:#55524a"><div class="ph"></div><figcaption><b>Ceramics no. 4</b> · Aesop</figcaption></figure>
+  <figure data-kind="editorial" style="--a:#b9c7a5;--b:#3f4f33"><div class="ph"></div><figcaption><b>Greenhouse</b> · Monocle</figcaption></figure>
+  <figure data-kind="portrait" style="--a:#9fa7b8;--b:#262a36"><div class="ph"></div><figcaption><b>Night shift</b> · personal</figcaption></figure>
+</main>
+
+<section class="quote">
+  <blockquote>“Mei sees the frame before anyone else in the room has noticed the light.”</blockquote>
+  <p>— Creative director, Cereal</p>
+</section>
+
+<footer class="foot">
+  <div><h2>Commissions</h2><p>Available for editorial and brand work from January.<br /><a href="#">studio@meilin.photo</a></p></div>
+  <div><h2>Clients</h2><p>Kinfolk · Aesop · Monocle · NYT Food · Apartamento · Cereal</p></div>
+  <div><h2>Based</h2><p>Taipei &amp; Lisbon</p></div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><div class="ph"></div><p></p></div>
+<script src="script.js"></script>
+</body>
+</html>

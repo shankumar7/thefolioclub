@@ -1,135 +1,189 @@
 # Contributing a portfolio
 
-Thanks for adding your work to the gallery. There are two ways in — pick
-whichever you're comfortable with.
+Thanks for adding your work to The Folio Club! There are two ways in:
 
-| Path | Best for |
-|---|---|
-| Pull request | Anyone comfortable with git/GitHub |
-| Issue form | Anyone who isn't, or just wants it fast |
+| Path | Best for | Time |
+|---|---|---|
+| **A. Pull request** | Anyone comfortable with git | ~5 min |
+| **B. Issue form** | Anyone who isn't, or just wants it fast | ~3 min + maintainer review |
 
-Both paths end up at the same place: a folder under `f1/` plus a pull
-request that an automated check validates and a maintainer reviews.
-
----
-
-## Before you start: how your portfolio gets shown
-
-Read this part first — it decides what you submit.
-
-Portfolios in this repo come from many different stacks (plain HTML, React,
-Vue, whatever you used), but **the site's build never runs `npm install` or
-any build command inside your submitted folder.** That's a deliberate
-security boundary: nobody wants a stranger's `postinstall` script running
-during a deploy. Because of that, your `portfolio.json` declares one of
-three types:
-
-- **`static`** — Plain HTML/CSS/JS, no build step, no `package.json`. This
-  gets embedded live on your portfolio's detail page inside a sandboxed
-  iframe. This is the easiest option and the one we recommend by default.
-- **`prebuilt`** — You built your portfolio with React/Vue/whatever and ran
-  your own `npm run build` locally. You commit only the production
-  output (e.g. the contents of `dist/` or `build/`) into your folder. If
-  you want to share your source for transparency, put it in a `source/`
-  subfolder — it will never be installed or executed by this repo, it's
-  just there for people to read.
-- **`external`** — Your portfolio lives somewhere you already host it
-  (Vercel, Netlify, GitHub Pages, your own domain). You submit just the
-  metadata and a screenshot; your card links out to your `demo_url`.
-
-If you're not sure, pick `static` for a basic portfolio or `external` if
-you've already got a framework-based site deployed somewhere.
-
-**Never commit `node_modules`.** A submission containing one will fail
-validation automatically.
+Both end as a pull request that a bot validates and a maintainer merges.
+After the merge your portfolio goes live in the gallery with a preview and a
+downloadable ZIP within a few minutes.
 
 ---
 
-## Folder naming
+## The one rule that makes this work
 
-Your folder must be named `your-github-username-short-slug`, lowercase,
-hyphen-separated. Examples: `jane-doe-minimalist`, `arjun-r-darkmode`. This
-keeps every submission's slug unique without anyone needing to coordinate.
+> **Your pull request only touches your own folder:
+> `Collections/<your-github-username>-<short-name>/`.**
 
-## Path A: pull request (recommended)
+There is no shared registry, list or JSON file to edit. The gallery is built
+from the folders themselves, so two contributors can never conflict, even if
+a hundred PRs are open at once. The bot enforces this:
 
-1. Fork this repository.
-2. Copy `f1/_template/` to `f1/your-username-short-slug/`.
-3. Fill in `portfolio.json` (see schema below).
-4. Add your files:
-   - `static` -> your `index.html`, CSS, JS, directly in the folder.
-   - `prebuilt` -> your built output directly in the folder, optionally a
-     `source/` subfolder.
-   - `external` -> just `portfolio.json` and `preview.png`.
-5. Add a `preview.png` (or `.jpg`/`.svg`) screenshot of your portfolio,
-   roughly 1200x800.
-6. Open a pull request. A GitHub Action validates your submission
-   automatically and comments with any problems. Fix and push again if it
-   fails — no need to open a new PR.
-7. A maintainer reviews and merges. The live site rebuilds automatically.
-
-## Path B: issue form (no git required)
-
-1. Open a new issue using the Portfolio submission template.
-2. Fill in the form fields (name, links, tech stack, description).
-3. Attach your screenshot and either a zipped static site or a link to
-   where your portfolio is already hosted.
-4. A maintainer (or the submission bot) turns this into a draft PR for you,
-   which then goes through the same automated check and review as Path A.
-
-This path is slower since a maintainer has to do the folder/file setup on
-your behalf — use it only if you genuinely can't use git.
+- A portfolio PR may change files in **one** folder under `Collections/`, and
+  nothing else (no README edits, no site changes; send those as a separate PR).
+- A **new** folder must start with **your GitHub username** (`janedoe-…`).
+- An **existing** folder can only be changed or deleted by its **owner**, the
+  user in its `portfolio.json` → `github` field (or by a maintainer).
 
 ---
 
-## portfolio.json schema
+## The three submission types
+
+Contributors use many stacks, but **this repo never runs `npm install` or a
+build on submitted code.** That's a deliberate security boundary: nobody wants
+a stranger's `postinstall` script running in CI. So `portfolio.json` declares
+one of three types:
+
+| `type` | What you commit | How it's shown |
+|---|---|---|
+| **`static`** *(recommended)* | Plain HTML/CSS/JS with `index.html` at the folder root. No `package.json`. | Runs live in the gallery (sandboxed iframe). |
+| **`prebuilt`** | Your framework's **build output** in `dist/` (with `dist/index.html`). Optional `source/` folder with your source for people to read (no `node_modules`). | Runs live from `dist/`. Whole folder, `source/` included, is in the ZIP. |
+| **`external`** | Just `portfolio.json` + screenshot (and optionally `source/`). | Card + screenshot, with a link to your `demo_url`. |
+
+> **Prebuilt tip:** most bundlers emit absolute paths (`/assets/…`) by default.
+> The gallery serves your folder from a sub-path, so set a relative base:
+> Vite `base: "./"`, CRA `"homepage": "."`, Next.js `output: "export"` +
+> `assetPrefix: "./"`, Astro `base: "./"`.
+
+---
+
+## Path A: pull request
+
+```bash
+# 1. Fork https://github.com/shankumar7/thefolioclub, then clone your fork
+git clone https://github.com/<you>/thefolioclub.git
+cd thefolioclub
+git checkout -b add-<you>-<name>
+
+# 2. Create your folder (interactive; asks for username, name, type…)
+npm run new
+#    or by hand:  cp -r Collections/_template Collections/<you>-<name>
+
+# 3. Put your site in the folder, edit portfolio.json, add preview.png
+
+# 4. Check it the same way CI will
+npm run validate -- Collections/<you>-<name>
+
+# 5. (optional) See it inside the gallery
+npm run setup && npm run dev     # → http://localhost:3000/portfolio/<you>-<name>/
+
+# 6. Commit only your folder and open a PR
+git add Collections/<you>-<name>
+git commit -m "Add <you>-<name>"
+git push -u origin add-<you>-<name>
+```
+
+Within a minute the **Validate portfolio** bot comments on your PR. If
+something fails, push a fix to the **same branch** and the comment updates
+itself. There's no need to open a new PR.
+
+### Screenshot
+
+Add a `preview.png` (or `.jpg` / `.webp` / `.svg`), ideally **1200×750**.
+If you have [Playwright](https://playwright.dev) installed, this generates it:
+
+```bash
+npm run screenshot -- Collections/<you>-<name>
+```
+
+## Path B: issue form (no git)
+
+1. Open the **[Portfolio submission form](https://github.com/shankumar7/thefolioclub/issues/new?template=portfolio-submission.yml)**.
+2. Fill in your details, **drag in a `.zip`** of your site (skip for external), and drag in a screenshot.
+3. A maintainer reviews the form and adds the `approved-submission` label.
+4. A bot unpacks your ZIP into `Collections/<your-username>-<short-name>/`,
+   validates it, opens the PR (crediting you as co-author), and replies on your issue.
+
+---
+
+## `portfolio.json` reference
 
 ```json
 {
   "name": "Jane Doe",
   "title": "Minimalist developer portfolio",
-  "slug": "jane-doe-minimalist",
-  "description": "A clean one-page portfolio with a dark mode toggle.",
+  "slug": "janedoe-minimal",
   "type": "static",
+  "category": "developer",
+  "description": "A clean one-page portfolio with a dark mode toggle.",
   "tech": ["HTML", "CSS", "JavaScript"],
   "tags": ["minimalist", "dark-mode"],
   "github": "https://github.com/janedoe",
   "demo_url": "",
-  "screenshot": "preview.png"
+  "screenshot": "preview.png",
+  "license": "MIT"
 }
 ```
 
-| Field | Required | Notes |
+| Field | Required | Rules |
 |---|---|---|
-| name | yes | Your display name |
-| title | yes | Short headline for your card |
-| slug | yes | Must exactly match your folder name |
-| description | yes | 1-2 sentences, shown on your card |
-| type | yes | static, prebuilt, or external |
-| tech | yes | Array of technologies used |
-| tags | no | Array of style/category tags for filtering |
-| github | yes | Link to your GitHub profile |
-| demo_url | required if type is external | Where your live site is hosted |
-| screenshot | yes | Filename of your preview image, in the same folder |
+| `name` | ✅ | Your display name. |
+| `title` | ✅ | Card headline, ≤ 80 characters. |
+| `slug` | ✅ | Must **exactly** equal the folder name. Lowercase, hyphen-separated, ≤ 60 chars. |
+| `type` | ✅ | `static`, `prebuilt` or `external`. |
+| `description` | ✅ | 1–2 sentences, ≤ 200 characters. |
+| `tech` | ✅ | Non-empty array of strings, e.g. `["React", "Tailwind"]`. |
+| `github` | ✅ | Your profile URL `https://github.com/<username>`. **This decides who owns the folder.** |
+| `screenshot` | ✅ | Image file in your folder (`.png .jpg .jpeg .webp .svg .gif`). |
+| `demo_url` | for `external` | `https://` URL of your live site. Optional otherwise. |
+| `category` | – | `developer`, `designer`, `student`, `creative`, `data` or `other`. |
+| `tags` | – | Up to 8 lowercase style tags for filtering (`dark-mode`, `minimalist`, …). |
+| `license` | – | SPDX id like `MIT`. Tells people whether they may reuse your code. Leave out for "ask me first". |
 
-## What the automated check looks at
+---
 
-- portfolio.json exists, is valid JSON, and has every required field.
-- slug matches the folder name exactly, and is unique across f1/.
-- type is one of the three allowed values, and demo_url is present
-  when type is external.
-- No node_modules directory anywhere in the submission.
-- If type is static, there's no package.json sitting in the folder
-  (that would mean it's not actually dependency-free).
-- A screenshot file matching screenshot exists.
-- Total folder size stays under 15 MB.
+## Everything the bot checks
 
-It does not check code quality, design taste, or originality — that's
-left to human review and to you.
+**Errors** (must fix):
 
-## Reviewing as a maintainer
+- PR changes files outside your folder, or more than one portfolio folder
+- New folder doesn't start with your username / you're not the owner of an existing folder
+- Folder name isn't lowercase-hyphenated, or `slug` ≠ folder name
+- `portfolio.json` missing, invalid JSON, or missing/invalid required fields
+- Screenshot missing
+- `static` without `index.html` at the root, or with a `package.json`
+- `prebuilt` without `dist/index.html`, or with `dist/package.json`
+- `node_modules/` anywhere, symlinks, `.env` files, executables and keys (`.exe .dll .bat .ps1 .jar .pem .key` …)
+- Any single file > 5 MB, or the folder > 15 MB
+- A leftover `NEEDS_FILES.md`
 
-See a PR with a green check from validate-portfolio? Skim the diff for
-anything that shouldn't be there (suspicious scripts, content unrelated to
-a portfolio, oversized binaries), then merge. The site rebuilds and
-redeploys automatically afterward.
+**Warnings** (fine to merge, but worth fixing):
+
+- Root-absolute asset paths like `src="/app.js"` (break under the gallery's sub-path)
+- No `<meta name="viewport">` (looks broken on phones)
+- Screenshot smaller than 800×450
+- Uppercase tags
+
+The bot does **not** judge design, code quality or originality. That's the
+human review.
+
+---
+
+## Quality bar for review
+
+Maintainers merge portfolios that:
+
+- are your own work (or used with permission), and the person in it is you;
+- are reasonably complete, so there's no lorem ipsum in the main sections;
+- don't include tracking/analytics you don't own, crypto miners, ads, or anything harmful;
+- don't load huge assets (compress images; prefer `.webp`).
+
+## Updating or removing your portfolio
+
+Open a PR that changes or deletes your folder. Ownership is checked against
+`github` in the **current** `portfolio.json` on `main`.
+
+## Contributing to the site or tooling
+
+Very welcome! Open an issue first for anything sizeable. Keep those PRs
+separate from portfolio PRs. Before pushing:
+
+```bash
+npm test && npm run validate:all
+npm --prefix site run lint && npm run build
+```
+
+By contributing you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).

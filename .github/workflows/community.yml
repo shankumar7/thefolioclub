@@ -1,0 +1,45 @@
+name: Community
+
+# Friendly first responses. No checkout, no code from the PR — just comments.
+
+on:
+  pull_request_target:
+    types: [opened]
+  issues:
+    types: [opened]
+
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const item = context.payload.pull_request || context.payload.issue;
+            const firstTime = ["FIRST_TIME_CONTRIBUTOR", "FIRST_TIMER", "NONE"].includes(item.author_association);
+            const labels = (item.labels || []).map((l) => l.name);
+
+            let body = null;
+            if (context.payload.issue && labels.includes("portfolio-submission")) {
+              body = [
+                `Thanks for submitting your portfolio, @${item.user.login}! 👋`,
+                "",
+                "A maintainer will look over the form. Once they add the `approved-submission` label, a bot builds your folder and opens a pull request automatically — you don't need to do anything else.",
+                "",
+                "Tip: make sure you attached a **.zip** of your site (for static/prebuilt) and a **screenshot**.",
+              ].join("\n");
+            } else if (context.payload.pull_request && firstTime) {
+              body = [
+                `Welcome to the club, @${item.user.login}, and thanks for your first contribution! 🎉`,
+                "",
+                "The **Validate portfolio** check will comment here in a minute with anything that needs fixing. Push fixes to this same branch — the comment updates itself.",
+              ].join("\n");
+            }
+            if (body) {
+              await github.rest.issues.createComment({ owner, repo, issue_number: item.number, body });
+            }

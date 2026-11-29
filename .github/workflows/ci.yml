@@ -1,0 +1,65 @@
+name: CI
+
+# Tests the tooling and makes sure the site still builds with every
+# portfolio in it. Runs with a read-only token and no secrets, so it is safe
+# for pull requests from forks.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tooling:
+    name: Tooling tests + validate all portfolios
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Unit tests (validator, zip writer)
+        run: npm test
+      - name: Validate every portfolio
+        run: npm run validate:all
+
+  site:
+    name: Build site
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # git history gives each portfolio its "added" date
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Install site dependencies
+        working-directory: site
+        run: npm ci --no-audit --no-fund
+      - name: Lint
+        working-directory: site
+        run: npm run lint
+      - name: Build (generates previews, ZIPs, static pages)
+        working-directory: site
+        run: npm run build
+      - name: Summarise
+        run: |
+          {
+            echo "### Site build"
+            echo ""
+            echo "| | |"
+            echo "|---|---|"
+            echo "| Pages | $(find site/out -name 'index.html' | wc -l) |"
+            echo "| ZIP downloads | $(ls site/out/downloads/*.zip 2>/dev/null | wc -l) |"
+            echo "| Total size | $(du -sh site/out | cut -f1) |"
+          } >> "$GITHUB_STEP_SUMMARY"

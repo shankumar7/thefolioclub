@@ -7,23 +7,64 @@
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+<nav class="top">
+  <span class="mark">PN</span>
+  <div><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav>
+
 <header class="hero">
+  <p class="kicker">Product designer · Bengaluru → Berlin</p>
   <h1>Priya<br />Nataraj</h1>
-  <p>Product designer working on developer tools.</p>
+  <p class="intro">I design developer tools that feel obvious in hindsight. Eight years, four design systems, one strong opinion about empty states.</p>
 </header>
-<main>
-  <section class="case card-blue">
-    <h2>01 — Onboarding redesign</h2>
-    <p>Cut first-week drop-off by simplifying a six-step setup into two.</p>
-  </section>
-  <section class="case card-amber">
-    <h2>02 — Design system</h2>
-    <p>Built a token-based component library adopted across four product teams.</p>
-  </section>
-  <section class="case card-green">
-    <h2>03 — Mobile checkout</h2>
-    <p>Reduced checkout abandonment with a single-page flow and inline validation.</p>
-  </section>
+
+<main id="work">
+  <article class="case blue">
+    <span class="num">01</span>
+    <div>
+      <h2>Onboarding redesign</h2>
+      <p>Cut first-week drop-off by 38% by collapsing a six-step setup into two, with sensible defaults everywhere else.</p>
+      <ul class="pills"><li>Research</li><li>Prototyping</li><li>A/B testing</li></ul>
+    </div>
+    <span class="stat">−38%<small>drop-off</small></span>
+  </article>
+  <article class="case amber">
+    <span class="num">02</span>
+    <div>
+      <h2>Halo design system</h2>
+      <p>A token-based component library adopted across four product teams and two platforms in under a year.</p>
+      <ul class="pills"><li>Tokens</li><li>Figma</li><li>Docs</li></ul>
+    </div>
+    <span class="stat">140<small>components</small></span>
+  </article>
+  <article class="case green">
+    <span class="num">03</span>
+    <div>
+      <h2>Mobile checkout</h2>
+      <p>A single-page flow with inline validation that reduced checkout abandonment on mobile by a fifth.</p>
+      <ul class="pills"><li>Mobile</li><li>Forms</li><li>Accessibility</li></ul>
+    </div>
+    <span class="stat">−21%<small>abandonment</small></span>
+  </article>
+  <article class="case pink">
+    <span class="num">04</span>
+    <div>
+      <h2>CLI that explains itself</h2>
+      <p>Rewrote every error message in a 200k-user CLI. Support tickets about setup halved.</p>
+      <ul class="pills"><li>Content design</li><li>DX</li></ul>
+    </div>
+    <span class="stat">½<small>tickets</small></span>
+  </article>
 </main>
+
+<section id="about" class="about">
+  <h2>About</h2>
+  <p>Before design I was a front-end engineer, which mostly means I prototype in code and I'm very polite to the engineers I work with. Currently Principal Designer at a database company you have probably cursed at.</p>
+</section>
+
+<footer id="contact" class="contact">
+  <p>Have a gnarly tool that needs to feel simple?</p>
+  <a class="big" href="#">hello@priya.design ↗</a>
+</footer>
 </body>
 </html>

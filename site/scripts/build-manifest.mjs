@@ -1,156 +1,194 @@
 #!/usr/bin/env node
-// Scans ../f1 and produces data/portfolios.json + mirrors the *static,
-// embeddable* assets into public/f1/. This is the only script that ever
-// reads contributor folders — it never installs or executes anything found
-// inside them, it only copies files and reads portfolio.json.
+// Reads ../Collections and produces everything the site needs:
 //
-// Runs automatically before `npm run dev` and `npm run build` (see
-// package.json's predev/prebuild hooks).
+//   data/portfolios.json            -> read by the Next.js pages at build time
+//   public/api/portfolios.json      -> the same data, published as a public JSON API
+//   public/collections/<slug>/...   -> live, embeddable copy (static / prebuilt only)
+//   public/previews/<slug>.<ext>    -> card screenshot
+//   public/downloads/<slug>.zip     -> the whole folder, ready to download
+//
+// This is the only part of the site that touches contributor folders. It
+// copies files and parses portfolio.json — it never installs or executes
+// anything found inside them, and it skips symlinks entirely.
+//
+// Runs automatically before `npm run dev` and `npm run build`.
 
 import fs from "node:fs";
 import path from "node:path";
-import { execSync } from "node:child_process";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import {
+  COLLECTIONS_DIR,
+  COLLECTIONS_DIRNAME,
+  REPO_ROOT,
+  VALID_CATEGORIES,
+  VALID_TYPES,
+  embedRootFor,
+  listPortfolioFolders,
+  readJSONSafe,
+  usernameFromGithub,
+  walkFolder,
+} from "../../scripts/lib/portfolio.mjs";
+import { createZip } from "../../scripts/lib/zip.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SITE_ROOT = path.resolve(__dirname, "..");
-const REPO_ROOT = path.resolve(SITE_ROOT, "..");
-const F1_DIR = path.join(REPO_ROOT, "f1");
-const PUBLIC_F1_DIR = path.join(SITE_ROOT, "public", "f1");
-const DATA_FILE = path.join(SITE_ROOT, "data", "portfolios.json");
+const PUBLIC_DIR = path.join(SITE_ROOT, "public");
+const OUT = {
+  collections: path.join(PUBLIC_DIR, "collections"),
+  previews: path.join(PUBLIC_DIR, "previews"),
+  downloads: path.join(PUBLIC_DIR, "downloads"),
+  api: path.join(PUBLIC_DIR, "api"),
+  data: path.join(SITE_ROOT, "data", "portfolios.json"),
+};
+const MAX_LISTED_FILES = 300;
 
-function readJSONSafe(filePath) {
+/** One `git log` for the whole folder → first/last commit date per portfolio. */
+function gitDates() {
+  const dates = new Map(); // folder -> { added, updated }
+  let out = "";
   try {
-    return JSON.parse(fs.readFileSync(filePath, "utf8"));
+    out = execFileSync(
+      "git",
+      ["log", "--format=@@%aI", "--name-only", "--", `${COLLECTIONS_DIRNAME}/`],
+      { cwd: REPO_ROOT, stdio: ["ignore", "pipe", "ignore"], maxBuffer: 64 * 1024 * 1024 }
+    ).toString();
   } catch {
-    return null;
+    return dates; // not a git checkout — fine
   }
-}
-
-function gitAddedDate(relativePath) {
-  try {
-    const out = execSync(
-      `git log --diff-filter=A --follow --format=%aI -- "${relativePath}" | tail -n 1`,
-      { cwd: REPO_ROOT, stdio: ["ignore", "pipe", "ignore"] }
-    )
-      .toString()
-      .trim();
-    if (out) return out;
-  } catch {
-    // not a git repo yet, or no history — fall through
-  }
-  return null;
-}
-
-function copyDirContents(src, dest) {
-  fs.mkdirSync(dest, { recursive: true });
-  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
-    const s = path.join(src, entry.name);
-    const d = path.join(dest, entry.name);
-    if (entry.isDirectory()) {
-      fs.cpSync(s, d, { recursive: true });
-    } else {
-      fs.copyFileSync(s, d);
+  let current = null;
+  for (const line of out.split("\n")) {
+    if (line.startsWith("@@")) {
+      current = line.slice(2).trim();
+      continue;
     }
+    const parts = line.trim().split("/");
+    if (parts[0] !== COLLECTIONS_DIRNAME || parts.length < 3 || !current) continue;
+    const folder = parts[1];
+    const d = dates.get(folder) || { added: current, updated: current };
+    // git log is newest-first: keep the first seen as `updated`, last seen as `added`.
+    d.added = current;
+    dates.set(folder, d);
   }
+  return dates;
+}
+
+function copyFiles(files, fromRel, destDir) {
+  for (const f of files) {
+    if (fromRel && !f.rel.startsWith(`${fromRel}/`)) continue;
+    const relInside = fromRel ? f.rel.slice(fromRel.length + 1) : f.rel;
+    if (!fromRel && (f.rel.startsWith("source/") || f.rel === "portfolio.json")) continue;
+    const dest = path.join(destDir, relInside);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.copyFileSync(f.abs, dest);
+  }
+}
+
+function clean() {
+  for (const dir of [OUT.collections, OUT.previews, OUT.downloads, OUT.api]) {
+    fs.rmSync(dir, { recursive: true, force: true });
+    fs.mkdirSync(dir, { recursive: true });
+  }
+  fs.mkdirSync(path.dirname(OUT.data), { recursive: true });
 }
 
 function main() {
-  if (!fs.existsSync(F1_DIR)) {
-    console.warn(`No f1/ directory found at ${F1_DIR} — writing empty manifest.`);
-    fs.mkdirSync(path.dirname(DATA_FILE), { recursive: true });
-    fs.writeFileSync(DATA_FILE, "[]\n");
-    return;
-  }
+  clean();
+  const folders = listPortfolioFolders();
+  if (!folders.length) console.warn(`No portfolios found in ${COLLECTIONS_DIR}.`);
 
-  // Clean slate so removed/renamed portfolios don't leave orphaned files.
-  fs.rmSync(PUBLIC_F1_DIR, { recursive: true, force: true });
-  fs.mkdirSync(PUBLIC_F1_DIR, { recursive: true });
-
-  const folders = fs
-    .readdirSync(F1_DIR, { withFileTypes: true })
-    .filter((e) => e.isDirectory() && !e.name.startsWith("_") && !e.name.startsWith("."))
-    .map((e) => e.name);
-
+  const dates = gitDates();
   const entries = [];
 
   for (const folderName of folders) {
-    const folderPath = path.join(F1_DIR, folderName);
-    const manifestPath = path.join(folderPath, "portfolio.json");
-    const manifest = readJSONSafe(manifestPath);
+    const folderPath = path.join(COLLECTIONS_DIR, folderName);
+    const { value: m } = readJSONSafe(path.join(folderPath, "portfolio.json"));
+    const skip = (why) => console.warn(`Skipping ${COLLECTIONS_DIRNAME}/${folderName} — ${why}`);
 
-    if (!manifest) {
-      console.warn(`Skipping f1/${folderName} — missing or invalid portfolio.json`);
-      continue;
-    }
-    if (!manifest.slug || manifest.slug !== folderName) {
-      console.warn(`Skipping f1/${folderName} — slug doesn't match folder name`);
-      continue;
-    }
+    if (!m || typeof m !== "object") { skip("missing or invalid portfolio.json"); continue; }
+    if (m.slug !== folderName) { skip("slug doesn't match folder name"); continue; }
+    if (!VALID_TYPES.includes(m.type)) { skip(`unknown type "${m.type}"`); continue; }
 
-    const destDir = path.join(PUBLIC_F1_DIR, folderName);
-    fs.mkdirSync(destDir, { recursive: true });
+    const { files, symlinks } = walkFolder(folderPath);
+    if (symlinks.length) console.warn(`  ignoring symlinks in ${folderName}: ${symlinks.join(", ")}`);
 
-    // Always mirror the screenshot, used by the gallery card regardless of type.
-    const screenshotName = manifest.screenshot || "preview.png";
-    const screenshotSrc = path.join(folderPath, screenshotName);
+    // Screenshot -> public/previews/<slug><ext>
     let screenshotUrl = null;
-    if (fs.existsSync(screenshotSrc)) {
-      fs.copyFileSync(screenshotSrc, path.join(destDir, screenshotName));
-      screenshotUrl = `/f1/${folderName}/${screenshotName}`;
+    const shotFile = files.find((f) => f.rel === m.screenshot);
+    if (shotFile) {
+      const ext = path.extname(shotFile.rel).toLowerCase();
+      fs.copyFileSync(shotFile.abs, path.join(OUT.previews, `${folderName}${ext}`));
+      screenshotUrl = `/previews/${folderName}${ext}`;
     }
 
-    // Only mirror live, embeddable content — and only ever the *output*,
-    // never a package.json or anything requiring install/build.
-    let embeddable = false;
-    if (manifest.type === "static") {
-      copyDirContents(folderPath, destDir);
-      embeddable = fs.existsSync(path.join(destDir, "index.html"));
-    } else if (manifest.type === "prebuilt") {
-      const distSrc = path.join(folderPath, "dist");
-      if (fs.existsSync(distSrc)) {
-        copyDirContents(distSrc, destDir);
-        embeddable = fs.existsSync(path.join(destDir, "index.html"));
-      }
-      // Re-copy the screenshot in case it lived outside dist/ and got
-      // skipped/overwritten by the copy above.
-      if (fs.existsSync(screenshotSrc)) {
-        fs.copyFileSync(screenshotSrc, path.join(destDir, screenshotName));
+    // Live copy for embeddable types
+    const embedRoot = embedRootFor(m.type);
+    let embedUrl = null;
+    if (embedRoot !== null) {
+      const entry = files.find((f) => f.rel === (embedRoot ? `${embedRoot}/index.html` : "index.html"));
+      if (entry) {
+        const dest = path.join(OUT.collections, folderName);
+        copyFiles(files, embedRoot, dest);
+        embedUrl = `/collections/${folderName}/index.html`;
       }
     }
-    // type === "external": nothing to mirror beyond the screenshot above.
 
-    const addedAt =
-      gitAddedDate(`f1/${folderName}/portfolio.json`) || new Date(0).toISOString();
+    const d = dates.get(folderName);
+    const addedAt = d?.added || new Date(0).toISOString();
+    const updatedAt = d?.updated || addedAt;
+
+    // Download: the whole folder, nested under <slug>/
+    const mtime = new Date(updatedAt);
+    const zip = createZip(
+      files.map((f) => ({ name: `${folderName}/${f.rel}`, data: fs.readFileSync(f.abs), mtime }))
+    );
+    fs.writeFileSync(path.join(OUT.downloads, `${folderName}.zip`), zip);
+
+    const author = usernameFromGithub(m.github);
+    const totalBytes = files.reduce((n, f) => n + f.size, 0);
 
     entries.push({
-      name: manifest.name,
-      title: manifest.title,
-      slug: manifest.slug,
-      type: manifest.type,
-      description: manifest.description,
-      tech: Array.isArray(manifest.tech) ? manifest.tech : [],
-      tags: Array.isArray(manifest.tags) ? manifest.tags : [],
-      github: manifest.github || "",
-      demoUrl: manifest.demo_url || "",
+      slug: folderName,
+      name: String(m.name || folderName),
+      title: String(m.title || folderName),
+      description: String(m.description || ""),
+      type: m.type,
+      category: VALID_CATEGORIES.includes(m.category) ? m.category : "other",
+      tech: Array.isArray(m.tech) ? m.tech.map(String) : [],
+      tags: Array.isArray(m.tags) ? m.tags.map((t) => String(t).toLowerCase()) : [],
+      github: m.github || "",
+      author,
+      avatarUrl: author ? `https://github.com/${author}.png?size=96` : null,
+      demoUrl: m.demo_url || "",
+      license: typeof m.license === "string" && m.license ? m.license : null,
       screenshotUrl,
-      embeddable,
-      embedUrl: embeddable ? `/f1/${folderName}/index.html` : null,
+      embeddable: Boolean(embedUrl),
+      embedUrl,
+      zipUrl: `/downloads/${folderName}.zip`,
+      zipBytes: zip.length,
+      totalBytes,
+      fileCount: files.length,
+      files: files.slice(0, MAX_LISTED_FILES).map((f) => ({ path: f.rel, size: f.size })),
+      sourcePath: `${COLLECTIONS_DIRNAME}/${folderName}`,
       addedAt,
+      updatedAt,
     });
   }
 
-  // Sort by submission order (oldest first) and assign accession numbers —
-  // this is the numbering used throughout the site, and it's real data,
-  // not decoration.
-  entries.sort((a, b) => new Date(a.addedAt) - new Date(b.addedAt));
-  entries.forEach((entry, i) => {
-    entry.accession = String(i + 1).padStart(3, "0");
-  });
+  // Accession number = order of first commit (ties broken by slug).
+  entries.sort((a, b) => a.addedAt.localeCompare(b.addedAt) || a.slug.localeCompare(b.slug));
+  entries.forEach((e, i) => (e.accession = String(i + 1).padStart(3, "0")));
 
-  fs.mkdirSync(path.dirname(DATA_FILE), { recursive: true });
-  fs.writeFileSync(DATA_FILE, JSON.stringify(entries, null, 2) + "\n");
-  console.log(`Wrote ${entries.length} portfolio(s) to data/portfolios.json`);
+  fs.writeFileSync(OUT.data, JSON.stringify(entries, null, 2) + "\n");
+
+  const publicApi = {
+    generatedAt: new Date().toISOString(),
+    count: entries.length,
+    portfolios: entries.map(({ files, ...rest }) => rest),
+  };
+  fs.writeFileSync(path.join(OUT.api, "portfolios.json"), JSON.stringify(publicApi, null, 2) + "\n");
+
+  console.log(`Built ${entries.length} portfolio(s): manifest, previews, live copies and ZIP downloads.`);
 }
 
 main();

@@ -1,0 +1,14 @@
+{
+  "name": "Ana Souza",
+  "title": "Data scientist portfolio with live charts",
+  "slug": "demo-ana-souza-data",
+  "type": "static",
+  "category": "data",
+  "description": "A clean, light data-science portfolio: animated KPI counters, project cards with hand-drawn SVG sparklines and bar charts. No chart library.",
+  "tech": ["HTML", "CSS", "JavaScript", "SVG"],
+  "tags": ["data-viz", "light", "cards", "animated"],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "",
+  "screenshot": "preview.png",
+  "license": "MIT"
+}

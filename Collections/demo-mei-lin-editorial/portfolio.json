@@ -1,0 +1,14 @@
+{
+  "name": "Mei Lin",
+  "title": "Editorial photography portfolio",
+  "slug": "demo-mei-lin-editorial",
+  "type": "static",
+  "category": "creative",
+  "description": "A magazine-style masonry grid with serif display type, category filters and a lightbox — built with CSS grid and 30 lines of JS.",
+  "tech": ["HTML", "CSS", "JavaScript", "CSS Grid"],
+  "tags": ["editorial", "serif", "gallery", "light"],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "",
+  "screenshot": "preview.png",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+# Maintainers review anything outside contributor folders.
+# Portfolio folders under Collections/ are owned by whoever is named in
+# their portfolio.json — that's enforced by the validate-portfolio workflow.
+/.github/   @shankumar7
+/scripts/   @shankumar7
+/site/      @shankumar7
+/Collections/_template/ @shankumar7
+/README.md       @shankumar7
+/CONTRIBUTING.md @shankumar7

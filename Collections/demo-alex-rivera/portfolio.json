@@ -3,10 +3,12 @@
   "title": "Minimalist developer portfolio",
   "slug": "demo-alex-rivera",
   "type": "static",
-  "description": "A single-page dark portfolio with a monospace type system and a project list.",
+  "category": "developer",
+  "description": "A single-page dark portfolio with a monospace type system, hover-reveal project rows, a live clock and a copy-email button.",
   "tech": ["HTML", "CSS", "JavaScript"],
-  "tags": ["minimalist", "dark-mode", "monospace"],
-  "github": "https://github.com/example",
+  "tags": ["minimalist", "dark-mode", "monospace", "single-page"],
+  "github": "https://github.com/shankumar7",
   "demo_url": "",
-  "screenshot": "preview.png"
+  "screenshot": "preview.png",
+  "license": "MIT"
 }

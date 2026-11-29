@@ -1,15 +1,19 @@
-## Portfolio submission
+<!-- Adding or updating a portfolio? Fill in the checklist. Changing the site or tooling? Delete it and describe the change. -->
 
-- [ ] My folder is named `<github-username>-<short-slug>` and lives under `f1/`
-- [ ] `portfolio.json` is filled in and `slug` matches the folder name exactly
-- [ ] I've set `type` correctly (`static`, `prebuilt`, or `external`)
-- [ ] I've included a `screenshot` image
-- [ ] No `node_modules` or other generated/dependency folders are committed
-- [ ] If `type` is `static`, there's no `package.json` in the embed root
+## Portfolio
+
+**Folder:** `Collections/<your-username>-<short-name>/`
+**Type:** static / prebuilt / external
+
+- [ ] This PR only changes files inside my own folder
+- [ ] The folder name starts with my GitHub username, and `slug` in `portfolio.json` matches it exactly
+- [ ] I replaced `preview.png` with a real screenshot (`npm run screenshot -- Collections/<folder>`)
+- [ ] `npm run validate -- Collections/<folder>` passes locally
+- [ ] Asset paths are relative (`./style.css`, not `/style.css`)
+- [ ] No `node_modules`, `.env`, secrets or build caches are committed
+- [ ] This is my own work (or I have permission to share it)
 
 **Anything reviewers should know?**
-<!-- e.g. "this is my first PR" or "screenshot is slightly outdated" -->
 
 ---
-*The `validate-portfolio` check will run automatically. If it fails, push a
-fix to this same branch — no need to open a new PR.*
+<sub>The **Validate portfolio** check comments on this PR automatically. If it fails, push a fix to this same branch — no need to open a new PR.</sub>

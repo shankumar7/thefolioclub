@@ -1,2 +1,1 @@
-// Optional. Delete if you don't need any interactivity.
-console.log("Portfolio loaded.");
+// Optional. Delete this file (and its <script> tag) if you don't need interactivity.

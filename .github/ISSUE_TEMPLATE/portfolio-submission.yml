@@ -1,38 +1,32 @@
-name: Portfolio submission
-description: Submit your portfolio for the gallery without using git
+name: 🗂️ Portfolio submission (no git needed)
+description: Add your portfolio to the gallery by filling in a form and attaching a ZIP.
 title: "[Portfolio] "
 labels: ["portfolio-submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        Use this form if you don't want to use git/GitHub directly. A
-        maintainer (or the submission bot) will turn this into a pull
-        request for you. Prefer git? Open a PR instead — see CONTRIBUTING.md.
+        **No git? No problem.** Fill this in, attach your files, and once a maintainer approves it a bot
+        creates your folder and opens the pull request for you. Your folder will be named
+        `<your-github-username>-<short-name>` and only you will be able to change it later.
+
+        Comfortable with git? A pull request is faster — see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
 
   - type: input
     id: name
     attributes:
       label: Your name
+      description: Shown on your gallery card.
       placeholder: Jane Doe
     validations:
       required: true
 
   - type: input
-    id: github_username
+    id: short_name
     attributes:
-      label: Your GitHub username
-      description: Used to build your folder name and credit you
-      placeholder: janedoe
-    validations:
-      required: true
-
-  - type: input
-    id: short_slug
-    attributes:
-      label: Short slug for your portfolio
-      description: Lowercase, hyphen-separated, no spaces. e.g. "minimalist" or "darkmode-v2"
-      placeholder: minimalist
+      label: Short name for your portfolio
+      description: Lowercase words, e.g. "minimal" or "darkmode-v2". Your username is added in front automatically.
+      placeholder: minimal
     validations:
       required: true
 
@@ -40,7 +34,7 @@ body:
     id: title
     attributes:
       label: Portfolio title
-      description: Short headline shown on your gallery card
+      description: Short headline for your card (max 80 characters).
       placeholder: Minimalist developer portfolio
     validations:
       required: true
@@ -49,7 +43,21 @@ body:
     id: description
     attributes:
       label: Description
-      description: One or two sentences about your portfolio
+      description: One or two sentences (max 200 characters).
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - developer
+        - designer
+        - student
+        - creative
+        - data
+        - other
     validations:
       required: true
 
@@ -57,10 +65,10 @@ body:
     id: type
     attributes:
       label: Submission type
-      description: See CONTRIBUTING.md if you're unsure which to pick
+      description: Not sure? Plain HTML/CSS/JS = static. React/Vue/etc already hosted = external.
       options:
         - "static — plain HTML/CSS/JS, no build step"
-        - "prebuilt — built with a framework, submitting compiled output"
+        - "prebuilt — built with a framework, submitting the compiled output"
         - "external — already hosted elsewhere, just link to it"
     validations:
       required: true
@@ -69,7 +77,7 @@ body:
     id: tech
     attributes:
       label: Technologies used
-      description: Comma-separated
+      description: Comma-separated.
       placeholder: HTML, CSS, JavaScript
     validations:
       required: true
@@ -78,30 +86,47 @@ body:
     id: tags
     attributes:
       label: Style tags (optional)
-      description: Comma-separated, for filtering in the gallery
+      description: Comma-separated, used for filtering in the gallery.
       placeholder: minimalist, dark-mode
 
   - type: input
     id: demo_url
     attributes:
       label: Live demo URL
-      description: Required if you selected "external" above
+      description: Required for "external". Must start with https://
       placeholder: https://janedoe.dev
 
-  - type: input
-    id: source_link
+  - type: textarea
+    id: files
     attributes:
-      label: Link to your files
-      description: A zip, a GitHub repo, or a Google Drive link with your static site files and screenshot
-    validations:
-      required: true
+      label: Your files
+      description: |
+        **Drag and drop a .zip** of your site here (static: the folder with index.html; prebuilt: your build
+        output, e.g. dist/). Skip for "external". Max 25 MB, no node_modules.
+      placeholder: Drop your .zip here
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag and drop a screenshot of your portfolio (ideally 1200×750 PNG).
+      placeholder: Drop an image here
+
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: How may others reuse your code? "MIT" is a common choice. Leave empty for "ask me first".
+      placeholder: MIT
 
   - type: checkboxes
     id: confirm
     attributes:
       label: Confirmation
       options:
-        - label: This is my own work, or I have permission to submit it
+        - label: This is my own work, or I have permission to submit it.
           required: true
-        - label: I understand a maintainer will review this before it goes live
+        - label: It contains no secrets, tracking scripts I don't own, or anything harmful.
+          required: true
+        - label: I understand people can view and download it from the gallery.
           required: true

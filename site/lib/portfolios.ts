@@ -4,28 +4,84 @@ import type { Portfolio } from "./types";
 
 const DATA_FILE = path.join(process.cwd(), "data", "portfolios.json");
 
+let cache: Portfolio[] | null = null;
+
+/** Newest first. */
 export function getAllPortfolios(): Portfolio[] {
+  if (cache) return cache;
   if (!fs.existsSync(DATA_FILE)) return [];
-  const raw = fs.readFileSync(DATA_FILE, "utf8");
   try {
-    return JSON.parse(raw) as Portfolio[];
+    const list = JSON.parse(fs.readFileSync(DATA_FILE, "utf8")) as Portfolio[];
+    cache = [...list].sort((a, b) => b.accession.localeCompare(a.accession));
   } catch {
-    return [];
+    cache = [];
   }
+  return cache;
 }
 
 export function getPortfolioBySlug(slug: string): Portfolio | undefined {
   return getAllPortfolios().find((p) => p.slug === slug);
 }
 
-export function getAllTags(portfolios: Portfolio[]): string[] {
-  const set = new Set<string>();
-  for (const p of portfolios) for (const t of p.tags) set.add(t);
-  return Array.from(set).sort();
+/** Neighbours in accession order, for prev/next navigation. */
+export function getNeighbours(slug: string) {
+  const ordered = [...getAllPortfolios()].sort((a, b) => a.accession.localeCompare(b.accession));
+  const i = ordered.findIndex((p) => p.slug === slug);
+  return {
+    prev: i > 0 ? ordered[i - 1] : undefined,
+    next: i >= 0 && i < ordered.length - 1 ? ordered[i + 1] : undefined,
+  };
 }
 
-export function getAllTech(portfolios: Portfolio[]): string[] {
-  const set = new Set<string>();
-  for (const p of portfolios) for (const t of p.tech) set.add(t);
-  return Array.from(set).sort();
+export function getRelated(p: Portfolio, limit = 3): Portfolio[] {
+  return getAllPortfolios()
+    .filter((o) => o.slug !== p.slug)
+    .map((o) => ({
+      o,
+      score:
+        o.tags.filter((t) => p.tags.includes(t)).length * 2 +
+        o.tech.filter((t) => p.tech.includes(t)).length +
+        (o.category === p.category ? 1 : 0),
+    }))
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((x) => x.o);
+}
+
+export function countBy(values: string[]): { value: string; count: number }[] {
+  const map = new Map<string, number>();
+  for (const v of values) map.set(v, (map.get(v) || 0) + 1);
+  return [...map.entries()]
+    .map(([value, count]) => ({ value, count }))
+    .sort((a, b) => b.count - a.count || a.value.localeCompare(b.value));
+}
+
+export interface Contributor {
+  author: string;
+  name: string;
+  github: string;
+  avatarUrl: string | null;
+  portfolios: Portfolio[];
+}
+
+export function getContributors(): Contributor[] {
+  const map = new Map<string, Contributor>();
+  for (const p of getAllPortfolios()) {
+    const key = p.author || p.name;
+    const c = map.get(key) || { author: p.author, name: p.name, github: p.github, avatarUrl: p.avatarUrl, portfolios: [] };
+    c.portfolios.push(p);
+    map.set(key, c);
+  }
+  return [...map.values()].sort((a, b) => b.portfolios.length - a.portfolios.length || a.name.localeCompare(b.name));
+}
+
+export function getStats() {
+  const all = getAllPortfolios();
+  return {
+    portfolios: all.length,
+    contributors: new Set(all.map((p) => p.author || p.name)).size,
+    technologies: new Set(all.flatMap((p) => p.tech.map((t) => t.toLowerCase()))).size,
+    live: all.filter((p) => p.embeddable).length,
+  };
 }

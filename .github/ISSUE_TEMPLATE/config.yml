@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 How to contribute
+    url: https://github.com/shankumar7/thefolioclub/blob/main/CONTRIBUTING.md
+    about: Read this first if you want to add a portfolio with a pull request.
+  - name: 🖼️ Browse the gallery
+    url: https://shankumar7.github.io/thefolioclub/
+    about: See every portfolio live and download any of them as a ZIP.

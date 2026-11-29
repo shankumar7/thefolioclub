@@ -1,9 +1,11 @@
-name: Issue submission to draft PR
+name: Issue submission → pull request
 
-# Turns a filled-out "Portfolio submission" issue form into a draft PR with
-# a scaffolded folder, so non-git contributors don't have to touch git at
-# all. Triggered only when a maintainer applies the `portfolio-submission`
-# label — that's a deliberate human gate before anything runs.
+# For contributors who don't use git: they fill in the "Portfolio submission"
+# issue form and attach a ZIP. Nothing runs until a maintainer reviews the
+# issue and applies the `approved-submission` label — that's the human gate.
+#
+# One-time setup: Settings → Actions → General → Workflow permissions →
+# tick "Allow GitHub Actions to create and approve pull requests".
 
 on:
   issues:
@@ -14,60 +16,103 @@ permissions:
   pull-requests: write
   issues: write
 
+concurrency:
+  group: issue-to-pr-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
 jobs:
   scaffold:
-    if: github.event.label.name == 'portfolio-submission'
+    if: github.event.label.name == 'approved-submission'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Node
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
-      - name: Scaffold folder from issue form
+      - name: Build folder from the issue form
         id: scaffold
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
         run: |
-          OUTPUT=$(node .github/scripts/issue-to-portfolio.mjs)
-          echo "$OUTPUT"
-          SLUG=$(echo "$OUTPUT" | tail -n 1)
+          node scripts/issue-to-portfolio.mjs | tee scaffold.log
+          SLUG=$(grep '^slug=' scaffold.log | tail -n1 | cut -d= -f2)
+          if ! echo "$SLUG" | grep -Eq '^[a-z0-9]+(-[a-z0-9]+)*$'; then
+            echo "Bad slug: $SLUG"; exit 1
+          fi
           echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
 
-      - name: Create branch, commit scaffold, push
+      - name: Validate the result
+        id: validate
+        env:
+          SLUG: ${{ steps.scaffold.outputs.slug }}
         run: |
-          git config user.name "portfolio-hub-bot"
-          git config user.email "actions@github.com"
-          BRANCH="submission/${{ steps.scaffold.outputs.slug }}"
-          git checkout -b "$BRANCH"
-          git add "f1/${{ steps.scaffold.outputs.slug }}"
-          git commit -m "Scaffold submission: ${{ steps.scaffold.outputs.slug }}"
-          git push origin "$BRANCH"
+          set +e
+          node scripts/validate.mjs "Collections/$SLUG" --report report.md
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
 
-      - name: Open draft pull request
+      - name: Commit to a submission branch
+        env:
+          SLUG: ${{ steps.scaffold.outputs.slug }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          AUTHOR_ID: ${{ github.event.issue.user.id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "submission/$SLUG"
+          git add "Collections/$SLUG"
+          git commit -m "Add portfolio: $SLUG" \
+            -m "Submitted via issue #$ISSUE_NUMBER." \
+            -m "Co-authored-by: $AUTHOR <$AUTHOR_ID+$AUTHOR@users.noreply.github.com>"
+          git push --force-with-lease origin "submission/$SLUG"
+
+      - name: Open pull request and report back
         uses: actions/github-script@v7
+        env:
+          SLUG: ${{ steps.scaffold.outputs.slug }}
+          EXIT_CODE: ${{ steps.validate.outputs.exit_code }}
         with:
           script: |
-            const slug = "${{ steps.scaffold.outputs.slug }}";
-            const issueNumber = ${{ github.event.issue.number }};
-            const pr = await github.rest.pulls.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title: `Portfolio submission: ${slug}`,
+            const fs = require("fs");
+            const { owner, repo } = context.repo;
+            const slug = process.env.SLUG;
+            const issue = context.payload.issue;
+            const passed = process.env.EXIT_CODE === "0";
+            const report = fs.readFileSync("report.md", "utf8").trim();
+            const base = context.payload.repository.default_branch;
+
+            const existing = await github.rest.pulls.list({ owner, repo, head: `${owner}:submission/${slug}`, state: "open" });
+            const pr = existing.data[0] || (await github.rest.pulls.create({
+              owner, repo, base,
               head: `submission/${slug}`,
-              base: "main",
-              draft: true,
-              body: `Auto-scaffolded from #${issueNumber}.\n\nIf a file is named ` +
-                `\`NEEDS_FILES.md\` inside the new folder, the contributor's files ` +
-                `still need to be added before this is ready for review.`,
-            });
+              title: `Add portfolio: ${slug}`,
+              draft: !passed,
+              body: [
+                `Portfolio submitted by @${issue.user.login} via #${issue.number}.`,
+                "",
+                `Closes #${issue.number}`,
+                "",
+                "<!-- folio-validator -->",
+                passed ? "### ✅ Portfolio check passed" : "### ❌ Portfolio check needs changes",
+                "",
+                report,
+                "",
+                passed ? "Ready for a content review." : "This PR is a draft until the problems above are fixed (push to this branch).",
+              ].join("\n"),
+            })).data;
+
+            await github.rest.issues.addLabels({
+              owner, repo, issue_number: pr.number,
+              labels: ["portfolio", "new-portfolio", passed ? "ready-for-review" : "needs-changes"],
+            }).catch((e) => core.warning(e.message));
+
             await github.rest.issues.createComment({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              issue_number: issueNumber,
-              body: `Started a draft PR for this submission: #${pr.data.number}. ` +
-                `A maintainer will help finish it up and mark it ready for review.`,
+              owner, repo, issue_number: issue.number,
+              body: passed
+                ? `🎉 Your submission is now pull request #${pr.number}. A maintainer will review and merge it — you'll get a notification when it's live.`
+                : `Thanks! I opened #${pr.number} from your submission, but a few things need fixing first:\n\n${report}\n\nReply here with updated files (or push to the \`submission/${slug}\` branch) and a maintainer will help finish it.`,
             });

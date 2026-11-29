@@ -3,10 +3,12 @@
   "title": "Bold, color-blocked design portfolio",
   "slug": "demo-priya-nataraj",
   "type": "static",
-  "description": "A high-contrast, color-blocked layout for a product designer's case studies.",
+  "category": "designer",
+  "description": "A high-contrast, color-blocked layout for a product designer's case studies, with oversized type and impact stats.",
   "tech": ["HTML", "CSS"],
-  "tags": ["bold", "colorful", "design"],
-  "github": "https://github.com/example",
+  "tags": ["bold", "colorful", "case-studies", "no-javascript"],
+  "github": "https://github.com/shankumar7",
   "demo_url": "",
-  "screenshot": "preview.png"
+  "screenshot": "preview.png",
+  "license": "MIT"
 }

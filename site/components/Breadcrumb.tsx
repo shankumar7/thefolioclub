@@ -7,7 +7,7 @@ interface Crumb {
 
 export default function Breadcrumb({ trail }: { trail: Crumb[] }) {
   return (
-    <nav aria-label="Breadcrumb" className="font-mono text-sm text-ink-soft">
+    <nav aria-label="Breadcrumb" className="overflow-x-auto whitespace-nowrap font-mono text-sm text-ink-soft">
       {trail.map((crumb, i) => (
         <span key={i}>
           {crumb.href ? (
