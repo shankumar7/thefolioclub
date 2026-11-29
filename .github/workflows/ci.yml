@@ -31,6 +31,34 @@ jobs:
       - name: Validate every portfolio
         run: npm run validate:all
 
+  portfolios:
+    name: Build changed framework portfolios
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Find changed portfolio folders
+        id: changed
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -z "$BASE_REF" ] || ! git cat-file -e "$BASE_REF" 2>/dev/null; then
+            FOLDERS=$(ls -d Collections/*/ 2>/dev/null | grep -v '/_' | tr '\n' ' ')
+          else
+            FOLDERS=$(git diff --name-only "$BASE_REF" HEAD -- Collections/ | cut -d/ -f1-2 | sort -u | tr '\n' ' ')
+          fi
+          echo "folders=$FOLDERS" >> "$GITHUB_OUTPUT"
+      - name: Build them (fails if a changed portfolio doesn't build)
+        if: steps.changed.outputs.folders != ''
+        env:
+          FOLDERS: ${{ steps.changed.outputs.folders }}
+        run: node scripts/build-sources.mjs --strict $FOLDERS
+
   site:
     name: Build site
     runs-on: ubuntu-latest

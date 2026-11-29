@@ -2,6 +2,8 @@ name: Deploy site
 
 # Rebuilds the gallery and publishes it to GitHub Pages whenever main
 # changes. One-time setup: Settings → Pages → Source: "GitHub Actions".
+# Using a custom domain? Set the repository variable SITE_BASE_PATH to "/"
+# (Settings → Secrets and variables → Actions → Variables).
 
 on:
   push:
@@ -23,7 +25,46 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Framework portfolios (type "source") are built here, isolated from the
+  # deploy: read-only token, no Pages/OIDC permissions, credentials not kept,
+  # and scripts/build-sources.mjs gives each build a clean environment with
+  # install scripts off. Only the built files leave this job.
+  build-portfolios:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Work out the site's base path
+        id: base
+        env:
+          OVERRIDE: ${{ vars.SITE_BASE_PATH }}
+          REPO: ${{ github.event.repository.name }}
+        run: |
+          if [ "$OVERRIDE" = "/" ]; then BASE=""
+          elif [ -n "$OVERRIDE" ]; then BASE="$OVERRIDE"
+          else case "$REPO" in *.github.io) BASE="" ;; *) BASE="/$REPO" ;; esac
+          fi
+          echo "path=$BASE" >> "$GITHUB_OUTPUT"
+      - name: Build source portfolios
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.base.outputs.path }}
+        run: node scripts/build-sources.mjs --all --report build-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: folio-build
+          path: .folio-build
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 1
+
   build:
+    needs: build-portfolios
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,6 +76,13 @@ jobs:
           node-version: "22"
           cache: npm
           cache-dependency-path: site/package-lock.json
+
+      - name: Download built framework portfolios
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: folio-build
+          path: .folio-build
 
       - name: Configure Pages
         id: pages
