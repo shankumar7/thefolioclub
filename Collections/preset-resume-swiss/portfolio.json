@@ -1,0 +1,29 @@
+{
+  "name": "Ingrid Solheim",
+  "title": "Resume in Swiss",
+  "slug": "preset-resume-swiss",
+  "type": "static",
+  "category": "creative",
+  "description": "A printable CV: an A4-proportioned sheet with a sidebar, clean print styles and a print-to-PDF button. Swiss style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "resume",
+    "printable",
+    "swiss",
+    "grid",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "resume",
+    "style": "swiss",
+    "person": "ingrid"
+  }
+}

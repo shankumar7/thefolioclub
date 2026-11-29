@@ -1,0 +1,29 @@
+{
+  "name": "Vikrant Sahni",
+  "title": "Resume in Terracotta",
+  "slug": "preset-resume-terracotta",
+  "type": "static",
+  "category": "student",
+  "description": "A printable CV: an A4-proportioned sheet with a sidebar, clean print styles and a print-to-PDF button. Terracotta style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "resume",
+    "printable",
+    "warm",
+    "serif",
+    "earthy"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "resume",
+    "style": "terracotta",
+    "person": "vikrant"
+  }
+}

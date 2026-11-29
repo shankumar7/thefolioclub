@@ -1,0 +1,29 @@
+{
+  "name": "Marguerite Delaunay",
+  "title": "Resume in Signal",
+  "slug": "preset-resume-signal",
+  "type": "static",
+  "category": "creative",
+  "description": "A printable CV: an A4-proportioned sheet with a sidebar, clean print styles and a print-to-PDF button. Signal style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "resume",
+    "printable",
+    "brutalist",
+    "black",
+    "orange"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "resume",
+    "style": "signal",
+    "person": "marguerite"
+  }
+}

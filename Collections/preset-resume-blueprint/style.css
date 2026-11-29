@@ -1,0 +1,63 @@
+/* Preset style: Blueprint. Change these variables to restyle the whole page. */
+:root {
+  --bg: #0b2b4c;
+  --surface: #0f3660;
+  --ink: #f2f7ff;
+  --muted: #a9c1dc;
+  --line: #2c5684;
+  --accent: #ffd24a;
+  --on-accent: #1f1700;
+  --radius: 2px;
+  --font-display: "IBM Plex Mono", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font-text); }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; margin: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 0.2em; transition: color 160ms var(--ease); }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+::selection { background: var(--accent); color: var(--on-accent); }
+img, svg { max-width: 100%; display: block; }
+ul { margin: 0; padding: 0; list-style: none; }
+.mono { font-family: var(--font-mono); }
+.muted { color: var(--muted); }
+.preset-note { font: 12px/1.5 var(--font-mono); color: var(--muted); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Resume layout */
+body { background: var(--surface); padding: clamp(12px, 4vw, 48px) 12px; }
+.toolbar { max-width: 880px; margin: 0 auto 16px; display: flex; justify-content: flex-end; }
+.btn { font: 600 14px var(--font-text); background: var(--accent); color: var(--on-accent); border: 0; border-radius: var(--radius); padding: 10px 16px; cursor: pointer; transition: transform 140ms var(--ease), filter 140ms var(--ease); }
+.btn:hover { filter: brightness(1.08); }
+.btn:active { transform: scale(0.97); }
+.sheet { max-width: 880px; margin: 0 auto; background: var(--bg); display: grid; grid-template-columns: 260px 1fr; box-shadow: 0 30px 60px -40px rgba(0,0,0,0.45); border: 1px solid var(--line); }
+.side { background: var(--surface); padding: 40px 28px; border-right: 1px solid var(--line); }
+.side h1 { font-size: 2rem; letter-spacing: -0.02em; }
+.role { color: var(--accent); font-weight: 600; margin: 8px 0 28px; }
+.facts { margin: 0 0 28px; font-size: 14px; }
+.facts dt { font: 500 11px var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-top: 12px; }
+.facts dd { margin: 2px 0 0; word-break: break-word; }
+h2 { font: 600 12px var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin: 0 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.skills li { font-size: 14px; padding: 3px 0; }
+.body { padding: 40px 36px; display: grid; gap: 28px; }
+.entry { margin-bottom: 16px; }
+.entry header { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.entry h3 { font: 600 1.05rem/1.3 var(--font-text); }
+.when { font: 13px var(--font-mono); color: var(--muted); white-space: nowrap; }
+.org { color: var(--muted); font-size: 14px; }
+.foot { max-width: 880px; margin: 16px auto 0; }
+@media (max-width: 720px) { .sheet { grid-template-columns: 1fr; } .side { border-right: 0; border-bottom: 1px solid var(--line); } }
+@media print {
+  body { background: #fff; padding: 0; }
+  .toolbar, .foot { display: none; }
+  .sheet { box-shadow: none; border: 0; max-width: none; }
+  a { color: inherit; text-decoration: none; }
+}

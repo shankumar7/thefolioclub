@@ -1,0 +1,29 @@
+{
+  "name": "Nalini Rajapaksa",
+  "title": "Resume in Graphite",
+  "slug": "preset-resume-graphite",
+  "type": "static",
+  "category": "data",
+  "description": "A printable CV: an A4-proportioned sheet with a sidebar, clean print styles and a print-to-PDF button. Graphite style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "resume",
+    "printable",
+    "minimal",
+    "light",
+    "blue"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "resume",
+    "style": "graphite",
+    "person": "nalini"
+  }
+}

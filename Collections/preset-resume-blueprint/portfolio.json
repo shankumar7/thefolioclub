@@ -1,0 +1,29 @@
+{
+  "name": "Ifeoluwa Bankole",
+  "title": "Resume in Blueprint",
+  "slug": "preset-resume-blueprint",
+  "type": "static",
+  "category": "designer",
+  "description": "A printable CV: an A4-proportioned sheet with a sidebar, clean print styles and a print-to-PDF button. Blueprint style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "resume",
+    "printable",
+    "blueprint",
+    "technical",
+    "monospace"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "resume",
+    "style": "blueprint",
+    "person": "ifeoluwa"
+  }
+}

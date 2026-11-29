@@ -1,0 +1,29 @@
+{
+  "name": "Felix Brandauer",
+  "title": "Resume in Sea glass",
+  "slug": "preset-resume-seaglass",
+  "type": "static",
+  "category": "developer",
+  "description": "A printable CV: an A4-proportioned sheet with a sidebar, clean print styles and a print-to-PDF button. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "resume",
+    "printable",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "resume",
+    "style": "seaglass",
+    "person": "felix"
+  }
+}

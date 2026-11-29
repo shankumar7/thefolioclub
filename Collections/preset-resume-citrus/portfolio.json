@@ -1,0 +1,29 @@
+{
+  "name": "Mateus Albuquerque",
+  "title": "Resume in Citrus",
+  "slug": "preset-resume-citrus",
+  "type": "static",
+  "category": "developer",
+  "description": "A printable CV: an A4-proportioned sheet with a sidebar, clean print styles and a print-to-PDF button. Citrus style.",
+  "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tags": [
+    "preset",
+    "resume",
+    "printable",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "resume",
+    "style": "citrus",
+    "person": "mateus"
+  }
+}
