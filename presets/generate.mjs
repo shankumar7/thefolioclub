@@ -51,7 +51,8 @@ const ratio = (a, b) => {
 };
 for (const s of chosenStyles) {
   const t = s.tokens;
-  for (const [fg, bg, what] of [[t.ink, t.bg, "ink/bg"], [t.muted, t.bg, "muted/bg"], [t.muted, t.surface, "muted/surface"], [t.onAccent, t.accent, "on-accent/accent"]]) {
+  // Layouts set the accent as text too (metrics, labels), so it must read on both grounds.
+  for (const [fg, bg, what] of [[t.ink, t.bg, "ink/bg"], [t.ink, t.surface, "ink/surface"], [t.muted, t.bg, "muted/bg"], [t.muted, t.surface, "muted/surface"], [t.accent, t.bg, "accent/bg"], [t.accent, t.surface, "accent/surface"], [t.onAccent, t.accent, "on-accent/accent"]]) {
     const r = ratio(fg, bg);
     if (r < 4.5) {
       console.error(`Style ${s.id}: ${what} contrast ${r.toFixed(2)} is under 4.5:1`);
@@ -110,6 +111,8 @@ if (args.includes("--stacks")) {
         tags: [...new Set(["preset", ...meta.tags, ...style.tags])].slice(0, 8),
         github: "https://github.com/shankumar7",
         license: "MIT",
+        // Keep a committed preview (CI captures one when there is none).
+        ...(fs.existsSync(path.join(dir, "preview.png")) ? { screenshot: "preview.png" } : {}),
         build: { script: "build", output: "dist" },
         preset: { layout: id, style: style.id, person: person.id },
       };
