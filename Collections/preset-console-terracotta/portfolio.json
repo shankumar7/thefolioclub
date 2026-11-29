@@ -1,0 +1,29 @@
+{
+  "name": "Zainab Olatunji",
+  "title": "Console in Terracotta",
+  "slug": "preset-console-terracotta",
+  "type": "static",
+  "category": "student",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Terracotta style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "warm",
+    "serif",
+    "earthy"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "terracotta",
+    "person": "zainab"
+  }
+}

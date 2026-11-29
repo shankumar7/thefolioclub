@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+  Console layout · Blueprint style · a preset from The Folio Club.
+  Everything about "Tomasz Wierzbicki" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tomasz Wierzbicki — Backend engineer</title>
+<meta name="description" content="I build the boring parts that keep payments moving." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-console">
+<main class="term" aria-label="Portfolio as a terminal session">
+  <div class="bar" aria-hidden="true"><span></span><span></span><span></span><p>tomasz@portfolio: ~</p></div>
+  <div class="screen">
+    <p class="cmd"><span class="ps">tomasz@portfolio:~$</span> whoami</p>
+    <h1>Tomasz Wierzbicki</h1>
+    <p>Backend engineer · Kraków</p>
+    <p class="muted"># I build the boring parts that keep payments moving.</p>
+
+    <p class="cmd"><span class="ps">tomasz@portfolio:~$</span> cat about.txt</p>
+    <p class="out">Seven years on APIs, queues and databases. I like systems that page nobody at night and code reviews that teach something.</p>
+
+    <p class="cmd"><span class="ps">tomasz@portfolio:~$</span> ls -l projects/</p>
+    <table class="ls"><tbody>
+      <tr><td class="muted">drwxr-xr-x</td><td class="muted">2026</td><td><a href="#">ledgerline/</a></td><td class="muted hide-sm">A double-entry ledger service handling 4M postings a day with exactly-once writes.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2025</td><td><a href="#">queue-doctor/</a></td><td class="muted hide-sm">A CLI that explains why a Kafka consumer group is lagging, in plain sentences.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2024</td><td><a href="#">pgdiff-safe/</a></td><td class="muted hide-sm">Migration linter that blocks table rewrites and long locks before they ship.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2023</td><td><a href="#">trace-lite/</a></td><td class="muted hide-sm">A 300-line tracing library for services that don&#39;t need a vendor.</td></tr>
+    </tbody></table>
+
+    <p class="cmd"><span class="ps">tomasz@portfolio:~$</span> cat experience.log</p>
+    <ul class="log"><li><span class="ok">[ok]</span> <span class="muted">2023 — now</span> Senior backend engineer @ Ploma Payments</li><li><span class="ok">[ok]</span> <span class="muted">2020 — 2023</span> Backend engineer @ Kestrel Logistics</li><li><span class="ok">[ok]</span> <span class="muted">2018 — 2020</span> Developer @ Freelance</li></ul>
+
+    <p class="cmd"><span class="ps">tomasz@portfolio:~$</span> echo $SKILLS</p>
+    <p class="out">Go  PostgreSQL  Kafka  gRPC  Terraform  Kubernetes  Rust  Observability</p>
+
+    <p class="cmd"><span class="ps">tomasz@portfolio:~$</span> mail <a href="mailto:tomasz@example.com">tomasz@example.com</a></p>
+    <p class="cmd"><span class="ps">tomasz@portfolio:~$</span> <span class="caret" aria-hidden="true"></span></p>
+  </div>
+</main>
+<footer><p class="preset-note">Preset from The Folio Club · Tomasz Wierzbicki is sample content · replace it with yours</p></footer>
+
+</body>
+</html>

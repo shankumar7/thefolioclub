@@ -1,0 +1,29 @@
+{
+  "name": "Lucía Ferrandis",
+  "title": "Console in Citrus",
+  "slug": "preset-console-citrus",
+  "type": "static",
+  "category": "data",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Citrus style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "bright",
+    "playful",
+    "yellow"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "citrus",
+    "person": "lucia"
+  }
+}

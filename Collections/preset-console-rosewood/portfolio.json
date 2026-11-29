@@ -1,0 +1,29 @@
+{
+  "name": "Ingrid Solheim",
+  "title": "Console in Rosewood",
+  "slug": "preset-console-rosewood",
+  "type": "static",
+  "category": "creative",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Rosewood style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "elegant",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "rosewood",
+    "person": "ingrid"
+  }
+}

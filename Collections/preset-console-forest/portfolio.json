@@ -1,0 +1,29 @@
+{
+  "name": "Teodor Ilić",
+  "title": "Console in Forest",
+  "slug": "preset-console-forest",
+  "type": "static",
+  "category": "developer",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Forest style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "green",
+    "dark-mode",
+    "serif"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "forest",
+    "person": "teodor"
+  }
+}

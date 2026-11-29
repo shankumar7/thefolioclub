@@ -1,0 +1,29 @@
+{
+  "name": "Thảo Lâm",
+  "title": "Console in Sea glass",
+  "slug": "preset-console-seaglass",
+  "type": "static",
+  "category": "creative",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Sea glass style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "calm",
+    "teal",
+    "rounded"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "seaglass",
+    "person": "thao"
+  }
+}

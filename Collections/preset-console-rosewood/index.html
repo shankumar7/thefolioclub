@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+  Console layout · Rosewood style · a preset from The Folio Club.
+  Everything about "Ingrid Solheim" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ingrid Solheim — Creative technologist</title>
+<meta name="description" content="Interactive installations that weather can&#39;t break." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Source+Sans+3:wght@400;500;600&family=Source+Code+Pro&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-console">
+<main class="term" aria-label="Portfolio as a terminal session">
+  <div class="bar" aria-hidden="true"><span></span><span></span><span></span><p>ingrid@portfolio: ~</p></div>
+  <div class="screen">
+    <p class="cmd"><span class="ps">ingrid@portfolio:~$</span> whoami</p>
+    <h1>Ingrid Solheim</h1>
+    <p>Creative technologist · Bergen</p>
+    <p class="muted"># Interactive installations that weather can&#39;t break.</p>
+
+    <p class="cmd"><span class="ps">ingrid@portfolio:~$</span> cat about.txt</p>
+    <p class="out">I make light, sound and code pieces for museums and public spaces, usually outdoors, usually in the rain.</p>
+
+    <p class="cmd"><span class="ps">ingrid@portfolio:~$</span> ls -l projects/</p>
+    <table class="ls"><tbody>
+      <tr><td class="muted">drwxr-xr-x</td><td class="muted">2026</td><td><a href="#">Fjordlys/</a></td><td class="muted hide-sm">A tide-driven light installation along 400 m of harbour wall.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2025</td><td><a href="#">Whale song room/</a></td><td class="muted hide-sm">A museum room where visitors&#39; voices are answered by recorded whale calls.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2024</td><td><a href="#">Rain piano/</a></td><td class="muted hide-sm">Sensors on a glass roof turn rainfall into a slowly changing piano piece.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2023</td><td><a href="#">Northern lines/</a></td><td class="muted hide-sm">A WebGL piece mapping 50 years of ferry routes as light.</td></tr>
+    </tbody></table>
+
+    <p class="cmd"><span class="ps">ingrid@portfolio:~$</span> cat experience.log</p>
+    <ul class="log"><li><span class="ok">[ok]</span> <span class="muted">2021 — now</span> Creative technologist @ Studio Brygge</li><li><span class="ok">[ok]</span> <span class="muted">2018 — 2021</span> Interactive developer @ Vestland Museum</li><li><span class="ok">[ok]</span> <span class="muted">2019 — now</span> Guest teacher @ Bergen Academy of Art</li></ul>
+
+    <p class="cmd"><span class="ps">ingrid@portfolio:~$</span> echo $SKILLS</p>
+    <p class="out">TouchDesigner  openFrameworks  C++  Three.js  Arduino  Projection mapping  Sound design  Fabrication</p>
+
+    <p class="cmd"><span class="ps">ingrid@portfolio:~$</span> mail <a href="mailto:ingrid@example.com">ingrid@example.com</a></p>
+    <p class="cmd"><span class="ps">ingrid@portfolio:~$</span> <span class="caret" aria-hidden="true"></span></p>
+  </div>
+</main>
+<footer><p class="preset-note">Preset from The Folio Club · Ingrid Solheim is sample content · replace it with yours</p></footer>
+
+</body>
+</html>

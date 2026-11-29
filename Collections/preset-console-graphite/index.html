@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+  Console layout · Graphite style · a preset from The Folio Club.
+  Everything about "Dmitri Volkonsky" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dmitri Volkonsky — Security engineer</title>
+<meta name="description" content="Breaking things on purpose so they don&#39;t break by accident." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Karla:wght@400;500;700&family=Fira+Code:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-console">
+<main class="term" aria-label="Portfolio as a terminal session">
+  <div class="bar" aria-hidden="true"><span></span><span></span><span></span><p>dmitri@portfolio: ~</p></div>
+  <div class="screen">
+    <p class="cmd"><span class="ps">dmitri@portfolio:~$</span> whoami</p>
+    <h1>Dmitri Volkonsky</h1>
+    <p>Security engineer · Tallinn</p>
+    <p class="muted"># Breaking things on purpose so they don&#39;t break by accident.</p>
+
+    <p class="cmd"><span class="ps">dmitri@portfolio:~$</span> cat about.txt</p>
+    <p class="out">Application security and threat modelling for fintech. I&#39;d rather fix the class of bug than the instance.</p>
+
+    <p class="cmd"><span class="ps">dmitri@portfolio:~$</span> ls -l projects/</p>
+    <table class="ls"><tbody>
+      <tr><td class="muted">drwxr-xr-x</td><td class="muted">2026</td><td><a href="#">authz-lint/</a></td><td class="muted hide-sm">Static checks that catch missing authorisation on new API routes in review.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2025</td><td><a href="#">fuzz-farm/</a></td><td class="muted hide-sm">Continuous fuzzing for internal parsers; found a decade-old overflow.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2024</td><td><a href="#">Threat cards/</a></td><td class="muted hide-sm">A printable card deck that makes threat modelling a 30-minute team game.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2023</td><td><a href="#">secret-sweep/</a></td><td class="muted hide-sm">Finds and rotates leaked keys across 600 repositories automatically.</td></tr>
+    </tbody></table>
+
+    <p class="cmd"><span class="ps">dmitri@portfolio:~$</span> cat experience.log</p>
+    <ul class="log"><li><span class="ok">[ok]</span> <span class="muted">2023 — now</span> Staff security engineer @ Nordvault</li><li><span class="ok">[ok]</span> <span class="muted">2020 — 2023</span> Security engineer @ Baltic Cloud</li><li><span class="ok">[ok]</span> <span class="muted">2017 — 2020</span> Analyst @ CERT team</li></ul>
+
+    <p class="cmd"><span class="ps">dmitri@portfolio:~$</span> echo $SKILLS</p>
+    <p class="out">AppSec  Threat modelling  Go  Python  Semgrep  Fuzzing  OAuth  Cloud IAM</p>
+
+    <p class="cmd"><span class="ps">dmitri@portfolio:~$</span> mail <a href="mailto:dmitri@example.com">dmitri@example.com</a></p>
+    <p class="cmd"><span class="ps">dmitri@portfolio:~$</span> <span class="caret" aria-hidden="true"></span></p>
+  </div>
+</main>
+<footer><p class="preset-note">Preset from The Folio Club · Dmitri Volkonsky is sample content · replace it with yours</p></footer>
+
+</body>
+</html>

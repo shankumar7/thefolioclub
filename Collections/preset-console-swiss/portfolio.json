@@ -1,0 +1,29 @@
+{
+  "name": "Kwame Asante",
+  "title": "Console in Swiss",
+  "slug": "preset-console-swiss",
+  "type": "static",
+  "category": "developer",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Swiss style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "swiss",
+    "grid",
+    "red"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "swiss",
+    "person": "kwame"
+  }
+}

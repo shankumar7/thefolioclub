@@ -1,0 +1,29 @@
+{
+  "name": "Dmitri Volkonsky",
+  "title": "Console in Graphite",
+  "slug": "preset-console-graphite",
+  "type": "static",
+  "category": "developer",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Graphite style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "minimal",
+    "light",
+    "blue"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "graphite",
+    "person": "dmitri"
+  }
+}

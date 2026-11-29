@@ -1,0 +1,28 @@
+{
+  "name": "Tomasz Wierzbicki",
+  "title": "Console in Blueprint",
+  "slug": "preset-console-blueprint",
+  "type": "static",
+  "category": "developer",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Blueprint style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "blueprint",
+    "technical"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "blueprint",
+    "person": "tomasz"
+  }
+}

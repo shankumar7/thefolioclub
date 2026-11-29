@@ -1,0 +1,29 @@
+{
+  "name": "Yusra Haddad",
+  "title": "Console in Nocturne",
+  "slug": "preset-console-nocturne",
+  "type": "static",
+  "category": "developer",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Nocturne style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "dark-mode",
+    "mint",
+    "developer"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "nocturne",
+    "person": "yusra"
+  }
+}

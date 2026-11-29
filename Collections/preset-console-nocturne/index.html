@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+  Console layout · Nocturne style · a preset from The Folio Club.
+  Everything about "Yusra Haddad" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yusra Haddad — Front-end engineer</title>
+<meta name="description" content="Accessible, right-to-left-first interfaces." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-console">
+<main class="term" aria-label="Portfolio as a terminal session">
+  <div class="bar" aria-hidden="true"><span></span><span></span><span></span><p>yusra@portfolio: ~</p></div>
+  <div class="screen">
+    <p class="cmd"><span class="ps">yusra@portfolio:~$</span> whoami</p>
+    <h1>Yusra Haddad</h1>
+    <p>Front-end engineer · Amman</p>
+    <p class="muted"># Accessible, right-to-left-first interfaces.</p>
+
+    <p class="cmd"><span class="ps">yusra@portfolio:~$</span> cat about.txt</p>
+    <p class="out">Front-end engineer focused on accessibility and Arabic-first design systems. I test every component with a screen reader before I call it done.</p>
+
+    <p class="cmd"><span class="ps">yusra@portfolio:~$</span> ls -l projects/</p>
+    <table class="ls"><tbody>
+      <tr><td class="muted">drwxr-xr-x</td><td class="muted">2026</td><td><a href="#">Dhad UI/</a></td><td class="muted hide-sm">An RTL-first component library with logical CSS and full keyboard support.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2025</td><td><a href="#">a11y audits/</a></td><td class="muted hide-sm">Audited and fixed 14 government services against WCAG 2.2 AA.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2024</td><td><a href="#">Bidi playground/</a></td><td class="muted hide-sm">An interactive guide to mixing Arabic and English text without breaking it.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2023</td><td><a href="#">Form kit/</a></td><td class="muted hide-sm">Validation and error messages that read naturally in Arabic.</td></tr>
+    </tbody></table>
+
+    <p class="cmd"><span class="ps">yusra@portfolio:~$</span> cat experience.log</p>
+    <ul class="log"><li><span class="ok">[ok]</span> <span class="muted">2023 — now</span> Senior front-end engineer @ Sahl Digital</li><li><span class="ok">[ok]</span> <span class="muted">2020 — 2023</span> Front-end developer @ Petra Apps</li><li><span class="ok">[ok]</span> <span class="muted">2018 — 2020</span> Student developer @ Princess Sumaya University</li></ul>
+
+    <p class="cmd"><span class="ps">yusra@portfolio:~$</span> echo $SKILLS</p>
+    <p class="out">TypeScript  React  CSS  Accessibility  RTL layouts  Design systems  Testing Library  Storybook</p>
+
+    <p class="cmd"><span class="ps">yusra@portfolio:~$</span> mail <a href="mailto:yusra@example.com">yusra@example.com</a></p>
+    <p class="cmd"><span class="ps">yusra@portfolio:~$</span> <span class="caret" aria-hidden="true"></span></p>
+  </div>
+</main>
+<footer><p class="preset-note">Preset from The Folio Club · Yusra Haddad is sample content · replace it with yours</p></footer>
+
+</body>
+</html>

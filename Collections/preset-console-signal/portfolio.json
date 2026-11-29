@@ -1,0 +1,29 @@
+{
+  "name": "Vikrant Sahni",
+  "title": "Console in Signal",
+  "slug": "preset-console-signal",
+  "type": "static",
+  "category": "student",
+  "description": "A shell session as a portfolio: each section is a command, whoami, ls projects, cat experience, with a blinking prompt. Signal style.",
+  "tech": [
+    "HTML",
+    "CSS"
+  ],
+  "tags": [
+    "preset",
+    "console",
+    "terminal",
+    "monospace",
+    "brutalist",
+    "black",
+    "orange"
+  ],
+  "github": "https://github.com/shankumar7",
+  "screenshot": "preview.jpg",
+  "license": "MIT",
+  "preset": {
+    "layout": "console",
+    "style": "signal",
+    "person": "vikrant"
+  }
+}

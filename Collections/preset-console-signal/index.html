@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+  Console layout · Signal style · a preset from The Folio Club.
+  Everything about "Vikrant Sahni" is sample content: replace it with your own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vikrant Sahni — Computer engineering student</title>
+<meta name="description" content="Final-year student building robots and the software around them." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Inter+Tight:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="l-console">
+<main class="term" aria-label="Portfolio as a terminal session">
+  <div class="bar" aria-hidden="true"><span></span><span></span><span></span><p>vikrant@portfolio: ~</p></div>
+  <div class="screen">
+    <p class="cmd"><span class="ps">vikrant@portfolio:~$</span> whoami</p>
+    <h1>Vikrant Sahni</h1>
+    <p>Computer engineering student · Pune</p>
+    <p class="muted"># Final-year student building robots and the software around them.</p>
+
+    <p class="cmd"><span class="ps">vikrant@portfolio:~$</span> cat about.txt</p>
+    <p class="out">Final-year computer engineering student who likes robotics, competitive programming and explaining things on a whiteboard.</p>
+
+    <p class="cmd"><span class="ps">vikrant@portfolio:~$</span> ls -l projects/</p>
+    <table class="ls"><tbody>
+      <tr><td class="muted">drwxr-xr-x</td><td class="muted">2026</td><td><a href="#">Line follower v4/</a></td><td class="muted hide-sm">Competition robot with a PID controller tuned from logged runs.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2025</td><td><a href="#">Campus nav/</a></td><td class="muted hide-sm">Indoor navigation for the college library using QR waypoints.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2025</td><td><a href="#">ROS lab notes/</a></td><td class="muted hide-sm">Step-by-step ROS 2 setup guides for my juniors.</td></tr><tr><td class="muted">drwxr-xr-x</td><td class="muted">2024</td><td><a href="#">Contest tracker/</a></td><td class="muted hide-sm">Discord bot that reminds the club about programming contests.</td></tr>
+    </tbody></table>
+
+    <p class="cmd"><span class="ps">vikrant@portfolio:~$</span> cat experience.log</p>
+    <ul class="log"><li><span class="ok">[ok]</span> <span class="muted">2025 — now</span> Software lead @ Robotics club</li><li><span class="ok">[ok]</span> <span class="muted">2025</span> Software intern @ Summer internship</li><li><span class="ok">[ok]</span> <span class="muted">2024 — 2025</span> Data structures lab @ Teaching assistant</li></ul>
+
+    <p class="cmd"><span class="ps">vikrant@portfolio:~$</span> echo $SKILLS</p>
+    <p class="out">C++  Python  ROS 2  OpenCV  React  Competitive programming  Linux  Git</p>
+
+    <p class="cmd"><span class="ps">vikrant@portfolio:~$</span> mail <a href="mailto:vikrant@example.com">vikrant@example.com</a></p>
+    <p class="cmd"><span class="ps">vikrant@portfolio:~$</span> <span class="caret" aria-hidden="true"></span></p>
+  </div>
+</main>
+<footer><p class="preset-note">Preset from The Folio Club · Vikrant Sahni is sample content · replace it with yours</p></footer>
+
+</body>
+</html>
