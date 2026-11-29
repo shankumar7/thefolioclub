@@ -1,4 +1,4 @@
-export type PortfolioType = "static" | "prebuilt" | "external";
+export type PortfolioType = "static" | "prebuilt" | "source" | "external";
 export type PortfolioCategory = "developer" | "designer" | "student" | "creative" | "data" | "other";
 
 export interface PortfolioFile {
@@ -28,6 +28,8 @@ export interface Portfolio {
   license: string | null;
   screenshotUrl: string | null;
   embeddable: boolean;
+  /** Source portfolios only: whether CI produced a build for this deploy. */
+  buildState: "built" | "missing" | null;
   embedUrl: string | null;
   /** False for link-only entries (nothing but portfolio.json + screenshot). */
   hasCode: boolean;

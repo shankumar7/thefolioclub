@@ -29,7 +29,7 @@ export default function PortfolioCard({ portfolio: p, eager = false }: { portfol
         <div className="mt-auto flex items-center gap-2 pt-4">
           <span className="font-mono text-micro text-ink-soft">No. {p.accession}</span>
           <span className="truncate text-micro text-ink-soft">
-            {p.type === "external" ? "Link only" : "Live preview"}
+            {p.type === "external" ? "Link only" : p.embeddable ? "Live preview" : "Screenshot"}
           </span>
           <span className="ml-auto" />
           {p.zipUrl ? (

@@ -29,6 +29,9 @@ import {
   readJSONSafe,
   usernameFromGithub,
   walkFolder,
+  BUILD_CACHE_DIR,
+  rebaseAbsolutePaths,
+  servedBase,
 } from "../../scripts/lib/portfolio.mjs";
 import { createZip } from "../../scripts/lib/zip.mjs";
 
@@ -122,17 +125,30 @@ function main() {
       screenshotUrl = `/previews/${folderName}${ext}`;
     }
 
-    // Live copy for embeddable types
+    // Live copy: static/prebuilt from the folder, source from CI's build
+    // (.folio-build/<slug>, made by scripts/build-sources.mjs).
     const embedRoot = embedRootFor(m.type);
     let embedUrl = null;
+    let buildState = null; // "built" | "missing" for source portfolios
+    const dest = path.join(OUT.collections, folderName);
     if (embedRoot !== null) {
       const entry = files.find((f) => f.rel === (embedRoot ? `${embedRoot}/index.html` : "index.html"));
       if (entry) {
-        const dest = path.join(OUT.collections, folderName);
         copyFiles(files, embedRoot, dest);
         embedUrl = `/collections/${folderName}/index.html`;
       }
+    } else if (m.type === "source") {
+      const built = path.join(BUILD_CACHE_DIR, folderName);
+      if (fs.existsSync(path.join(built, "index.html"))) {
+        copyFiles(walkFolder(built).files, "", dest);
+        embedUrl = `/collections/${folderName}/index.html`;
+        buildState = "built";
+      } else {
+        buildState = "missing";
+        console.warn(`  ${folderName}: no build in .folio-build/ (run npm run build:sources) — showing its screenshot`);
+      }
     }
+    if (embedUrl) rebaseAbsolutePaths(dest, servedBase(folderName));
 
     const d = dates.get(folderName);
     const addedAt = d?.added || new Date(0).toISOString();
@@ -183,6 +199,7 @@ function main() {
       license: typeof m.license === "string" && m.license ? m.license : null,
       screenshotUrl,
       embeddable: Boolean(embedUrl),
+      buildState,
       embedUrl,
       hasCode,
       zipUrl,
