@@ -1,0 +1,17 @@
+{
+  "name": "Aayush Bharti",
+  "title": "Aayush Bharti, Developer | Freelancer | Problem Solver",
+  "slug": "listed-aayush-bharti",
+  "type": "external",
+  "category": "developer",
+  "description": "Developer | Freelancer | Problem Solver. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aaabaa-aayush.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Althruist",
+  "title": "Althruist, Game Developer",
+  "slug": "listed-althruist",
+  "type": "external",
+  "category": "developer",
+  "description": "Game Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://althruist.fyi/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

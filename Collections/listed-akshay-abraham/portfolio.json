@@ -1,0 +1,17 @@
+{
+  "name": "Akshay Abraham",
+  "title": "Akshay Abraham, Aspiring Physicist | Backend & Research-Oriented Developer| ",
+  "slug": "listed-akshay-abraham",
+  "type": "external",
+  "category": "developer",
+  "description": "Aspiring Physicist | Backend & Research-Oriented Developer| . A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://akshayabraham.vercel.app/?utm_source=github&utm_medium=readme&utm_campaign=dev_portfolios%22",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

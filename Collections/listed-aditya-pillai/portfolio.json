@@ -1,0 +1,17 @@
+{
+  "name": "Aditya Pillai",
+  "title": "Aditya Pillai, Computer Science Undergraduate | SWE Intern",
+  "slug": "listed-aditya-pillai",
+  "type": "external",
+  "category": "developer",
+  "description": "Computer Science Undergraduate | SWE Intern. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aditya-pillai.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

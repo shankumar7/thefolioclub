@@ -1,0 +1,17 @@
+{
+  "name": "Ananya Biswas",
+  "title": "Ananya Biswas's portfolio",
+  "slug": "listed-ananya-biswas",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://dub.sh/ananyabiswas",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

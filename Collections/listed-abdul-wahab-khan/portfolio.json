@@ -1,0 +1,17 @@
+{
+  "name": "Abdul Wahab Khan",
+  "title": "Abdul Wahab Khan, Mobile Developer",
+  "slug": "listed-abdul-wahab-khan",
+  "type": "external",
+  "category": "developer",
+  "description": "Mobile Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://wahab-khan.github.io/Abdul-Wahab-Khan",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

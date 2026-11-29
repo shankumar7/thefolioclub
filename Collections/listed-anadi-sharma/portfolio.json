@@ -1,0 +1,17 @@
+{
+  "name": "Anadi Sharma",
+  "title": "Anadi Sharma, Software Engineer | Cse'25 Iit Jodhpur",
+  "slug": "listed-anadi-sharma",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Cse'25 Iit Jodhpur. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://asharma.tech/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

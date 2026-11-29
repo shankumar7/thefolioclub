@@ -1,0 +1,17 @@
+{
+  "name": "Aditya Kumar Srivastava",
+  "title": "Aditya Kumar Srivastava, Full Stack Developer (Mern & Java Springboot Developer)",
+  "slug": "listed-aditya-kumar-srivastava",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer (Mern & Java Springboot Developer). A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://adityasri.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

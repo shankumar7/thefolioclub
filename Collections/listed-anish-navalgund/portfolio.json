@@ -1,0 +1,17 @@
+{
+  "name": "Anish Navalgund",
+  "title": "Anish Navalgund, AI, Robotics and Automation",
+  "slug": "listed-anish-navalgund",
+  "type": "external",
+  "category": "developer",
+  "description": "AI, Robotics and Automation. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://anishknavalgund.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

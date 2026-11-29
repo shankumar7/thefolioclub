@@ -1,0 +1,17 @@
+{
+  "name": "Avinash",
+  "title": "Avinash, Web Dev And Ai Eng.",
+  "slug": "listed-avinash",
+  "type": "external",
+  "category": "developer",
+  "description": "Web Dev And Ai Eng.. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://avinash-portfolio-v3.web.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

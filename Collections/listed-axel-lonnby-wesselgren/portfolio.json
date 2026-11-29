@@ -1,0 +1,17 @@
+{
+  "name": "Axel Lönnby Wesselgren",
+  "title": "Axel Lönnby Wesselgren, Full Stack Developer",
+  "slug": "listed-axel-lonnby-wesselgren",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://axelwesselgren.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

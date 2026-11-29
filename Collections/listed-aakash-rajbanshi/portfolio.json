@@ -1,0 +1,17 @@
+{
+  "name": "Aakash Rajbanshi",
+  "title": "Aakash Rajbanshi, Flutter Developer",
+  "slug": "listed-aakash-rajbanshi",
+  "type": "external",
+  "category": "developer",
+  "description": "Flutter Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aakashrajbanshi.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

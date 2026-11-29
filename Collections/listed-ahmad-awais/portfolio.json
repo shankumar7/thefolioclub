@@ -1,0 +1,17 @@
+{
+  "name": "Ahmad Awais",
+  "title": "Ahmad Awais's portfolio",
+  "slug": "listed-ahmad-awais",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ahmadawais.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

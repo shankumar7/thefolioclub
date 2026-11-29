@@ -1,0 +1,17 @@
+{
+  "name": "Abhishek Kandel",
+  "title": "Abhishek Kandel's portfolio",
+  "slug": "listed-abhishek-kandel",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abhishekkandel.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

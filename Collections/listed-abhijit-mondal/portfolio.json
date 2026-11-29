@@ -1,0 +1,17 @@
+{
+  "name": "Abhijit Mondal",
+  "title": "Abhijit Mondal, Full Stack Web Developer | React, Next.js, Python",
+  "slug": "listed-abhijit-mondal",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Web Developer | React, Next.js, Python. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abhijitmondal.info/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

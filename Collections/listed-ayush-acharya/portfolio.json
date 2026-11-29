@@ -1,0 +1,17 @@
+{
+  "name": "Ayush Acharya",
+  "title": "Ayush Acharya, Passionate - Full Stack Software Developer",
+  "slug": "listed-ayush-acharya",
+  "type": "external",
+  "category": "developer",
+  "description": "Passionate - Full Stack Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ayushacharya.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

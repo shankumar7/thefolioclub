@@ -1,0 +1,17 @@
+{
+  "name": "Aaryanna Simonelli",
+  "title": "Aaryanna Simonelli's portfolio",
+  "slug": "listed-aaryanna-simonelli",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ashleighsimonelli.co.uk/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

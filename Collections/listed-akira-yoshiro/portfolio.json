@@ -1,0 +1,17 @@
+{
+  "name": "Akira Yoshiro",
+  "title": "Akira Yoshiro, Full Stack Developer Web | Blockchain",
+  "slug": "listed-akira-yoshiro",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer Web | Blockchain. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://gungho0619.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

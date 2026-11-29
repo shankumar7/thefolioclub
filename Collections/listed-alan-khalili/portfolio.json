@@ -1,0 +1,17 @@
+{
+  "name": "Alan Khalili",
+  "title": "Alan Khalili's portfolio",
+  "slug": "listed-alan-khalili",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.alan-khalili.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

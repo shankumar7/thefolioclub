@@ -1,0 +1,17 @@
+{
+  "name": "Arthur Rasera",
+  "title": "Arthur Rasera, Software Engineer",
+  "slug": "listed-arthur-rasera",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://raseraa0.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

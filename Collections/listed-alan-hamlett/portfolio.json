@@ -1,0 +1,17 @@
+{
+  "name": "Alan Hamlett",
+  "title": "Alan Hamlett, Founder & Ceo @Wakatime",
+  "slug": "listed-alan-hamlett",
+  "type": "external",
+  "category": "developer",
+  "description": "Founder & Ceo @Wakatime. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ahamlett.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

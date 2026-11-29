@@ -1,0 +1,17 @@
+{
+  "name": "Ayush Kumar",
+  "title": "Ayush Kumar's portfolio",
+  "slug": "listed-ayush-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ayushj.is-a.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

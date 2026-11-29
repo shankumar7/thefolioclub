@@ -1,0 +1,17 @@
+{
+  "name": "Alexandre Fernandes",
+  "title": "Alexandre Fernandes, Software Engineer | AI/ML & Full Stack",
+  "slug": "listed-alexandre-fernandes",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | AI/ML & Full Stack. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://alexandrefernandes.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

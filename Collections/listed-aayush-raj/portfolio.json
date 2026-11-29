@@ -1,0 +1,17 @@
+{
+  "name": "Aayush Raj",
+  "title": "Aayush Raj, Full Stack Developer | Problem Solver | AI & ML | React & No",
+  "slug": "listed-aayush-raj",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Problem Solver | AI & ML | React & No. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ayushcmd.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

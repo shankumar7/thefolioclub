@@ -1,0 +1,17 @@
+{
+  "name": "Anton Manaev",
+  "title": "Anton Manaev, AI | Full Stack Developer | Designer",
+  "slug": "listed-anton-manaev",
+  "type": "external",
+  "category": "developer",
+  "description": "AI | Full Stack Developer | Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://antonmanaev.name/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

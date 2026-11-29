@@ -1,0 +1,17 @@
+{
+  "name": "Akshat Kotpalliwar Alias Integeralex",
+  "title": "Akshat Kotpalliwar Alias Integeralex's portfolio",
+  "slug": "listed-akshat-kotpalliwar-alias-integeralex",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Old School Portfolio. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://realtalkportfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

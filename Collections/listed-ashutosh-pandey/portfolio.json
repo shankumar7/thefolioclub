@@ -1,0 +1,17 @@
+{
+  "name": "Ashutosh Pandey",
+  "title": "Ashutosh Pandey, Backend Developer | Llm And Agentic Ai Engineer | Langchain ",
+  "slug": "listed-ashutosh-pandey",
+  "type": "external",
+  "category": "developer",
+  "description": "Backend Developer | Llm And Agentic Ai Engineer | Langchain . A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://about.ashutoshcodes.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

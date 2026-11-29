@@ -1,0 +1,17 @@
+{
+  "name": "Alejandro Gomez",
+  "title": "Alejandro Gomez's portfolio",
+  "slug": "listed-alejandro-gomez",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://alejandro-gomez.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

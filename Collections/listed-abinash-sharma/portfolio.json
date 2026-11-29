@@ -1,0 +1,17 @@
+{
+  "name": "Abinash Sharma",
+  "title": "Abinash Sharma, Software Developer | MCA | Cloud | AI",
+  "slug": "listed-abinash-sharma",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | MCA | Cloud | AI. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abinash-sharma.pages.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

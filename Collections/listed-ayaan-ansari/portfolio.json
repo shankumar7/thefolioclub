@@ -1,0 +1,17 @@
+{
+  "name": "Ayaan Ansari",
+  "title": "Ayaan Ansari's portfolio",
+  "slug": "listed-ayaan-ansari",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://me.aiyu.co.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

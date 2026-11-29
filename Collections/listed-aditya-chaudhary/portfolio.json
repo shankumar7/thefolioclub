@@ -1,0 +1,17 @@
+{
+  "name": "Aditya Chaudhary",
+  "title": "Aditya Chaudhary's portfolio",
+  "slug": "listed-aditya-chaudhary",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aditya-portfolio-dusky.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

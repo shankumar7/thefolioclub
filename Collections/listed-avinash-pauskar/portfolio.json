@@ -1,0 +1,17 @@
+{
+  "name": "Avinash Pauskar",
+  "title": "Avinash Pauskar's portfolio",
+  "slug": "listed-avinash-pauskar",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://avinashhhportfolio.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ayush Pradhan",
+  "title": "Ayush Pradhan, Full Stack Developer | Computer Vision Engineer | Well-verse",
+  "slug": "listed-ayush-pradhan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Computer Vision Engineer | Well-verse. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ayushpradhan29.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

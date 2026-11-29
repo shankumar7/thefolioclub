@@ -1,0 +1,17 @@
+{
+  "name": "Ankit Jha",
+  "title": "Ankit Jha, MERN stack developer",
+  "slug": "listed-ankit-jha",
+  "type": "external",
+  "category": "developer",
+  "description": "MERN stack developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ankitjha.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

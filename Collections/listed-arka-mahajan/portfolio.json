@@ -1,0 +1,17 @@
+{
+  "name": "Arka Mahajan",
+  "title": "Arka Mahajan, Robotics Engineer | IOT Enthusiast",
+  "slug": "listed-arka-mahajan",
+  "type": "external",
+  "category": "developer",
+  "description": "Robotics Engineer | IOT Enthusiast. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://arkamahajan.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

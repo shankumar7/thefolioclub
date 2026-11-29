@@ -1,0 +1,17 @@
+{
+  "name": "Auroob Ahmad",
+  "title": "Auroob Ahmad's portfolio",
+  "slug": "listed-auroob-ahmad",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://auroob.github.io/dev-port",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

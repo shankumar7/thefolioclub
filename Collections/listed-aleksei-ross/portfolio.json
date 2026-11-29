@@ -1,0 +1,17 @@
+{
+  "name": "Aleksei Ross",
+  "title": "Aleksei Ross, Tech Lead & Sr. Software Engineer",
+  "slug": "listed-aleksei-ross",
+  "type": "external",
+  "category": "developer",
+  "description": "Tech Lead & Sr. Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ross.aleksei.digital/98?ref=emmabostian",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

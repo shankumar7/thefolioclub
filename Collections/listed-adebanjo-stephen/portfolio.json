@@ -1,0 +1,17 @@
+{
+  "name": "Adebanjo Stephen",
+  "title": "Adebanjo Stephen, Sofware Engineer",
+  "slug": "listed-adebanjo-stephen",
+  "type": "external",
+  "category": "developer",
+  "description": "Sofware Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://myportfoliome.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Aryan Maurya",
+  "title": "Aryan Maurya, Full Stack Web + App + Game Developer",
+  "slug": "listed-aryan-maurya",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Web + App + Game Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://amsrportfolio.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

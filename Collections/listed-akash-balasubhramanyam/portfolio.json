@@ -1,0 +1,17 @@
+{
+  "name": "Akash Balasubhramanyam",
+  "title": "Akash Balasubhramanyam, C Developer",
+  "slug": "listed-akash-balasubhramanyam",
+  "type": "external",
+  "category": "developer",
+  "description": "C Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://akashblsbrmnm.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ashar Kamran",
+  "title": "Ashar Kamran, Full Stack & Cms Developer | Content Creator",
+  "slug": "listed-ashar-kamran",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack & Cms Developer | Content Creator. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://asharkamran.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

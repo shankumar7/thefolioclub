@@ -1,0 +1,17 @@
+{
+  "name": "Angkon Kar",
+  "title": "Angkon Kar, ‍Frontend Engineer | 👨🏽‍💻 Computer Engineering Student",
+  "slug": "listed-angkon-kar",
+  "type": "external",
+  "category": "developer",
+  "description": "‍Frontend Engineer | 👨🏽‍💻 Computer Engineering Student. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://angkonkar.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Adityakumar Sinha",
+  "title": "Adityakumar Sinha's portfolio",
+  "slug": "listed-adityakumar-sinha",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aditya113141.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Aman Kumar",
+  "title": "Aman Kumar, Product | Ai Engineer",
+  "slug": "listed-aman-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "Product | Ai Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://amankumar.ai/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

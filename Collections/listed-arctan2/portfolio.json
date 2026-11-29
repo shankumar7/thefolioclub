@@ -1,0 +1,17 @@
+{
+  "name": "Arctan2",
+  "title": "Arctan2, Full Stack | Frontend Heavy | Software Generalist",
+  "slug": "listed-arctan2",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack | Frontend Heavy | Software Generalist. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://arctan2.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

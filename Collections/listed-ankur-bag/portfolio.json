@@ -1,0 +1,17 @@
+{
+  "name": "Ankur Bag",
+  "title": "Ankur Bag, Full Stack Dev with GenAI",
+  "slug": "listed-ankur-bag",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Dev with GenAI. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.ankurbag.tech/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

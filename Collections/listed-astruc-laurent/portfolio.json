@@ -1,0 +1,17 @@
+{
+  "name": "Astruc Laurent",
+  "title": "Astruc Laurent, Freelance [FR",
+  "slug": "listed-astruc-laurent",
+  "type": "external",
+  "category": "developer",
+  "description": "Freelance [FR. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://lastbrain.fr/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ayush Patel",
+  "title": "Ayush Patel, Developer | Software Development Engineer II",
+  "slug": "listed-ayush-patel",
+  "type": "external",
+  "category": "developer",
+  "description": "Developer | Software Development Engineer II. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ayushpatel996.github.io/portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

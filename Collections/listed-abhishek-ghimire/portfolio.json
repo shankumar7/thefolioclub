@@ -1,0 +1,17 @@
+{
+  "name": "Abhishek Ghimire",
+  "title": "Abhishek Ghimire, Software Engineer",
+  "slug": "listed-abhishek-ghimire",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.abhishekg.com.np/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

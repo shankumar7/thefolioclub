@@ -1,0 +1,17 @@
+{
+  "name": "Adrian Hansen",
+  "title": "Adrian Hansen, Software Developer",
+  "slug": "listed-adrian-hansen",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://adrian-hansen-dev.github.io/portfolio/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

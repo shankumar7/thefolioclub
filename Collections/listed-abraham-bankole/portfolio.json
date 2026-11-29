@@ -1,0 +1,17 @@
+{
+  "name": "Abraham Bankole",
+  "title": "Abraham Bankole's portfolio",
+  "slug": "listed-abraham-bankole",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abrahambankole.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

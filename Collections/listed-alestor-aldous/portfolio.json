@@ -1,0 +1,17 @@
+{
+  "name": "Alestor Aldous",
+  "title": "Alestor Aldous's portfolio",
+  "slug": "listed-alestor-aldous",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://alestor123.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

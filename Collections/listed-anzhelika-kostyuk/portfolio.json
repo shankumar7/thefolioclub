@@ -1,0 +1,17 @@
+{
+  "name": "Anzhelika Kostyuk",
+  "title": "Anzhelika Kostyuk, Software Developer",
+  "slug": "listed-anzhelika-kostyuk",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://a-coderr.github.io/portfolio-website",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

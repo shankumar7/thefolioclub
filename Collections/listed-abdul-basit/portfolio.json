@@ -1,0 +1,17 @@
+{
+  "name": "Abdul Basit",
+  "title": "Abdul Basit, Full Stack Web Developer | MERN Stack | AI Automation (n8n)",
+  "slug": "listed-abdul-basit",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Web Developer | MERN Stack | AI Automation (n8n). A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abdulbasit-005.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

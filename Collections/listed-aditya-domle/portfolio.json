@@ -1,0 +1,17 @@
+{
+  "name": "Aditya Domle",
+  "title": "Aditya Domle, Software Developer | Freelancer",
+  "slug": "listed-aditya-domle",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://adittya.site/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

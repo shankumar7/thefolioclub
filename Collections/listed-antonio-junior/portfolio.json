@@ -1,0 +1,17 @@
+{
+  "name": "Antônio Junior",
+  "title": "Antônio Junior's portfolio",
+  "slug": "listed-antonio-junior",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-antonio-ten.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

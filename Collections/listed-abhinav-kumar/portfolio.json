@@ -1,0 +1,17 @@
+{
+  "name": "Abhinav Kumar",
+  "title": "Abhinav Kumar's portfolio",
+  "slug": "listed-abhinav-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://my-portfolio-flax-kappa.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

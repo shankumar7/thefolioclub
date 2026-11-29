@@ -1,0 +1,17 @@
+{
+  "name": "Ali Saleem",
+  "title": "Ali Saleem, Web Developer & Web Programmer",
+  "slug": "listed-ali-saleem",
+  "type": "external",
+  "category": "developer",
+  "description": "Web Developer & Web Programmer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://alisaleem252.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

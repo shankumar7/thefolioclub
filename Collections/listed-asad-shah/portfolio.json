@@ -1,0 +1,17 @@
+{
+  "name": "Asad Shah",
+  "title": "Asad Shah's portfolio",
+  "slug": "listed-asad-shah",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://iamasadshah-ibnerafi.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

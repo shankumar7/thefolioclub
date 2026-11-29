@@ -1,0 +1,17 @@
+{
+  "name": "Aaweł Szostak",
+  "title": "Aaweł Szostak, Full Stack Dev | Freelancer | AI & ML Student",
+  "slug": "listed-aawe-szostak",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Dev | Freelancer | AI & ML Student. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://pawelszostak.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

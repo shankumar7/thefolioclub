@@ -1,0 +1,17 @@
+{
+  "name": "Ameer Muavia Shah",
+  "title": "Ameer Muavia Shah, Frappe | Erpnext | Python",
+  "slug": "listed-ameer-muavia-shah",
+  "type": "external",
+  "category": "developer",
+  "description": "Frappe | Erpnext | Python. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://maveeshah.github.io/projects.html",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Aloys Dillar",
+  "title": "Aloys Dillar's portfolio",
+  "slug": "listed-aloys-dillar",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://trolologuy.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

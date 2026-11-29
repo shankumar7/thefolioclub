@@ -1,0 +1,17 @@
+{
+  "name": "Antonio Ferreiro",
+  "title": "Antonio Ferreiro's portfolio",
+  "slug": "listed-antonio-ferreiro",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://toniferr.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

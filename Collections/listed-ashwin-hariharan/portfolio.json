@@ -1,0 +1,17 @@
+{
+  "name": "Ashwin Hariharan",
+  "title": "Ashwin Hariharan, Full Stack Developer",
+  "slug": "listed-ashwin-hariharan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ashwinhariharan.com/software-engineering",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Arsh Mishra",
+  "title": "Arsh Mishra, Full Stack Engineer | Systems Builder | Event-Driven System ",
+  "slug": "listed-arsh-mishra",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Engineer | Systems Builder | Event-Driven System . A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://windows-xp-portfolio-tau.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

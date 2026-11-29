@@ -1,0 +1,17 @@
+{
+  "name": "André De Faria",
+  "title": "André De Faria's portfolio",
+  "slug": "listed-andre-de-faria",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://andredfaria.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

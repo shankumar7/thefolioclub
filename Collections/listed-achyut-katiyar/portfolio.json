@@ -1,0 +1,17 @@
+{
+  "name": "Achyut Katiyar",
+  "title": "Achyut Katiyar, Full Stack Developer| UI/UX Desginer",
+  "slug": "listed-achyut-katiyar",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer| UI/UX Desginer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.achyutkatiyar.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

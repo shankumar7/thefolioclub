@@ -1,0 +1,17 @@
+{
+  "name": "Aakhand Tajmirul",
+  "title": "Aakhand Tajmirul, Frontend Engineer",
+  "slug": "listed-aakhand-tajmirul",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.tajmirul.site/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

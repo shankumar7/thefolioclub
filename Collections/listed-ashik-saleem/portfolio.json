@@ -1,0 +1,17 @@
+{
+  "name": "Ashik Saleem",
+  "title": "Ashik Saleem, Full Stack Developer | Data + DevOps",
+  "slug": "listed-ashik-saleem",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Data + DevOps. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ashik.ie/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Arshad Mq",
+  "title": "Arshad Mq, Sr. Full Stack Developer And Freelancer",
+  "slug": "listed-arshad-mq",
+  "type": "external",
+  "category": "developer",
+  "description": "Sr. Full Stack Developer And Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://arshadmq.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Andrew Woods",
+  "title": "Andrew Woods's portfolio",
+  "slug": "listed-andrew-woods",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://andrewwoods.net/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

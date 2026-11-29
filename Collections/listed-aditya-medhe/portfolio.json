@@ -1,0 +1,17 @@
+{
+  "name": "Aditya Medhe",
+  "title": "Aditya Medhe's portfolio",
+  "slug": "listed-aditya-medhe",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aditya.medhe.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

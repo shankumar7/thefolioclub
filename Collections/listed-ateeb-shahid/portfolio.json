@@ -1,0 +1,17 @@
+{
+  "name": "Ateeb Shahid",
+  "title": "Ateeb Shahid, Rpa Developer | Ai Automation",
+  "slug": "listed-ateeb-shahid",
+  "type": "external",
+  "category": "developer",
+  "description": "Rpa Developer | Ai Automation. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://teebs339.github.io/portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ashlok Chaudhary",
+  "title": "Ashlok Chaudhary, Full Stack Developer || DevOps",
+  "slug": "listed-ashlok-chaudhary",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer || DevOps. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ashlok.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Adina Hawaldar",
+  "title": "Adina Hawaldar, Web Designer & Developer",
+  "slug": "listed-adina-hawaldar",
+  "type": "external",
+  "category": "developer",
+  "description": "Web Designer & Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.adinaa.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

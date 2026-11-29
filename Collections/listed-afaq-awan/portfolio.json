@@ -1,0 +1,17 @@
+{
+  "name": "Afaq Awan",
+  "title": "Afaq Awan, Mobile App Developer",
+  "slug": "listed-afaq-awan",
+  "type": "external",
+  "category": "developer",
+  "description": "Mobile App Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://afaq35202.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

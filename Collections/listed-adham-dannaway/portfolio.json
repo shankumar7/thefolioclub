@@ -1,0 +1,17 @@
+{
+  "name": "Adham Dannaway",
+  "title": "Adham Dannaway, Ux/Ui Designer & Frontend Developer",
+  "slug": "listed-adham-dannaway",
+  "type": "external",
+  "category": "developer",
+  "description": "Ux/Ui Designer & Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.adhamdannaway.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

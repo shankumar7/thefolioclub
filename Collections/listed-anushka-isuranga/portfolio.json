@@ -1,0 +1,17 @@
+{
+  "name": "Anushka Isuranga",
+  "title": "Anushka Isuranga, Full Stack Developer",
+  "slug": "listed-anushka-isuranga",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://anushkaisuranga.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

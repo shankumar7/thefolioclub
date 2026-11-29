@@ -1,0 +1,17 @@
+{
+  "name": "Aries Chang",
+  "title": "Aries Chang, Software Engineer",
+  "slug": "listed-aries-chang",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ariesjchang.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

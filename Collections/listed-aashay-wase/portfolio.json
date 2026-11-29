@@ -1,0 +1,17 @@
+{
+  "name": "Aashay Wase",
+  "title": "Aashay Wase, Salesforce Developer",
+  "slug": "listed-aashay-wase",
+  "type": "external",
+  "category": "developer",
+  "description": "Salesforce Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aashay-dev-ed.develop.my.site.com/AashayWase/s",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

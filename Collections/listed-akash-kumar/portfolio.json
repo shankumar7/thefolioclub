@@ -1,0 +1,17 @@
+{
+  "name": "Akash Kumar",
+  "title": "Akash Kumar, Quant Developer | Full Stack",
+  "slug": "listed-akash-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "Quant Developer | Full Stack. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-site-git-main-akash-kumar5s-projects.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

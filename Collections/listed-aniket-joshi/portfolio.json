@@ -1,0 +1,17 @@
+{
+  "name": "Aniket Joshi",
+  "title": "Aniket Joshi, Software Architect",
+  "slug": "listed-aniket-joshi",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Architect. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aniketj.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Abdul Rehman Waseem",
+  "title": "Abdul Rehman Waseem, Full Stack Developer | 3D Web Specialist",
+  "slug": "listed-abdul-rehman-waseem",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | 3D Web Specialist. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abdulrehmanwaseem.me/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

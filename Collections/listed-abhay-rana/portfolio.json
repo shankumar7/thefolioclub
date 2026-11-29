@@ -1,0 +1,17 @@
+{
+  "name": "Abhay Rana",
+  "title": "Abhay Rana, Full Stack Developer",
+  "slug": "listed-abhay-rana",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abhayrana.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

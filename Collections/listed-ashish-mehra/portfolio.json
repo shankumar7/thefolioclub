@@ -1,0 +1,17 @@
+{
+  "name": "Ashish Mehra",
+  "title": "Ashish Mehra's portfolio",
+  "slug": "listed-ashish-mehra",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ashishmehra.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

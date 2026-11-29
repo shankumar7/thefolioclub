@@ -1,0 +1,17 @@
+{
+  "name": "Aradhya Pavan",
+  "title": "Aradhya Pavan, Full Stack Web Dev & Aspiring Ai / Ml Engineer",
+  "slug": "listed-aradhya-pavan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Web Dev & Aspiring Ai / Ml Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aradhyapavan.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

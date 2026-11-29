@@ -1,0 +1,17 @@
+{
+  "name": "Aditya",
+  "title": "Aditya, Full Stack Developer | MERN Stack Developer",
+  "slug": "listed-aditya",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | MERN Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aditya-a-portfolio.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

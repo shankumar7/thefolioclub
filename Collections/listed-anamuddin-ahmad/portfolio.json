@@ -1,0 +1,17 @@
+{
+  "name": "Anamuddin Ahmad",
+  "title": "Anamuddin Ahmad, Software Engineer & Freelancer",
+  "slug": "listed-anamuddin-ahmad",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer & Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://github.com/AnamuddinAhmad/Portfolio_1",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

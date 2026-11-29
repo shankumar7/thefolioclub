@@ -1,0 +1,17 @@
+{
+  "name": "Ahmet Eren Odacı",
+  "title": "Ahmet Eren Odacı's portfolio",
+  "slug": "listed-ahmet-eren-odac",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://ahmete.ren/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

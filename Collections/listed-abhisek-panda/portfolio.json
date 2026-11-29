@@ -1,0 +1,17 @@
+{
+  "name": "Abhisek Panda",
+  "title": "Abhisek Panda, Front-End Developer | MERN Stack Developer | Freelancer",
+  "slug": "listed-abhisek-panda",
+  "type": "external",
+  "category": "developer",
+  "description": "Front-End Developer | MERN Stack Developer | Freelancer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abhisekpanda072.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

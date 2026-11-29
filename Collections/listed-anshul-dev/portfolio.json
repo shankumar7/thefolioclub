@@ -1,0 +1,17 @@
+{
+  "name": "Anshul Dev",
+  "title": "Anshul Dev, Software Developer | Web Solutions",
+  "slug": "listed-anshul-dev",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer | Web Solutions. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://github.com/AnshulGora/portfolio_template_v1",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

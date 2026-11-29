@@ -1,0 +1,17 @@
+{
+  "name": "Aditya Punmiya",
+  "title": "Aditya Punmiya, Software Engineer",
+  "slug": "listed-aditya-punmiya",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://adityapunmiya.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

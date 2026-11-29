@@ -1,0 +1,17 @@
+{
+  "name": "Adam Williams",
+  "title": "Adam Williams's portfolio",
+  "slug": "listed-adam-williams",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://adjwilli.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

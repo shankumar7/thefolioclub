@@ -1,0 +1,17 @@
+{
+  "name": "Artur Bień",
+  "title": "Artur Bień, Ui & Frontend Developer",
+  "slug": "listed-artur-bien",
+  "type": "external",
+  "category": "developer",
+  "description": "Ui & Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://expensive.toys/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

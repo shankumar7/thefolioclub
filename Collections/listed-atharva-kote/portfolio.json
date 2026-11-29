@@ -1,0 +1,17 @@
+{
+  "name": "Atharva Kote",
+  "title": "Atharva Kote, Full Stack Developer | DevOps",
+  "slug": "listed-atharva-kote",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | DevOps. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://atharvakote.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

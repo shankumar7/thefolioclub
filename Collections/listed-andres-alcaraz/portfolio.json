@@ -1,0 +1,17 @@
+{
+  "name": "Andres Alcaraz",
+  "title": "Andres Alcaraz's portfolio",
+  "slug": "listed-andres-alcaraz",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://andres-alcaraz.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

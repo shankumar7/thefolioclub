@@ -1,0 +1,17 @@
+{
+  "name": "Anup Pradhan",
+  "title": "Anup Pradhan, Full Stack Developer | Terminal Portfolio",
+  "slug": "listed-anup-pradhan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Terminal Portfolio. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.anuppradhan.in/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

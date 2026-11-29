@@ -1,0 +1,17 @@
+{
+  "name": "Aabraham James",
+  "title": "Aabraham James's portfolio",
+  "slug": "listed-aabraham-james",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://seera.framer.website/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Abdelaziz El Arassi",
+  "title": "Abdelaziz El Arassi's portfolio",
+  "slug": "listed-abdelaziz-el-arassi",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aelarassi.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Agney Menon",
+  "title": "Agney Menon's portfolio",
+  "slug": "listed-agney-menon",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://agney.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

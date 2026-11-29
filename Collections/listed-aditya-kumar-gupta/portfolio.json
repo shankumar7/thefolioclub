@@ -1,0 +1,17 @@
+{
+  "name": "Aditya Kumar Gupta",
+  "title": "Aditya Kumar Gupta, Doctor & Developer",
+  "slug": "listed-aditya-kumar-gupta",
+  "type": "external",
+  "category": "developer",
+  "description": "Doctor & Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aditya30051993.github.io/my-portfolio",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

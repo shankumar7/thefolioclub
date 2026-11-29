@@ -1,0 +1,17 @@
+{
+  "name": "Aman Rawat",
+  "title": "Aman Rawat, AI-Native Software Engineer | Frontend Developer",
+  "slug": "listed-aman-rawat",
+  "type": "external",
+  "category": "developer",
+  "description": "AI-Native Software Engineer | Frontend Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://amanrwt.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

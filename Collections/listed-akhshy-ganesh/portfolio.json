@@ -1,0 +1,17 @@
+{
+  "name": "Akhshy Ganesh",
+  "title": "Akhshy Ganesh, Full Stack Developer | Solution Architect",
+  "slug": "listed-akhshy-ganesh",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Solution Architect. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://akhshyganesh.github.io/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

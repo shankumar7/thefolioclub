@@ -1,0 +1,17 @@
+{
+  "name": "Aleksandar Pajić",
+  "title": "Aleksandar Pajić, Software Developer & Designer",
+  "slug": "listed-aleksandar-pajic",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Developer & Designer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.aleksandarpajic.co/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

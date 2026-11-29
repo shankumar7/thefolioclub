@@ -1,0 +1,17 @@
+{
+  "name": "Abdullah Warraich",
+  "title": "Abdullah Warraich's portfolio",
+  "slug": "listed-abdullah-warraich",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://abdullah-warraich-ch.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

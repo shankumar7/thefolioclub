@@ -1,0 +1,17 @@
+{
+  "name": "Ahmed Abdelhafiez",
+  "title": "Ahmed Abdelhafiez, Front-End Web Developer",
+  "slug": "listed-ahmed-abdelhafiez",
+  "type": "external",
+  "category": "developer",
+  "description": "Front-End Web Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://nevo.is-a.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

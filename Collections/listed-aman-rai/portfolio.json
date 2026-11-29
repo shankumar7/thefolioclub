@@ -1,0 +1,17 @@
+{
+  "name": "Aman Rai",
+  "title": "Aman Rai, Frontend Developer | Vue.js, GSAP Animations, Bilingual Engl",
+  "slug": "listed-aman-rai",
+  "type": "external",
+  "category": "developer",
+  "description": "Frontend Developer | Vue.js, GSAP Animations, Bilingual Engl. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://obliviousaman.netlify.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

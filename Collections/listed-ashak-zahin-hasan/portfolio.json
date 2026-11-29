@@ -1,0 +1,17 @@
+{
+  "name": "Ashak Zahin Hasan",
+  "title": "Ashak Zahin Hasan's portfolio",
+  "slug": "listed-ashak-zahin-hasan",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aboutzahin.pages.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Anandhu Sajan",
+  "title": "Anandhu Sajan, Full Stack Developer | Cybersecurity & Network Forensics Spe",
+  "slug": "listed-anandhu-sajan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Cybersecurity & Network Forensics Spe. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://anandhusajan.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

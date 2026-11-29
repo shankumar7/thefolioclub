@@ -1,0 +1,17 @@
+{
+  "name": "Abdullah James",
+  "title": "Abdullah James, Ai | Full Stack Developer",
+  "slug": "listed-abdullah-james",
+  "type": "external",
+  "category": "developer",
+  "description": "Ai | Full Stack Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-website-abdullah-jamess.vercel.app/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

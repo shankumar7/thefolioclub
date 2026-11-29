@@ -1,0 +1,17 @@
+{
+  "name": "Adarsh Kumar",
+  "title": "Adarsh Kumar, Full Stack Developer | Software Developer",
+  "slug": "listed-adarsh-kumar",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Software Developer. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://portfolio-e7gt.onrender.com/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

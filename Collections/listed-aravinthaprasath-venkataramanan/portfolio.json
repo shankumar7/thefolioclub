@@ -1,0 +1,17 @@
+{
+  "name": "Aravinthaprasath Venkataramanan",
+  "title": "Aravinthaprasath Venkataramanan, Software Engineer | Aspiring Data Scientist",
+  "slug": "listed-aravinthaprasath-venkataramanan",
+  "type": "external",
+  "category": "developer",
+  "description": "Software Engineer | Aspiring Data Scientist. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://aravinthvr.github.io/portfolio/?utm_source=github&utm_medium=developer-portfolios&utm_campaign=personal_branding&utm_content=v1_27_07_25",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}

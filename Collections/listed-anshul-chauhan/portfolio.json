@@ -1,0 +1,17 @@
+{
+  "name": "Anshul Chauhan",
+  "title": "Anshul Chauhan, Full Stack Developer | Ios-Style Portfolio",
+  "slug": "listed-anshul-chauhan",
+  "type": "external",
+  "category": "developer",
+  "description": "Full Stack Developer | Ios-Style Portfolio. A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://anshulchauhan.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
