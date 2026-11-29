@@ -21,7 +21,7 @@ recorded in `.taste-skill/history.json`. The home page follows its plan: kind
 Scale (`site/tailwind.config.ts → fontSize`): `display` clamp 44→88px / 0.96,
 `h1` clamp 36→56px / 1.02, `h2` 28px / 1.12, `title` 17px / 1.35,
 `body` 16px / 1.6, `small` 14px / 1.5, `micro` 12px / 1.4.
-Tracking: display −0.04em, h1 −0.03em, h2 −0.02em. Body measure ≤ 68ch.
+Tracking: display −0.04em, h1 −0.03em, h2 −0.02em. Body measure ≤ 56ch (about 78 characters in Familjen, whose `ch` is wide).
 No italics for emphasis, and no eyebrow labels above headings. A heading's
 quiet second sentence is set in `ink-soft`.
 

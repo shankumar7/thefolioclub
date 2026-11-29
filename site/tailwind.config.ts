@@ -46,7 +46,7 @@ const config: Config = {
       },
       maxWidth: {
         content: "1200px",
-        prose: "68ch",
+        prose: "56ch",
       },
       boxShadow: {
         lift: "0 12px 32px -16px rgb(var(--c-ink) / 0.28)",
