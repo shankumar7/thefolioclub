@@ -12,7 +12,7 @@ const links = [
 export default function Navbar() {
   return (
     <header className="sticky top-0 z-30 border-b border-line/70 bg-paper/85 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-content items-center justify-between gap-4 px-4 sm:px-8">
+      <div className="wrap mx-auto flex h-16 max-w-content items-center justify-between gap-2 px-4 sm:gap-4 sm:px-8">
         <Wordmark />
         <nav aria-label="Main" className="flex items-center gap-1">
           {links.map((link) => (
@@ -25,10 +25,10 @@ export default function Navbar() {
             </Link>
           ))}
           <ThemeToggle />
-          <a href={REPO_URL} target="_blank" rel="noopener noreferrer" className="icon-btn" aria-label="Source on GitHub">
+          <a href={REPO_URL} target="_blank" rel="noopener noreferrer" className="icon-btn max-[359px]:hidden" aria-label="Source on GitHub">
             <Icon name="github" size={18} />
           </a>
-          <Link href="/submit/" className="btn-primary btn-sm ml-2 !h-9 !text-small">
+          <Link href="/submit/" className="btn-primary btn-sm ml-1 !h-9 !px-3 !text-small sm:ml-2">
             Add yours
           </Link>
         </nav>

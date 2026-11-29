@@ -18,7 +18,8 @@ export default function HeroDeck({ portfolios }: { portfolios: Portfolio[] }) {
   // Put the newest in the middle, on top.
   const order = [3, 1, 0, 2, 4].filter((i) => i < cards.length).map((i) => cards[i]);
   return (
-    <div className="relative mx-auto aspect-[5/4] w-full max-w-[560px] [perspective:1200px]">
+    // --spread narrows the fan on small screens so the outer cards stay inside the margins.
+    <div className="relative mx-auto aspect-[5/4] w-full max-w-[560px] [--spread:0.58] sm:[--spread:0.8] lg:[--spread:1]">
       {order.map((p, i) => {
         const l = LAYOUT[i + Math.floor((5 - order.length) / 2)];
         return (
@@ -41,10 +42,13 @@ export default function HeroDeck({ portfolios }: { portfolios: Portfolio[] }) {
               <span className="block aspect-[16/10] overflow-hidden">
                 <PortfolioVisual portfolio={p} eager />
               </span>
-              <span className="flex items-center justify-between gap-2 border-t border-line px-3 py-2">
-                <span className="truncate text-micro font-medium text-ink">{p.name}</span>
-                <span className="font-mono text-micro text-ink-soft">No. {p.accession}</span>
-              </span>
+              {/* Only the top card carries a caption; the fanned cards behind it show their sites. */}
+              {i === 2 && (
+                <span className="flex items-center justify-between gap-2 border-t border-line px-3 py-2">
+                  <span className="truncate text-micro font-medium text-ink">{p.name}</span>
+                  <span className="font-mono text-micro text-ink-soft">No. {p.accession}</span>
+                </span>
+              )}
             </span>
           </Link>
         );

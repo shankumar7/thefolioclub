@@ -147,7 +147,7 @@
   }
 }
 .deck-card {
-  transform: translate(var(--x), var(--y)) rotate(var(--r));
+  transform: translate(calc(var(--x) * var(--spread, 1)), var(--y)) rotate(calc(var(--r) * var(--spread, 1)));
   animation: deal 720ms var(--ease-out) both;
   animation-delay: calc(var(--i) * 60ms + 120ms);
 }
