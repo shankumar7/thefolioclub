@@ -123,6 +123,10 @@ function main() {
       const ext = path.extname(shotFile.rel).toLowerCase();
       fs.copyFileSync(shotFile.abs, path.join(OUT.previews, `${folderName}${ext}`));
       screenshotUrl = `/previews/${folderName}${ext}`;
+    } else if (fs.existsSync(path.join(BUILD_CACHE_DIR, `${folderName}.preview.png`))) {
+      // A source portfolio without a screenshot: CI captured one from its build.
+      fs.copyFileSync(path.join(BUILD_CACHE_DIR, `${folderName}.preview.png`), path.join(OUT.previews, `${folderName}.png`));
+      screenshotUrl = `/previews/${folderName}.png`;
     }
 
     // Live copy: static/prebuilt from the folder, source from CI's build

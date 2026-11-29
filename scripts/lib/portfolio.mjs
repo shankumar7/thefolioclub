@@ -20,6 +20,8 @@ export const COLLECTIONS_DIR = path.join(REPO_ROOT, COLLECTIONS_DIRNAME);
 export const REQUIRED_FIELDS = ["name", "title", "slug", "type", "description", "github"];
 /** Required unless `type` is "external" (a link-only submission). */
 export const REQUIRED_UNLESS_EXTERNAL = ["tech", "screenshot"];
+/** Required for "static" and "prebuilt"; "source" gets a screenshot from CI when it has none. */
+export const OPTIONAL_FOR_SOURCE = ["screenshot"];
 /** Files that describe a folder rather than being part of the portfolio's code. */
 export const META_FILES = new Set(["portfolio.json", "README.md", "NEEDS_FILES.md"]);
 export const VALID_TYPES = ["static", "prebuilt", "source", "external"];

@@ -37,6 +37,7 @@ import {
   REPO_ROOT,
   REQUIRED_FIELDS,
   REQUIRED_UNLESS_EXTERNAL,
+  OPTIONAL_FOR_SOURCE,
   SCREENSHOT_EXTENSIONS,
   SLUG_PATTERN,
   VALID_CATEGORIES,
@@ -307,7 +308,13 @@ function validateFolder(folderName) {
     return;
   }
 
-  const required = m.type === "external" ? REQUIRED_FIELDS : [...REQUIRED_FIELDS, ...REQUIRED_UNLESS_EXTERNAL];
+  const required =
+    m.type === "external"
+      ? REQUIRED_FIELDS
+      : [...REQUIRED_FIELDS, ...REQUIRED_UNLESS_EXTERNAL].filter((f) => !(m.type === "source" && OPTIONAL_FOR_SOURCE.includes(f)));
+  if (m.type === "source" && !m.screenshot) {
+    s.note("No screenshot: CI takes one from the built site on deploy.");
+  }
   for (const field of required) {
     if (m[field] === undefined || m[field] === null || m[field] === "" ||
         (Array.isArray(m[field]) && m[field].length === 0)) {
