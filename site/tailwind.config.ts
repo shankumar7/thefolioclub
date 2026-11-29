@@ -30,7 +30,7 @@ const config: Config = {
         mono: ["IBM Plex Mono", "ui-monospace", "monospace"],
       },
       fontSize: {
-        display: ["clamp(2.75rem, 7vw, 5.5rem)", { lineHeight: "0.96", letterSpacing: "-0.04em" }],
+        display: ["clamp(2.75rem, 6vw, 4.5rem)", { lineHeight: "0.96", letterSpacing: "-0.04em" }],
         h1: ["clamp(2.25rem, 4.6vw, 3.5rem)", { lineHeight: "1.02", letterSpacing: "-0.03em" }],
         h2: ["1.75rem", { lineHeight: "1.12", letterSpacing: "-0.02em" }],
         title: ["1.0625rem", { lineHeight: "1.35" }],

@@ -145,6 +145,19 @@ export default function HomePage() {
               <div className="text-terminal-dim">
                 {"    "}└── portfolio.json <span className="text-[#B9C9FF]">← all a link needs</span>
               </div>
+              <div className="mt-3 border-t border-white/10 pt-3 text-terminal-dim">
+                <div>{"{"}</div>
+                <div>
+                  {"  "}&quot;name&quot;: <span className="text-terminal-text">&quot;Your Name&quot;</span>,
+                </div>
+                <div>
+                  {"  "}&quot;type&quot;: <span className="text-terminal-text">&quot;external&quot;</span>,
+                </div>
+                <div>
+                  {"  "}&quot;demo_url&quot;: <span className="text-terminal-text">&quot;https://your-site.dev&quot;</span>
+                </div>
+                <div>{"}"}</div>
+              </div>
             </div>
           </figure>
         </div>
