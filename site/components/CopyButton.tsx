@@ -30,7 +30,9 @@ export default function CopyButton({ text, label = "Copy", tone = "light" }: { t
       onClick={copy}
       className={`inline-flex h-7 items-center gap-1.5 rounded-sm px-2 text-micro font-medium transition-[background-color,color,transform] duration-hover ease-out motion-safe:active:scale-[0.95] ${toneClass}`}
     >
-      <Icon name={copied ? "check" : "copy"} size={13} />
+      <span key={copied ? "y" : "n"} className="icon-in inline-flex">
+        <Icon name={copied ? "check" : "copy"} size={13} />
+      </span>
       <span aria-live="polite">{copied ? "Copied" : label}</span>
     </button>
   );

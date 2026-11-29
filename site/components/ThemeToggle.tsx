@@ -32,7 +32,9 @@ export default function ThemeToggle() {
       aria-label={dark ? "Use light theme" : "Use dark theme"}
       title={dark ? "Light theme" : "Dark theme"}
     >
-      <Icon name={dark ? "sun" : "moon"} size={18} />
+      <span key={dark ? "sun" : "moon"} className={dark === null ? "inline-flex" : "icon-in inline-flex"}>
+        <Icon name={dark ? "sun" : "moon"} size={18} />
+      </span>
     </button>
   );
 }
