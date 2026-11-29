@@ -1,0 +1,17 @@
+{
+  "name": "Qui Nguyen",
+  "title": "Qui Nguyen's portfolio",
+  "slug": "listed-qui-nguyen",
+  "type": "external",
+  "category": "developer",
+  "description": "A personal portfolio listed in the developer-portfolios collection.",
+  "tags": [
+    "listed"
+  ],
+  "github": "https://github.com/shankumar7",
+  "demo_url": "https://www.lexnguyen.dev/",
+  "listed": {
+    "from": "developer-portfolios",
+    "source": "https://github.com/emmabostian/developer-portfolios"
+  }
+}
