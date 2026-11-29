@@ -1,69 +1,82 @@
 # Design system: The Folio Club site
 
-**Direction: the card catalogue.** A reading room for portfolios: warm paper,
-dense ink, a serif that sounds like a printed index, and one vermilion accent
-borrowed from a library date stamp. The interface stays quiet so the
-portfolios, which are loud and varied, lead. Mode: *Experience* for the
-gallery and detail pages, *Operate* for submit and filters.
+**Direction: the card catalogue, in white card stock and biro.** Every
+portfolio is filed like an index card: a number, a rule, a name written on the
+line. The interface stays quiet so the portfolios, which are loud and varied,
+lead. Mode: *Experience* for the gallery and detail pages, *Operate* for submit
+and filters.
+
+The palette, type pairing and radius were **dealt** by the tasteskill
+(`design-taste-frontend`) for a developer tool, not picked by taste; the deal is
+recorded in `.taste-skill/history.json`. The home page follows its plan: kind
+`software`, one section per screen, one dealt moment.
 
 ## Type
 
 | Role | Face | Use |
 |---|---|---|
-| Display | **Newsreader** (variable, optical size; italic for emphasis) | h1, h2, wordmark, big numbers |
-| Text / UI | **Schibsted Grotesk** | body, controls, labels |
-| Data | **IBM Plex Mono** | accession numbers, file paths, sizes, commands. Only data, never decoration. |
+| Display and text | **Familjen Grotesk** (variable weight) | headings at 400, body 400, buttons and labels 500 |
+| Data | **IBM Plex Mono** | accession numbers, file paths, slugs, sizes, commands. Only data, never decoration. |
 
-Scale (`tailwind.config.ts → fontSize`): `display` clamp 44→88px / 0.95,
-`h1` clamp 36→56px / 1.02, `h2` 28px / 1.1, `title` 17px / 1.35,
+Scale (`site/tailwind.config.ts → fontSize`): `display` clamp 44→88px / 0.96,
+`h1` clamp 36→56px / 1.02, `h2` 28px / 1.12, `title` 17px / 1.35,
 `body` 16px / 1.6, `small` 14px / 1.5, `micro` 12px / 1.4.
-Tracking: display −0.025em, never below −0.04em. Body measure ≤ 68ch.
-No eyebrow labels above headings; the heading carries itself.
+Tracking: display −0.04em, h1 −0.03em, h2 −0.02em. Body measure ≤ 68ch.
+No italics for emphasis, and no eyebrow labels above headings. A heading's
+quiet second sentence is set in `ink-soft`.
 
-## Colour (CSS variables, `app/globals.css`)
+## Colour (CSS variables, `site/app/globals.css`)
+
+Dealt palette **white-link-blue** ("Sheet and biro").
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `paper` | #F3EFE6 | #15130F | page |
-| `card` | #FAF8F2 | #1E1B17 | raised surfaces |
-| `sunk` | #EBE6DB | #26231E | wells, chips, inputs |
-| `ink` | #1B1915 | #EFE9DE | text, primary button |
-| `ink-soft` | #615B51 | #ACA496 | secondary text (≥ 4.5:1 on paper) |
-| `ink-faint` | #8A8377 | #6E685E | rules, icons at rest. **Not for text.** |
-| `line` | #DBD3C4 | #38342D | borders |
-| `accent` | #B83A1B | #EE6F4B | links on hover, focus, the one highlight per view |
-| `accent-soft` | #F6DED2 | #46241A | selection, tint behind the highlight |
+| `paper` | #FFFFFF | #111111 | page |
+| `card` | #FFFFFF | #1E1E1E | raised surfaces (with a border) |
+| `sunk` | #F4F4F4 | #262626 | wells, chips, inputs, the folder section's ground |
+| `ink` | #111111 | #FFFFFF | text, primary button |
+| `ink-soft` | #525252 | #B0B0B0 | secondary text, ≥ 7:1 on paper and card |
+| `ink-faint` | #A3A3A3 | #606060 | rules, icons at rest. **Not for text.** |
+| `line` | #E2E2E2 | #333333 | borders |
+| `accent` | #1A4BE0 | #8AA4FF | biro blue: links on hover, focus, the index card's rule |
+| `accent-soft` | #E6ECFC | #1E2852 | selection |
 
-No blue, no violet, no gradients. One accent use per view, at most two.
+No gradients, no violet. One accent use per view, at most two.
 
-## Shape & space
+## Shape and space
 
-- 4px grid; component padding in 8px steps (`p-2 p-4 p-6 p-8`), section rhythm 96–128px desktop / 64px phone.
-- Radii: `sm` 4px (chips), `md` 8px (buttons, inputs), `lg` 12px (cards, frames). Nothing fully round except avatars.
-- Depth: one shadow, `0 12px 32px -16px rgb(ink / .28)`, on hover only. Borders do the rest.
+- Content sits on one `.wrap`: `min(100% − 4rem, 1200px)` (2rem on phones), with
+  no padding, so its edges are the content edges. Splits use a 12-column grid, 6/6.
+- 4px grid; component padding in 8px steps. Home sections are one screen each.
+- Radii, dealt `sharp`: `sm` 4px (chips), `md` 4px (buttons, inputs), `lg` 8px (cards, frames).
+- Depth: `shadow-lift` on hover, `shadow-frame` on framed visuals. Borders do the rest.
 
 ## Motion
 
 | Token | Value | For |
 |---|---|---|
-| `--ease-out` | `cubic-bezier(0.16, 1, 0.3, 1)` (expo out) | entering, lifting |
-| `--ease-in-out` | `cubic-bezier(0.65, 0, 0.35, 1)` | state swaps |
-| `--dur-press` | 120ms | button press |
-| `--dur-hover` | 200ms | hover lift, colour |
-| `--dur-state` | 220ms | toggles, filters |
-| `--dur-reveal` | 320ms | image zoom, results swap |
+| `ease-out` | `cubic-bezier(0.16, 1, 0.3, 1)` (expo out) | everything entering or lifting |
+| `ease-in-out` | `cubic-bezier(0.65, 0, 0.35, 1)` | state swaps |
+| `press` | 120ms | button press (scale 0.97) |
+| `hover` | 200ms | hover lift (2px), colour |
+| `state` | 220ms | toggles, segmented controls |
+| `reveal` | 320ms | screenshot zoom (1.025) |
 
-- **The one authored moment:** the home hero deals five portfolio cards out
-  of a stack (≈700ms, expo out, 60ms stagger). It starts from a visible
-  stack, so nothing is ever hidden.
-- Hover layer: linked cards lift 2px and gain the shadow; screenshots zoom
-  to 1.025 inside their frame; buttons press to 0.97.
-- No scroll-triggered fades, parallax or loops. `prefers-reduced-motion`
-  removes all transforms and the deal.
+- **Hero entrance:** the two smaller folios are dealt out from under the lead
+  card once (640ms, 70ms apart). At rest nothing tilts or overlaps.
+- **The dealt moment:** `iris-opens` on the home page's folder section
+  (tasteskill kit, `site/public/assets/moments`, MIT). It is scroll-scrubbed and
+  opens a disc onto the section's new ground.
+- **State changes:** gallery results settle in (180ms, 4px) when the filters
+  change; copy and theme icons scale in (200ms).
+- **Reduced motion:** hover and press transforms use `motion-safe:`, the deal
+  and the iris are skipped, and state changes become a plain fade. Colour
+  feedback stays.
+- Only `transform` and `opacity` animate. There are no scroll fades and no loops.
 
 ## Icons
 
-`components/Icon.tsx`: authored 24px SVGs, 1.75 stroke, round caps. Never
+`site/components/Icon.tsx`: authored 24px SVGs, 1.75 stroke, round caps. Never
 emoji or Unicode arrows as icons.
 
 ## Browser surfaces
