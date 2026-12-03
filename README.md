@@ -254,4 +254,5 @@ anything big. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 ## 📄 License
 
 The site and tooling are [MIT](LICENSE). Each portfolio in `Collections/`
-belongs to its author and is shared under the license in its `portfolio.json`.
+belongs to its author and is shared under the license in its `portfolio.json`
+(see [NOTICE.md](NOTICE.md)).
